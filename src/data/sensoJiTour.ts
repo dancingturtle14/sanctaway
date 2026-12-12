@@ -378,7 +378,7 @@ export const SENSO_JI_TOUR: { stops: TourStop[] } = {
           title: 'Yōgōdō, the goshuin desk',
           sentences: [
             'Official goshuin hours are 08:00 to 16:30, with special hours at New Year and on 9–10 July (Shiman-roku-sen-nichi). The desk is in Yōgōdō, on the west side of the Hondo — the left side as you face the hall.',
-            'The temple stamps two seals here: the principal Kannon and Daikokuten of the Asakusa Seven Gods. Official pages also sell stamp books at this desk. They do not publish a yen price for the stamp — confirm the posted fee on site, and do not invent one.',
+            'The temple stamps two seals here: the principal Kannon and Daikokuten of the Asakusa Seven Gods. Official pages also sell stamp books at this desk. They do not publish a yen price for the stamp — confirm the posted fee on site.',
           ],
           image: {
             src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Yogodo_Hall_at_Sens%C5%8D-ji.jpg/1280px-Yogodo_Hall_at_Sens%C5%8D-ji.jpg',

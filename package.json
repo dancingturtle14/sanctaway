@@ -9,7 +9,9 @@
     "test": "node --test scripts/prerender-html.test.mjs scripts/jsonld.test.mjs scripts/explore-filters.test.mjs scripts/fushimi-tour.test.mjs scripts/senso-ji-tour.test.mjs scripts/meiji-shrine-tour.test.mjs scripts/uluwatu-tour.test.mjs scripts/istiqlal-mosque-tour.test.mjs scripts/fushimi-i18n-routing.test.mjs scripts/fushimi-i18n-content.test.mjs scripts/fushimi-seo.test.mjs scripts/senso-ji-seo.test.mjs scripts/senso-ji-i18n-routing.test.mjs scripts/senso-ji-i18n-content.test.mjs scripts/meiji-shrine-seo.test.mjs scripts/uluwatu-seo.test.mjs scripts/istiqlal-mosque-seo.test.mjs scripts/wat-arun-seo.test.mjs scripts/wat-arun-tour.test.mjs",
     "lint": "oxlint",
     "preview": "vite preview",
-    "pages:prepare": "node scripts/pages-prepare.mjs"
+    "pages:prepare": "node scripts/pages-prepare.mjs",
+    "clean:notes": "node scripts/clean-internal-notes.mjs",
+    "check:notes": "node scripts/check-internal-notes.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

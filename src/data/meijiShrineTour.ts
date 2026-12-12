@@ -285,7 +285,7 @@ export const MEIJI_SHRINE_TOUR: { stops: TourStop[] } = {
             'The long-roofed gehaiden at the front of the main shrine, where people line up to pray. Do not photograph that prayer line.',
             'Minami Shinmon behind you: a two-storey cypress gate, taller than the single-storey gates on the other sides. Look for small heart-shaped inome patterns in the metal fittings, which official text links to an old fire-warding design.',
             'Meoto Kusu, the pair of camphor trees joined by a shimenawa. Official map text: they were planted as saplings when the shrine was established in 1920, and stand as a symbol of a solid marriage and a healthy family.',
-            'The ema rack around a camphor tree. Official map text: ema are sold at the juyosho (amulet office) for ¥500. Official pages do not publish a yen price for a goshuin stamp; confirm the posted fee at the counter, and do not invent one.',
+            'The ema rack around a camphor tree. Official map text: ema are sold at the juyosho (amulet office) for ¥500. Official pages do not publish a yen price for a goshuin stamp; confirm the posted fee at the counter.',
           ],
           image: {
             src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Meiji_Jingu_2023-2.jpg/1280px-Meiji_Jingu_2023-2.jpg',
