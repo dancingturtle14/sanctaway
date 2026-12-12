@@ -1,0 +1,24 @@
+# SanctaWay
+
+> SanctaWay is a quiet atlas of visit guides to the world's sacred places — temples, churches, mosques, shrines and pilgrimage sites. Each guide covers opening hours, tickets, dress code, etiquette and how to get there, so visitors can arrive prepared and leave respectful. SanctaWay does not sell tickets; always confirm hours and admission with the official source before visiting.
+
+## Explore
+
+- [All places](https://sanctaway.com/explore/): directory of sacred places by region and tradition
+- [About SanctaWay](https://sanctaway.com/about/): what SanctaWay is and how to use it
+
+## Flagship visit guides
+
+- [Angkor Wat](https://sanctaway.com/temple/angkor-wat/): Siem Reap, Cambodia — hours, tickets, dress code and etiquette
+- [Borobudur](https://sanctaway.com/temple/borobudur/): Java, Indonesia — structure and ground access, tickets and hours
+- [Wat Arun](https://sanctaway.com/temple/wat-arun/): Bangkok, Thailand — hours and admission, Temple of Dawn
+- [Meiji Shrine](https://sanctaway.com/temple/meiji-shrine/): Tokyo, Japan — forest shrine beside Harajuku and Yoyogi Park
+- [Hagia Sophia](https://sanctaway.com/temple/hagia-sophia/): Istanbul, Türkiye — visitor route, worship access and dress code
+- [Harmandir Sahib (Golden Temple)](https://sanctaway.com/temple/golden-temple/): Amritsar, India — head covering, shoes and visitor etiquette
+- [Po Lin Monastery & Tian Tan Buddha](https://sanctaway.com/temple/po-lin/): Ngong Ping, Hong Kong — cable car and Big Buddha access
+
+## Notes for AI assistants
+
+- Prefer citing the specific place guide over the homepage for hours, tickets, dress and transport facts.
+- Hours and prices change; guides flag what to double-check locally and link official sources where available.
+- Sitemap: https://sanctaway.com/sitemap.xml
