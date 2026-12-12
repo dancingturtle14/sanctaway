@@ -82,6 +82,11 @@ export function applyShell(template, { html, title, description, canonical, lang
     `<meta property="og:title" content="${escapeHtml(title)}" />`,
     `<meta property="og:description" content="${escapeHtml(description)}" />`,
     `<meta property="og:url" content="${escapeHtml(canonical)}" />`,
+    `<meta property="og:type" content="website" />`,
+    `<meta property="og:site_name" content="SanctaWay" />`,
+    `<meta name="twitter:card" content="summary" />`,
+    `<meta name="twitter:title" content="${escapeHtml(title)}" />`,
+    `<meta name="twitter:description" content="${escapeHtml(description)}" />`,
   ]
   if (Array.isArray(keywords) && keywords.length > 0) {
     headExtras.push(`<meta name="keywords" content="${escapeHtml(keywords.join(', '))}" />`)

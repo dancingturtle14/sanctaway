@@ -149,14 +149,14 @@ export function metaForRoute(route: Route): { title: string; description: string
       return { title: HOME_TITLE, description: HOME_DESC }
     case 'explore':
       return {
-        title: `Explore sacred places — ${BRAND}`,
+        title: `Sacred Places Visitor Guides: Temples, Churches, Mosques & Shrines | ${BRAND}`,
         description: clip(
           'Search and filter temples, churches, mosques, shrines, and pilgrimage sites. Every entry opens a full visit guide.',
         ),
       }
     case 'about':
       return {
-        title: `About SanctaWay — ${BRAND}`,
+        title: `About SanctaWay: Sacred Places Visit Guides | ${BRAND}`,
         description: clip(
           'SanctaWay is an informational visit-guide atlas for sacred places worldwide — practical hours, dress, etiquette, and routes. Verify before visit.',
         ),
@@ -164,7 +164,7 @@ export function metaForRoute(route: Route): { title: string; description: string
     case 'region': {
       const label = regionLabel(route.slug)
       return {
-        title: `Sacred places in ${label} — ${BRAND}`,
+        title: `Sacred Places in ${label}: Temple & Shrine Visitor Guides | ${BRAND}`,
         description: clip(
           `Visit guides for key temples, shrines, and houses of worship across ${label}.`,
         ),
@@ -173,7 +173,7 @@ export function metaForRoute(route: Route): { title: string; description: string
     case 'religion': {
       const label = religionLabel(route.slug)
       return {
-        title: `${label} places of worship — ${BRAND}`,
+        title: `${label} Sacred Places: Visitor Guides, Hours & Etiquette | ${BRAND}`,
         description: clip(
           `Browse ${label.toLowerCase()} sacred sites with practical visit guidance on SanctaWay.`,
         ),
@@ -350,16 +350,47 @@ export function metaForRoute(route: Route): { title: string; description: string
           description: clip('This place was not found in the SanctaWay atlas.'),
         }
       }
+      const place = temple.shortName || temple.name
+      const where = temple.location ? ` in ${temple.location}` : ''
+      const visit = temple.quickFacts?.typicalVisit
+        ? ` Typical visit: ${temple.quickFacts.typicalVisit}.`
+        : ''
       if (chapter === 'overview') {
         return {
-          title: `${temple.name} — ${BRAND}`,
-          description: clip(temple.summary),
+          title: `${place} Visitor Guide: Opening Hours, Tickets, Dress Code & How to Get There | ${BRAND}`,
+          description: clip(
+            `Plan your visit to ${place}${where}: opening hours, tickets, dress code, etiquette and how to get there.${visit} ${temple.summary}`,
+          ),
         }
       }
+      const intent: Record<string, { title: string; desc: string }> = {
+        visit: {
+          title: `${place} Opening Hours & Tickets: Visitor Guide | ${BRAND}`,
+          desc: `Opening hours, ticket prices, dress code and practical tips for visiting ${place}${where}.${visit}`,
+        },
+        etiquette: {
+          title: `${place} Dress Code & Etiquette: What to Wear and Do | ${BRAND}`,
+          desc: `Dress code, photography rules and respectful behaviour at ${place}${where} — what visitors should wear, do and avoid.`,
+        },
+        'getting-there': {
+          title: `How to Get to ${place}: Transport & Directions | ${BRAND}`,
+          desc: `How to get to ${place}${where} by public transport, taxi and on foot, with the nearest stops and journey tips.`,
+        },
+        'best-time': {
+          title: `Best Time to Visit ${place}: Seasons, Crowds & Hours | ${BRAND}`,
+          desc: `When to visit ${place}${where}: best season, quietest hours, crowd patterns and weather to plan around.`,
+        },
+        notes: {
+          title: `${place} Visitor Notes: Tips Before You Go | ${BRAND}`,
+          desc: `Practical visitor notes for ${place}${where}: what to check before you go, common mistakes and local tips.`,
+        },
+      }
+      const meta = intent[chapter]
+      if (meta) return { title: meta.title, description: clip(`${meta.desc} ${temple.summary}`) }
       const label = chapterLabel(chapter)
       return {
-        title: `${label} · ${temple.name} — ${BRAND}`,
-        description: clip(`${label} guide for ${temple.name}. ${temple.summary}`),
+        title: `${label} · ${place} — ${BRAND}`,
+        description: clip(`${label} guide for ${place}. ${temple.summary}`),
       }
     }
     default:
