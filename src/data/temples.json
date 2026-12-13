@@ -629,7 +629,7 @@
     "visit": {
       "intro": "Buy the official compound ticket; ignore “closed today” tuk-tuk pitches.",
       "hours": "Typically 08:30–16:30 daily; ticket sales to ~15:30. Ceremony closures vary — verify https://www.royalgrandpalace.th/en/buy-ticket and phone notices.",
-      "tickets": "Foreign tickets commonly ฿500 via official counters or official online booking when available; Thais free with ID. Audio guides may be extra. confirm current on Bureau of the Royal Household channels.",
+      "tickets": "Foreign tickets commonly ฿500 via official counters or official online booking when available; Thais free with ID. Audio guides may be extra. Confirm current details on Bureau of the Royal Household channels.",
       "dress": "Long pants/skirt, covered shoulders; respectful footwear you can remove if required in halls. Rental wraps available nearby if underdressed.",
       "duration": "2–3 hours for palace courts and Wat Phra Kaew without rushing.",
       "access": "Large outdoor compound with polished stone and some steps; heat is the main barrier. Interior shrine thresholds may require shoe removal.",
@@ -3134,7 +3134,7 @@
       ]
     },
     "visit": {
-      "intro": "This is a paid, timed visit on most days. Book the official webstore",
+      "intro": "This is a paid, timed visit on most days. Book through the official Abbey webstore.",
       "hours": "Common pattern: Mon–Fri about 9:30am–3:30pm last entry for general visiting; Saturday often shorter; Sunday open for services, not tourist visiting. Galleries and St Margaret’s Church keep their own hours. Special services can close the Abbey — verify https://www.westminster-abbey.org/visit-us/opening-times-and-prices the week you travel.",
       "tickets": "Buy timed general admission on the official site / https://tickets.westminster-abbey.org/. Published adult prices are often around £30+ (concessions for 65+, students, children; under-5s free) — rates change (including seasonal VAT campaigns); confirm current at booking. Tickets are typically non-refundable; the Abbey may reschedule in some disruption cases. Worship services are free to attend without a tourist ticket.",
       "dress": "No strict tourist uniform, but dress modestly for an active church. Smart dress is requested for services. Comfortable flat shoes strongly recommended.",
@@ -3363,8 +3363,8 @@
     },
     "visit": {
       "intro": "Buy official park tickets (WeChat / service window). Inner halls may need the combined ticket and observe Monday closures.",
-      "hours": "Park often 6:00–22:00 (peak season Apr–Oct) or 6:30–22:00 (Nov–Mar), last park entry ~21:00. Paid monuments commonly ~8:00–18:00 peak / ~8:00–17:00 off-season with earlier last entry; many close Mondays except statutory holidays. check english.beijing.gov.cn Temple of Heaven pages before you go.",
-      "tickets": "Official channels: WeChat Official Account ticketing for Temple of Heaven / Beijing parks platforms, or on-site comprehensive service windows with passport. Example published fares include park admission and combined tickets in the CNY 10–34 range depending on season and ticket type — confirm current. Beijing authorities have stated third-party third-party resellers are not authorised park sellers; prefer official platforms or the gate window.",
+      "hours": "Park often 6:00–22:00 (peak season Apr–Oct) or 6:30–22:00 (Nov–Mar), last park entry ~21:00. Paid monuments commonly ~8:00–18:00 peak / ~8:00–17:00 off-season with earlier last entry; many close Mondays except statutory holidays. Check english.beijing.gov.cn Temple of Heaven pages before you go.",
+      "tickets": "Official channels: WeChat Official Account ticketing for Temple of Heaven / Beijing parks platforms, or on-site comprehensive service windows with passport. Example published fares include park admission and combined tickets in the CNY 10–34 range depending on season and ticket type — confirm current. Beijing authorities have stated third-party resellers are not authorised park sellers; prefer official platforms or the gate window.",
       "dress": "Comfortable walking clothes and shoes for a large park. Modest dress is respectful at historic altars; sun protection in summer; layers in winter wind.",
       "duration": "2–4 hours for main axis (Hall of Prayer → Echo Wall → Circular Mound); longer if you linger in the outer park.",
       "access": "Broad paved axes with some steps at monument platforms. Generally easier than mountain temples, but distances are long — bring water. Wheelchairs: main paths are relatively manageable; ask gate staff for least-step routes into halls.",
@@ -4260,7 +4260,7 @@
     "overview": {
       "body": [
         "The Mosque-Cathedral of Córdoba is one of Europe’s densest layered sacred monuments: an Umayyad hypostyle hall of repeating arches, a mihrab of extraordinary craft, and a Catholic cathedral inserted into the prayer hall after the Christian conquest — all still an active place of worship under the Cabildo.",
-        "Honour both the Islamic architectural achievement and the living Christian cathedral. This is not a “reconquista glory” selfie set, nor a ruined mosque theme park.",
+        "The building holds both identities at once: a major monument of Islamic architecture and a living Christian cathedral.",
         "Tourist visits use timed entry sold on the official portal tickets.mezquita-catedraldecordoba.es. Hours split across morning and afternoon patterns and can pause for liturgy — recheck the same week, especially around feast days. Early weekday slots are usually quieter.",
         "Inside: the forest of columns, the mihrab zone, Capilla Mayor, and the Patio de los Naranjos. Official audio guides and guided options exist through Cabildo channels — prefer those over aggressive street sellers.",
         "Dress modestly, keep silence, and do not push tourist flow during Mass. Summer heat in the patio is real; carry water and plan shade between timed entries."
@@ -4276,7 +4276,7 @@
     "visit": {
       "intro": "Timed paid tourist visit via Cabildo official portal; liturgy can block circulation.",
       "hours": "Tourist visit windows are published on the official ticket site and can split morning/afternoon; liturgy blocks apply. Recheck same-week for feast days. Early weekday entries are usually calmer.",
-      "tickets": "Book timed entry at tickets.mezquita-catedraldecordoba.es (Cabildo). Free early-morning resident/special windows may exist — check on official pages No third-party “skip line” as main booking link. confirm current € rates on the official portal.",
+      "tickets": "Book timed entry at tickets.mezquita-catedraldecordoba.es (Cabildo). Free early-morning resident or special windows may exist — check the official pages. Confirm current euro rates on the official portal.",
       "dress": "Modest clothing suitable for an active cathedral (shoulders covered; avoid beachwear). Comfortable shoes for stone floors. Summer: sun hat for the orange-tree patio.",
       "duration": "1.5–2.5 hours for hypostyle, mihrab views, Capilla Mayor, and patio.",
       "access": "Historic stone floors; some uneven sections. Accessibility information is published by the Cabildo — check before promising full circuit access. Patio is outdoor and hot in summer.",
@@ -4292,7 +4292,7 @@
       "entryType": "paid",
       "ticketsUrl": "https://tickets.mezquita-catedraldecordoba.es/en",
       "ticketsLabel": "Mezquita-Catedral de Córdoba — official tickets (Cabildo)",
-      "ticketsNote": "Timed tourist entry via official Cabildo portal only. confirm current € rates. Ignore scalper skip-line apps as your primary plan."
+      "ticketsNote": "Timed tourist entry via the official Cabildo portal only. Confirm current euro rates there, and do not rely on scalper skip-line apps."
     },
     "etiquette": {
       "intro": "Dual identity — mosque architecture, active Catholic cathedral.",
@@ -4337,7 +4337,7 @@
       "intro": "Notes · Verify before visit",
       "bullets": [
         "Official tickets only via Cabildo portal.",
-        "SanctaWay is a visitor guide and does not sell tickets; it does not sell Mezquita tickets."
+        "SanctaWay is a visitor guide and does not sell tickets."
       ]
     }
   },

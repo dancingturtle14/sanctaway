@@ -500,4 +500,104 @@ export const flagship: Record<string, Flagship> = {
       ['UNESCO — Kremlin and Red Square, Moscow', 'https://whc.unesco.org/en/list/545/'],
     ],
   },
+
+  'st-peters': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Built', 'Present basilica 1506–1626, over the traditional tomb of Saint Peter'],
+      ['UNESCO', 'Vatican City, inscribed 1984'],
+      ['Entry', 'Basilica nave free after security screening'],
+      ['Typical visit', '1–2 hours; add an hour or more for the dome'],
+      ['Dress', 'Shoulders covered; trousers or skirts below the knee'],
+    ],
+    faqs: [
+      ['Is St Peter’s Basilica free to enter?', 'Yes. Entry to the basilica nave is free after security screening in St Peter’s Square. Optional timed entry with an audio guide, guided visits and the dome climb are separate paid products on official basilica channels.'],
+      ['Do I need to book in advance?', 'No booking is required for free entry — join the security queue in the square. A paid timed slot is optional, and the Vatican Museums are a different entrance and ticket system entirely.'],
+      ['What are the opening hours?', 'Hours are seasonal, with longer summer evenings and shorter winter ones, and major liturgies can limit tourist flow. Check the official opening-hours page before you go, and allow for the security queue before last entry.'],
+      ['What should I wear?', 'Cover your shoulders and wear trousers or a skirt below the knee; the dress check is enforced. Travel light, as there is no reliable cloakroom, and expect Wednesday papal audiences and Sunday Angelus to make the square busiest.'],
+    ],
+    sources: [
+      ['St Peter’s Basilica — official visits and hours', 'https://www.basilicasanpietro.va/en/visits'],
+      ['UNESCO — Vatican City', 'https://whc.unesco.org/en/list/286/'],
+    ],
+  },
+  'westminster-abbey': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Role', 'Coronation church since 1066; active Church of England church'],
+      ['UNESCO', 'Palace of Westminster and Westminster Abbey, inscribed 1987'],
+      ['Typical visit', '1.5–2 hours; 2–3 hours with the Galleries and cloisters'],
+      ['Tickets', 'Timed tourist tickets via the official Abbey webstore'],
+      ['Sundays', 'Open for worship, not sightseeing'],
+    ],
+    faqs: [
+      ['Where do I buy Westminster Abbey tickets?', 'Through the official Abbey website or its tickets.westminster-abbey.org webstore. Tourist visiting is usually timed, prices change, and tickets are typically non-refundable — confirm the current price at booking rather than relying on street sellers.'],
+      ['Can I visit Westminster Abbey on a Sunday?', 'Not for sightseeing. Sundays are generally for worship only, and services are free to attend without a tourist ticket. Special services can also close parts of the Abbey on other days, so check the entry calendar for your date.'],
+      ['How long should I allow?', 'Ninety minutes to two hours covers the highlights with the audio guide; add time for the Queen’s Diamond Jubilee Galleries, which keep separate hours, and the cloisters.'],
+      ['How do I get there?', 'Take the Underground to Westminster station on the Jubilee, District or Circle lines, then walk past Parliament Square to the visitor entrance. Allow buffer time for security screening and wear comfortable flat shoes for uneven historic floors.'],
+    ],
+    sources: [
+      ['Westminster Abbey — opening times and prices', 'https://www.westminster-abbey.org/visit-us/opening-times-and-prices'],
+      ['Westminster Abbey — official ticketing webstore', 'https://tickets.westminster-abbey.org/Home/index'],
+    ],
+  },
+  'temple-of-heaven': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Ming dynasty, early 15th century; Qing renovations'],
+      ['UNESCO', 'Temple of Heaven: an Imperial Sacrificial Altar in Beijing, inscribed 1998'],
+      ['Typical visit', '2–4 hours for the main ceremonial axis'],
+      ['Tickets', 'Official park platforms or on-site windows; combined ticket for inner sights'],
+      ['Good to know', 'Inner halls may close on Mondays except statutory holidays'],
+    ],
+    faqs: [
+      ['What ticket do I need for the Temple of Heaven?', 'Park admission alone does not cover the monumental cores. Buy a combined ticket through official Beijing park channels or on-site service windows if you want the Hall of Prayer for Good Harvests, Echo Wall area and Circular Mound Altar, and carry the passport matching your real-name ticket.'],
+      ['When are the inner halls open?', 'The park opens early and stays open into the evening, while the paid inner sights open later, close earlier, and many close on Mondays except statutory holidays. Check the official Beijing visitor pages for the current calendar before a special trip.'],
+      ['How do I get there?', 'Metro Line 5 to Tiantandongmen serves the East Gate and a direct walk toward the Hall of Prayer; Line 8 to Tianqiao serves the western and southern edges. Match your gate to your ticket to avoid a long perimeter walk.'],
+      ['When is the best time to visit?', 'Early morning on a weekday, when locals practise tai chi and music in the park and tour groups have not peaked. Allow 2–4 hours, wear walking shoes, and carry water — distances inside the park are long.'],
+    ],
+    sources: [
+      ['Temple of Heaven — Beijing official visitor guide', 'https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/'],
+      ['UNESCO — Temple of Heaven', 'https://whc.unesco.org/en/list/881/'],
+    ],
+  },
+  'mezquita-cordoba': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Umayyad Friday mosque begun in the 8th century'],
+      ['UNESCO', 'Historic Centre of Córdoba, inscribed 1984'],
+      ['Role', 'Active Catholic cathedral within the historic mosque hall'],
+      ['Typical visit', '1.5–2.5 hours, including the Patio de los Naranjos'],
+      ['Tickets', 'Timed entry via the Cabildo official portal only'],
+    ],
+    faqs: [
+      ['Where do I buy Mosque-Cathedral of Córdoba tickets?', 'Book timed entry on the Cabildo official portal, tickets.mezquita-catedraldecordoba.es, and confirm current euro rates there. Do not rely on third-party skip-the-line apps or street sellers as your main plan.'],
+      ['Can I visit during Mass?', 'No — tourist circulation pauses during Mass and reserved liturgy, and hours can split between morning and afternoon or change around feast days. Recheck the official ticket calendar in the week you travel and arrive within your timed window.'],
+      ['How long does a visit take?', 'Allow 1.5–2.5 hours for the hypostyle hall, mihrab zone, Capilla Mayor and the orange-tree patio. Early weekday slots are usually quieter than late-morning coach waves.'],
+      ['What should I wear?', 'Modest clothing suitable for an active cathedral, with shoulders covered and comfortable shoes for stone floors. Carry water and plan shade in summer, when the patio is hot.'],
+    ],
+    sources: [
+      ['Mosque-Cathedral of Córdoba — official tickets (Cabildo)', 'https://tickets.mezquita-catedraldecordoba.es/en'],
+      ['UNESCO — Historic Centre of Córdoba', 'https://whc.unesco.org/en/list/313/'],
+    ],
+  },
+  'wat-phra-kaew': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', '1782, under King Rama I'],
+      ['Setting', 'Inside Bangkok’s Grand Palace compound'],
+      ['Hours', 'Commonly 08:30–16:30; ticket sales stop about 15:30'],
+      ['Tickets', 'One compound ticket for palace courts and Wat Phra Kaew'],
+      ['Dress', 'Long trousers or skirt and covered shoulders, strictly enforced'],
+    ],
+    faqs: [
+      ['Is Wat Phra Kaew a separate ticket from the Grand Palace?', 'No. Foreign visitors buy a single compound ticket, commonly ฿500, covering the palace outer courts, Wat Phra Kaew and the Queen Sirikit Museum of Textiles; Thai citizens typically enter free with ID. Confirm the current price on official Bureau of the Royal Household channels.'],
+      ['What time should I arrive?', 'At opening if you can. The compound commonly opens at 08:30 and ticket sales stop about 15:30, after which there is no entry even if visitors remain inside. Royal ceremony days can close all or part of the compound, so check the official schedule that morning.'],
+      ['What should I wear?', 'Long trousers or a long skirt with covered shoulders and no see-through fabrics; the dress code is strictly enforced. Keep voices low in the temple and never point your feet at the Emerald Buddha.'],
+      ['How do I get there, and what about “closed today” claims?', 'Take the MRT to Sanam Chai or a Chao Phraya boat to Tha Chang or Tha Tien, then walk to the signed official gate. Ignore pavement claims that the palace is closed and trust the official schedule instead.'],
+    ],
+    sources: [
+      ['Grand Palace and Wat Phra Kaew — official site', 'https://www.royalgrandpalace.th/en/buy-ticket'],
+    ],
+  },
 }
