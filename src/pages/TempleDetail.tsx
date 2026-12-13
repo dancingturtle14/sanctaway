@@ -16,6 +16,7 @@ import { localizeWatArunRelatedCard, localizeWatArunTemple } from '../lib/wat-ar
 import { Link, useRouter } from '../lib/router'
 import { getTemple, temples } from '../lib/temples'
 import type { Temple, TempleChapter } from '../types'
+import { flagship } from '../data/flagship'
 
 function ChapterHeading({ title, lede }: { title: string; lede?: string }) {
   return (
@@ -63,6 +64,7 @@ function OverviewChapter({ temple }: { temple: Temple }) {
           <BulletList items={temple.overview.highlights} accent />
         </div>
       ) : null}
+      <FlagshipGuide temple={temple} />
       {temple.id === 'fushimi-inari' ? <FushimiTourCard /> : null}
       {temple.id === 'senso-ji' ? <SensoJiTourCard /> : null}
       {temple.id === 'meiji-shrine' ? <MeijiShrineTourCard /> : null}
@@ -84,6 +86,33 @@ function OverviewChapter({ temple }: { temple: Temple }) {
         ))}
       </div>
     </div>
+  )
+}
+
+
+function FlagshipGuide({ temple }: { temple: Temple }) {
+  const f = flagship[temple.id]
+  if (!f) return null
+  return (
+    <section className="flagship-guide" aria-label={`${temple.shortName} visitor guide`}>
+      <p className="flagship-kicker">Visitor guide · Last checked {f.lastChecked}</p>
+      <div className="flagship-facts">
+        {f.factBox.map(([k, v]) => (
+          <div key={k}><span>{k}</span><strong>{v}</strong></div>
+        ))}
+      </div>
+      <h3 className="font-display text-2xl">Frequently asked questions</h3>
+      <div className="flagship-faqs">
+        {f.faqs.map(([q, a]) => (
+          <details key={q}><summary>{q}</summary><p>{a}</p></details>
+        ))}
+      </div>
+      <p className="flagship-sources">Official sources:{' '}
+        {f.sources.map(([label, url], i) => (
+          <span key={url}>{i > 0 ? ' · ' : ''}<a href={url} target="_blank" rel="noreferrer">{label}</a></span>
+        ))}
+      </p>
+    </section>
   )
 }
 
