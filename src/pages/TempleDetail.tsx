@@ -300,8 +300,18 @@ export function TempleDetailPage({
       </div>
 
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
-        <div className="overflow-hidden border border-line">
-          <TempleImage src={temple.heroImage} alt={temple.name} priority aspect="hero" />
+        <div className="temple-hero">
+          <TempleImage src={temple.heroImage} alt={temple.name} priority aspect="hero" className="temple-hero-img" />
+          <div className="temple-hero-overlay">
+            <p className="card-kicker">{temple.region} · {temple.religions.join(' · ')}</p>
+            <h1>{temple.name}</h1>
+            <p className="mt-2 text-white/80">{temple.location}</p>
+            <div className="fact-chips">
+              <span><b>Visit</b> {temple.quickFacts.typicalVisit}</span>
+              <span><b>Founded</b> {temple.quickFacts.founded}</span>
+              <span><b>UNESCO</b> {temple.quickFacts.unesco}</span>
+            </div>
+          </div>
         </div>
         <p className="mt-2 text-xs text-ink-muted">Photo: {temple.heroCredit}</p>
 
@@ -324,10 +334,7 @@ export function TempleDetailPage({
                 </Link>
               ))}
             </div>
-            <h1 className="mt-5 font-display text-4xl text-balance sm:text-5xl lg:text-6xl">
-              {temple.name}
-            </h1>
-            <p className="mt-3 text-lg text-ink-soft">{temple.location}</p>
+            <p className="mt-5 max-w-2xl text-lg text-pretty text-ink-soft">{temple.summary}</p>
           </header>
 
           <aside className="border border-line bg-paper-deep/40 p-5 lg:col-span-4 lg:self-start">
@@ -391,7 +398,7 @@ export function TempleDetailPage({
               {chrome?.explore_all ?? 'Explore all →'}
             </Link>
           </div>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-3 lg:gap-5">
             {more.map((t) => t && <TempleCard key={t.id} temple={t} />)}
           </div>
         </section>

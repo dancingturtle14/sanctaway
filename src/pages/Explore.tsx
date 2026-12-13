@@ -48,12 +48,12 @@ export function ExplorePage({
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
-      <header className="max-w-2xl border-b border-line pb-8">
+      <header className="explore-hero">
         <p className="text-[0.7rem] font-semibold uppercase text-cinnabar">Directory</p>
         <h1 className="mt-3 font-display text-4xl text-balance sm:text-5xl">{title}</h1>
         <p className="mt-4 text-pretty text-ink-soft">
           {intro ??
-            'Search and filter temples, churches, mosques, shrines, and pilgrimage sites. Every entry opens a full visit guide.'}
+            'Hours, dress, etiquette & directions — one guide per place.'}
         </p>
       </header>
 
@@ -86,7 +86,7 @@ export function ExplorePage({
           </button>
         </div>
       ) : (
-        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-3 lg:gap-5">
           {results.map((t, i) => (
             <TempleCard key={t.id} temple={t} defer={i > 5} />
           ))}
