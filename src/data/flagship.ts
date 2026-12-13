@@ -302,4 +302,103 @@ export const flagship: Record<string, Flagship> = {
       ['SGPC — official Shiromani Gurdwara Parbandhak Committee', 'https://sgpc.net/'],
     ],
   },
+  'sagrada-familia': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Founded', '1882; construction ongoing'],
+      ['UNESCO', 'Works of Antoni Gaudí, inscribed 2005'],
+      ['Typical visit', '1.5–2.5 hours'],
+      ['Tickets', 'Timed, nominative tickets from official channels only'],
+      ['Dress', 'Modest clothing; shoulders covered, no beachwear'],
+    ],
+    faqs: [
+      ['Where do I buy Sagrada Família tickets?', 'Only through the official Sagrada Família website or app. Tickets are nominative, so bring the same photo ID used at booking, and do not trust street resellers.'],
+      ['How long does a visit take?', 'Allow 1–2 hours for the nave with an audio guide, and add time if you have booked a tower. Arrive before your timed slot for security; late entry is frequently denied.'],
+      ['Are the towers included?', 'No. Towers and guided options are separate selections at checkout, involve narrow stairs, and can close in high winds — read the ticket conditions before choosing them.'],
+      ['What should I wear?', 'Dress modestly for an active basilica: cover shoulders, wear skirts or trousers to at least mid-thigh, and avoid beachwear.'],
+    ],
+    sources: [
+      ['Sagrada Família — official tickets', 'https://sagradafamilia.org/en/tickets'],
+      ['UNESCO — Works of Antoni Gaudí', 'https://whc.unesco.org/en/list/320/'],
+    ],
+  },
+  'blue-mosque': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Built', '1609–1617, under Sultan Ahmed I'],
+      ['UNESCO', 'Historic Areas of Istanbul, inscribed 1985'],
+      ['Entry', 'Free; there is no legitimate admission ticket'],
+      ['Typical visit', '30–60 minutes, plus queues and prayer pauses'],
+      ['Dress', 'Shoulders and knees covered; headscarf for women; shoes removed'],
+    ],
+    faqs: [
+      ['Is the Blue Mosque free to enter?', 'Yes. Visitor entry is free and there is no legitimate admission ticket — anyone selling mosque entry is selling a tour or a bundle around free access.'],
+      ['When can tourists visit?', 'Visitor access pauses around prayer times, and on Fridays tourist visits typically begin only after the midday congregational prayer. Check the day’s prayer times and the on-site boards before you queue.'],
+      ['What should I wear?', 'Cover shoulders and knees; women cover their hair inside. Remove shoes before the carpets and use the visitors’ entrance rather than worshipper lines.'],
+      ['How long should I allow?', 'Thirty to sixty minutes on an ordinary day, longer in peak-season queues. It faces Hagia Sophia across Sultanahmet Square, reached by the T1 tram to Sultanahmet.'],
+    ],
+    sources: [
+      ['Blue Mosque — visit guidelines', 'https://bluemosque.tr/visit/'],
+      ['UNESCO — Historic Areas of Istanbul', 'https://whc.unesco.org/en/list/356/'],
+    ],
+  },
+  'kiyomizu-dera': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Founded', 'Traditionally 778; halls rebuilt across centuries'],
+      ['UNESCO', 'Historic Monuments of Ancient Kyoto'],
+      ['Hours', 'Opens 06:00; closing is seasonal, often around 18:00'],
+      ['Typical visit', '1.5–2.5 hours, plus the Higashiyama approach'],
+      ['Tickets', 'Day admission at the gate; usually no advance booking'],
+    ],
+    faqs: [
+      ['Do I need to book Kiyomizu-dera tickets in advance?', 'Standard day entry is ordinarily bought at the gate on the day, with no advance booking. Night viewing and other extras are announced separately — confirm them on the official site.'],
+      ['What are the opening hours?', 'The temple typically opens at 06:00 and closing moves with the season, often around 18:00 and later in summer. Special night-viewing periods change every year, so check the official hours page.'],
+      ['How do I get there?', 'Take a city bus from Kyoto Station to Kiyomizu-michi or Gojo-zaka, then walk uphill via Kiyomizu-zaka or Chawan-zaka. There is no practical on-site parking plan for ordinary visitors.'],
+      ['When is it quietest?', 'Arrive near the 06:00 opening to beat the Higashiyama crowds. Cherry blossom and autumn colour are beautiful and intensely packed by midday.'],
+    ],
+    sources: [
+      ['Kiyomizu-dera — official site', 'https://www.kiyomizudera.or.jp/'],
+      ['UNESCO — Historic Monuments of Ancient Kyoto', 'https://whc.unesco.org/en/list/688/'],
+    ],
+  },
+  prambanan: {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Founded', '9th-century Central Javanese Hindu compounds'],
+      ['UNESCO', 'Prambanan Temple Compounds, inscribed 1991'],
+      ['Typical visit', '2–4 hours on the compound paths'],
+      ['Tickets', 'Official park ticketing; confirm what your ticket includes'],
+      ['Dress', 'Modest clothing; footwear for gravel and uneven stone'],
+    ],
+    faqs: [
+      ['Where do I buy Prambanan tickets?', 'Through the official park ticket channels only. A typical ticket covers Prambanan with Lumbung, Bubrah, Sewu and the museum, but confirm the inclusions and current price at booking and avoid street resellers.'],
+      ['How long does a visit take?', 'Allow 2–4 hours for the main courts and Sewu, plus road time from Yogyakarta. Same-day Borobudur is possible only with separate tickets and enough energy for both.'],
+      ['What should I wear?', 'Modest clothing covering shoulders and knees where possible, with comfortable footwear for gravel and uneven stone. Stay on marked paths and do not climb restricted candi.'],
+      ['When is the best time to go?', 'Early morning gives cooler stone and softer light; midday heat on open stone is intense with little shade. Ramayana Ballet evenings, when scheduled, are a separate ticket.'],
+    ],
+    sources: [
+      ['Prambanan — official park ticketing', 'https://ticket.borobudurpark.com/'],
+      ['UNESCO — Prambanan Temple Compounds', 'https://whc.unesco.org/en/list/642/'],
+    ],
+  },
+  'batu-caves': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Role', 'Living Murugan cave temple in Selangor'],
+      ['The climb', '272 steps to the Temple Cave'],
+      ['Entry', 'Main Temple Cave climb generally free'],
+      ['Typical visit', '2–3 hours; optional paid caves add time'],
+      ['Dress', 'Shoulders and knees covered, enforced at the stairs'],
+    ],
+    faqs: [
+      ['Is Batu Caves free to enter?', 'The main Temple Cave climb is generally free, with no reliable official e-ticket for it. Optional caves such as Ramayana Cave and Cave Villa are paid on site when open — do not treat tour marketplaces as official temple entry.'],
+      ['What should I wear?', 'Cover shoulders and knees; the dress check at the staircase base is enforced, and sarongs are available if you are underdressed. Remove shoes at shrine thresholds.'],
+      ['How do I get there from Kuala Lumpur?', 'Take the KTM Komuter to Batu Caves station and walk a short distance to the staircase plaza, or travel by taxi or Grab, commonly 30–45 minutes depending on traffic.'],
+      ['When should I go?', 'Early on a weekday for a cooler climb and thinner queues. Thaipusam is an extreme pilgrimage peak — only go then with capacity and local guidance. Secure belongings and do not feed the monkeys.'],
+    ],
+    sources: [
+      ['Tourism Malaysia — official visitor information', 'https://www.tourism.gov.my/'],
+    ],
+  },
 }

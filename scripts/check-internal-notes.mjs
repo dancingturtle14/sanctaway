@@ -39,6 +39,8 @@ export const LEAK_PATTERNS = [
   [/\binternal (qa|note|editor)/i, 'internal note'],
   [/\bthreshold atlas\b/i, 'Threshold Atlas internal brand'],
   [/\bpeer mesh\b/i, 'peer mesh'],
+  [/\bIt fills (the|Americas)\b/, 'coverage-gap editorial note'],
+  [/\bgap still open\b/i, 'coverage-gap editorial note'],
 ]
 
 const SKIP_KEYS = new Set([
