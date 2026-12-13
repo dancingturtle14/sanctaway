@@ -401,4 +401,103 @@ export const flagship: Record<string, Flagship> = {
       ['Tourism Malaysia — official visitor information', 'https://www.tourism.gov.my/'],
     ],
   },
+  'todai-ji': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Founded', '8th century, under Emperor Shōmu'],
+      ['UNESCO', 'Historic Monuments of Ancient Nara, inscribed 1998'],
+      ['Hours', 'Great Buddha Hall commonly 07:30–17:30 Apr–Oct, 08:00–17:00 Nov–Mar'],
+      ['Typical visit', '1.5–2 hours; half a day with Nara Park'],
+      ['Tickets', 'Paid Daibutsuden and museum; wider park paths free'],
+    ],
+    faqs: [
+      ['Do I need a ticket for Tōdai-ji?', 'The Nara Park approaches are free, but admission is charged for the Great Buddha Hall, other halls such as Hokke-dō, and the Tōdai-ji Museum. Buy at the official hall gates and confirm current yen prices on the official page.'],
+      ['What are the opening hours?', 'The Great Buddha Hall commonly opens 07:30–17:30 from April to October and 08:00–17:00 from November to March; other halls and the museum differ, so check the seasonal table before you go.'],
+      ['How do I get there?', 'From Kintetsu Nara Station walk 20–30 minutes through Nara Park or take a city loop bus toward Daibutsuden. JR Nara is a longer walk or a short bus ride.'],
+      ['When is it quietest?', 'Arrive at opening on a weekday, before school groups build up by late morning. Keep a respectful distance from the deer and feed them only the crackers sold for that purpose.'],
+    ],
+    sources: [
+      ['Tōdai-ji — opening hours and admission', 'https://www.todaiji.or.jp/en/information/haikan/'],
+      ['UNESCO — Historic Monuments of Ancient Nara', 'https://whc.unesco.org/en/list/870/'],
+    ],
+  },
+  itsukushima: {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Role', 'Active seaside Shinto shrine on Miyajima'],
+      ['UNESCO', 'Itsukushima Shinto Shrine, inscribed 1996'],
+      ['Typical visit', '2–4 hours on Miyajima; longer with Mt Misen'],
+      ['Tickets', 'Shrine admission at the entrance; ferry separate'],
+      ['Tides', 'High tide for the floating torii; low tide for the mudflat'],
+    ],
+    faqs: [
+      ['Where do I buy Itsukushima Shrine tickets?', 'Shrine admission, with an optional Treasure Hall combination, is sold at the shrine entrance. The ferry to Miyajima and the Mt Misen ropeway are separate tickets, so confirm current yen admission on the official site.'],
+      ['When does the torii look like it is floating?', 'At high tide. At low tide the mudflat is exposed and you can see the torii from the shore instead — check tide tables for the view you want, and confirm the last ferry before planning sunset.'],
+      ['How do I get to Miyajima?', 'Take JR from Hiroshima to Miyajimaguchi Station, then the ferry to Miyajima, then walk about 10–15 minutes along the shore to the shrine.'],
+      ['What should I know before visiting?', 'Purify at the temizuya, keep quiet in the halls, never climb the great torii or sacred fences, and do not feed the island deer. Boardwalks may close in typhoon or high-wave conditions.'],
+    ],
+    sources: [
+      ['Itsukushima Shrine — official site', 'https://www.itsukushimajinja.jp/'],
+      ['UNESCO — Itsukushima Shinto Shrine', 'https://whc.unesco.org/en/list/776/'],
+    ],
+  },
+  'sheikh-zayed-grand-mosque': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Opened', '2007, in Abu Dhabi'],
+      ['Role', 'Active national mosque; not a UNESCO site'],
+      ['Visitor hours', 'Commonly Sat–Thu 09:00–20:30; Friday split around midday prayer'],
+      ['Typical visit', 'Half a day on the Visitor Centre routes'],
+      ['Access', 'Visitors book an online access pass; worshippers use designated gates'],
+    ],
+    faqs: [
+      ['Do visitors need to book Sheikh Zayed Grand Mosque?', 'Yes. Visitors pre-book an online access pass through the Sheikh Zayed Grand Mosque Centre and enter via the Visitor Centre on designated visitor routes. Worshippers enter designated gates without a tourist pass.'],
+      ['When can tourists visit?', 'Visitor windows commonly run Saturday to Thursday around 09:00–20:30, with Friday split into morning and afternoon around the midday prayer pause. Prayer times and Eid schedules override tourist flow, so check the official site.'],
+      ['What should I wear?', 'Modest dress is enforced and an abaya or alternative covering may be provided or required at visitor entry. Remove shoes where posted and keep quiet in the prayer halls.'],
+      ['How long should I allow?', 'Plan half a day for the Visitor Centre routes and halls, longer if you join a guided cultural tour. Morning and late afternoon are cooler for the outdoor plazas.'],
+    ],
+    sources: [
+      ['Sheikh Zayed Grand Mosque Centre — visitor access', 'https://szgmc.gov.ae/'],
+    ],
+  },
+  chartres: {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Built', 'High Gothic, largely 12th–13th centuries'],
+      ['UNESCO', 'Chartres Cathedral, inscribed 1979'],
+      ['Entry', 'Nave free; towers and treasury ticketed separately'],
+      ['Typical visit', '1.5–3 hours for nave and glass'],
+      ['Known for', 'Blue stained glass, sculpted portals and floor labyrinth'],
+    ],
+    faqs: [
+      ['Is Chartres Cathedral free to enter?', 'Yes, the nave is free during long daily hours. Towers, treasury and guided visits are separate products through the Centre des monuments nationaux — ignore anyone selling cathedral entry.'],
+      ['Can I visit during Mass?', 'There is no tourist circulation in the nave and transepts during Mass. Check Mass times for the day you go, keep silence near the altar, and respect the labyrinth when it is in use for prayer.'],
+      ['How do I get there from Paris?', 'Direct trains run from Paris Montparnasse to Chartres in about an hour, then it is roughly a 10-minute walk through the historic centre to the cathedral.'],
+      ['When is the best time to go?', 'Midweek mornings often give the best stained-glass light and quieter aisles. Tower and treasury windows are shorter than nave hours and can close for weather or ceremonies.'],
+    ],
+    sources: [
+      ['Centre des monuments nationaux — towers and treasury tickets', 'https://www.tickets.monuments-nationaux.fr/'],
+      ['UNESCO — Chartres Cathedral', 'https://whc.unesco.org/en/list/81/'],
+    ],
+  },
+  'st-basils': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Built', '1555–1561, under Ivan IV'],
+      ['UNESCO', 'Kremlin and Red Square, Moscow, inscribed 1990'],
+      ['Role', 'Museum-cathedral run by the State Historical Museum'],
+      ['Typical visit', '45–90 minutes inside'],
+      ['Tickets', 'State Historical Museum channels; Kremlin tickets separate'],
+    ],
+    faqs: [
+      ['Where do I buy St Basil’s Cathedral tickets?', 'Through the State Historical Museum — its e-ticket site or the cathedral ticket office. Walking Red Square is not the interior ticket, and Kremlin Armoury and Cathedral Square tickets are separate products.'],
+      ['What are the opening hours?', 'Museum hours are seasonal, commonly in the 10:00–18:00 or 11:00–17:00 range, and ticket offices often close about 45 minutes before closing. Verify the current hours on the museum site.'],
+      ['Is St Basil’s an active church?', 'It is run as a museum-cathedral, so a visit is a museum visit rather than liturgy as sightseeing. Keep quiet indoors, with no flash or tripod, and do not touch the fabric or icons.'],
+      ['How do I get there?', 'Take the Moscow Metro to Okhotny Ryad, Teatralnaya, Ploshchad Revolyutsii or Kitay-Gorod, then walk onto Red Square. Expect stairs, high thresholds and limited wheelchair access to the upper chapels.'],
+    ],
+    sources: [
+      ['State Historical Museum — St Basil’s tickets', 'https://tickets.shm.ru/'],
+      ['UNESCO — Kremlin and Red Square, Moscow', 'https://whc.unesco.org/en/list/545/'],
+    ],
+  },
 }
