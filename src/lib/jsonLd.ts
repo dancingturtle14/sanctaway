@@ -1,3 +1,4 @@
+import { flagship } from '../data/flagship'
 import { TEMPLE_CHAPTERS } from './chapters'
 import { getTemple } from './temples'
 import type { Route, Temple, TempleChapter } from '../types'
@@ -98,9 +99,25 @@ export function templeJsonLd(
     })),
   }
 
+  const graph: JsonLdNode[] = [attraction, breadcrumb]
+
+  // FAQPage mirrors the visible flagship FAQs on the overview page only.
+  const f = chapter === 'overview' ? flagship[temple.id] : undefined
+  if (f?.faqs.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${pageUrl}#faq`,
+      mainEntity: f.faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    })
+  }
+
   return {
     '@context': 'https://schema.org',
-    '@graph': [attraction, breadcrumb],
+    '@graph': graph,
   }
 }
 

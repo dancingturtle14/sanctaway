@@ -18,7 +18,11 @@ test('templeJsonLd emits TouristAttraction + BreadcrumbList without invented Off
   const doc = templeJsonLd(angkor, 'overview')
   assert.equal(doc['@context'], 'https://schema.org')
   const types = doc['@graph'].map((n) => n['@type'])
-  assert.deepEqual(types, ['TouristAttraction', 'BreadcrumbList'])
+  assert.deepEqual(types, ['TouristAttraction', 'BreadcrumbList', 'FAQPage'])
+  const faq = doc['@graph'][2]
+  assert.equal(faq['@id'], `${SITE}/temple/angkor-wat/#faq`)
+  assert.ok(faq.mainEntity.length >= 4)
+  assert.ok(faq.mainEntity.every((q) => q.name && q.acceptedAnswer.text))
 
   const place = doc['@graph'][0]
   assert.equal(place['@id'], `${SITE}/temple/angkor-wat/#place`)

@@ -109,4 +109,101 @@ export const flagship: Record<string, Flagship> = {
       ['UNESCO — Historic Areas of Istanbul', 'https://whc.unesco.org/en/list/356/'],
     ],
   },
+  'fushimi-inari': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Founded', 'Traditionally 711; present forms evolved over centuries'],
+      ['Dedicated to', 'Inari Ōkami — agriculture and prosperity'],
+      ['Typical visit', '1–3 hours to Yotsutsuji; half day for the summit loop'],
+      ['Tickets', 'No general admission ticket listed on official pages'],
+      ['Getting there', 'JR Inari Station is right next to the shrine'],
+    ],
+    faqs: [
+      ['Do I need a ticket for Fushimi Inari?', 'Official visitor pages list no general admission ticket. Amulets, ema, goshuin and private prayer are paid separately — ignore anyone selling entry tickets outside the station.'],
+      ['How long does the climb take?', 'Allow 45–90 minutes for the lower gates, 2–3 hours including Yotsutsuji, and half a day for a full summit circuit with rests.'],
+      ['When is it quietest?', 'Start by around 7:00am for quieter torii paths; midday in high season is shoulder-to-shoulder in the lower tunnels.'],
+      ['What should I wear?', 'Modest, hike-ready clothing and shoes with grip. The route after the first torii tunnels is stone steps and dirt mountain paths, not a flat courtyard.'],
+    ],
+    sources: [
+      ['Fushimi Inari Taisha — official access', 'https://inari.jp/en/access/'],
+      ['Fushimi Inari Taisha — visitor requests', 'https://inari.jp/en/request/'],
+    ],
+  },
+  'senso-ji': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Founded', 'Traditionally 645 CE, around a Kannon image'],
+      ['Main hall hours', '06:00–17:00 Apr–Sep; 06:30–17:00 Oct–Mar'],
+      ['Typical visit', '1–2 hours for gates, main hall and grounds'],
+      ['Tickets', 'No general admission ticket listed on official pages'],
+      ['Evening', 'Grounds lit from sunset until around 23:00'],
+    ],
+    faqs: [
+      ['Is Sensō-ji free to enter?', 'Official visitor pages list no general admission ticket. Prayer talismans and memorial offerings are separate offerings, not a gate fee.'],
+      ['What are the main hall hours?', 'The Hondo opens 06:00–17:00 from April to September and 06:30–17:00 from October to March. The grounds stay lit until around 23:00.'],
+      ['How long should I allow?', 'One to two hours for the gates, main hall and grounds, longer if you browse Nakamise or return for the evening lighting.'],
+      ['When is Nakamise quietest?', 'Arrive at dawn or after dinner for thinner crowds, and keep clear of the incense cauldron and prayer lines when photographing.'],
+    ],
+    sources: [
+      ['Sensō-ji — official visit page', 'https://www.senso-ji.jp/visit/'],
+    ],
+  },
+  'taj-mahal': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Commissioned', '1632 by Shah Jahan; completed mid-17th century'],
+      ['UNESCO', 'Taj Mahal, World Heritage listed'],
+      ['Typical visit', '2–4 hours including security and gardens'],
+      ['Closed', 'Fridays, for general viewing'],
+      ['Tickets', 'Official ASI / government channels only'],
+    ],
+    faqs: [
+      ['Where do I buy Taj Mahal tickets?', 'Use the official Taj Mahal and ASI government channels only. Fake ticket websites are a known risk — never buy from random reseller sites.'],
+      ['Is the Taj Mahal closed on Fridays?', 'Yes, general viewing closes on Fridays for worship. Plan a sunrise visit on an open day instead.'],
+      ['What are the opening hours?', 'On open days, roughly 30 minutes before sunrise to 30 minutes before sunset. Night viewing is a separate, limited product — check the official pages.'],
+      ['Which gate should I use?', 'Enter via the East or West gate; the South gate is exit-only. Travel light, as large bags go to the cloakroom after security screening.'],
+    ],
+    sources: [
+      ['Taj Mahal — official ticketing (ASI)', 'https://www.tajmahal.gov.in/ticketing.aspx'],
+    ],
+  },
+  uluwatu: {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Setting', 'Limestone cliff about 70 metres above the Indian Ocean'],
+      ['Hours', 'Daily 07:00–19:00 WITA on the temple visitor page'],
+      ['Typical visit', 'About 1–2 hours; more with sunset or Kecak'],
+      ['Dress', 'Sarong and sash provided with the temple ticket'],
+      ['Kecak', 'Separate ticket; performance 18:00–19:00 daily'],
+    ],
+    faqs: [
+      ['What are Uluwatu Temple opening hours?', 'The temple visitor page gives daily 07:00–19:00 WITA. A conflicting official tourism list prints 09:00–19:00, so confirm on the day.'],
+      ['Does the temple ticket include the Kecak dance?', 'No. The temple ticket covers the precinct only; Kecak and parking are paid separately. Arrive before 17:00 if you want both the precinct and the 18:00 show.'],
+      ['What should I wear?', 'Wear the sarong and sash provided at the entrance, with modest clothing underneath covering shoulders and knees.'],
+      ['What about the monkeys?', 'Keep loose items secured, do not feed or tease the macaques, and tell temple staff if something is taken rather than chasing it.'],
+    ],
+    sources: [
+      ['Uluwatu Temple — official visitor page', 'https://uluwatutemple.id/uluwatu-temple'],
+    ],
+  },
+  'istiqlal-mosque': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Role', 'National mosque of Indonesia, in Central Jakarta'],
+      ['Inaugurated', '22 February 1978'],
+      ['Entry', 'No admission fee to enter the mosque'],
+      ['Dress', 'Modest dress; head covering for women; shoes removed'],
+      ['Good to know', 'Tourist hours can differ from prayer times'],
+    ],
+    faqs: [
+      ['Is Istiqlal Mosque free to enter?', 'Yes — there is no admission fee to enter the mosque. Group and tourist registration runs through the official Visit Istiqlal channels, which are not a ticket shop.'],
+      ['When should tourists visit?', 'The mosque is open daily, but tourist visiting hours can differ from prayer and religious events. Confirm timing on the day and avoid Friday midday congregational prayer for a quieter walk.'],
+      ['What should I wear?', 'Modest dress covering the aurat; women wear a head covering such as a jilbab or selendang. Bring your own covering and wear shoes that slip off easily.'],
+      ['How long does a visit take?', 'No official visit-length figure is published, so plan loosely and treat time on site as flexible rather than scheduled.'],
+    ],
+    sources: [
+      ['Istiqlal Mosque — official site', 'https://www.istiqlal.id/'],
+      ['Visit Istiqlal — tourist registration', 'https://turis.istiqlal.id/'],
+    ],
+  },
 }
