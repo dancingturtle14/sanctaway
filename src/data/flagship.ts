@@ -206,4 +206,100 @@ export const flagship: Record<string, Flagship> = {
       ['Visit Istiqlal — tourist registration', 'https://turis.istiqlal.id/'],
     ],
   },
+  potala: {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Founded', '17th century in its present form, 5th Dalai Lama era'],
+      ['UNESCO', 'Historic Ensemble of the Potala Palace, inscribed 1994'],
+      ['Typical visit', '1–2 hours, timed entry'],
+      ['Closed', 'Mondays, except national statutory holidays'],
+      ['Permits', 'Foreign visitors need a Tibet Travel Permit via a licensed agency'],
+    ],
+    faqs: [
+      ['Can I just turn up at the Potala Palace?', 'No — treat it as a booked, permit-linked visit. Tickets are timed and real-name, and foreign visitors usually receive them through a licensed Tibet agency with the tour.'],
+      ['When is the Potala Palace closed?', 'Typically on Mondays, except national statutory holidays. Hours shift by season, so verify current notices before planning.'],
+      ['How long does the visit take?', 'About 1–2 hours inside on the booked route, with strict timing. Allow acclimatisation days in Lhasa first — there are many stairs at high altitude.'],
+      ['What should I bring?', 'The same passport used for booking, modest layers, sturdy shoes, and sun and wind protection. Drink water and climb slowly.'],
+    ],
+    sources: [
+      ['UNESCO — Historic Ensemble of the Potala Palace', 'https://whc.unesco.org/en/list/707/'],
+    ],
+  },
+  'notre-dame': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Founded', '1163 onward, on the Île de la Cité'],
+      ['UNESCO', 'Paris, Banks of the Seine, inscribed 1991'],
+      ['Entry', 'Cathedral nave free; free timed reservation recommended'],
+      ['Typical visit', '1–2 hours'],
+      ['Tickets', 'Never buy cathedral tickets from street sellers'],
+    ],
+    faqs: [
+      ['Is Notre-Dame free to enter?', 'Yes, the cathedral nave is free. Book the free timed reservation on the official site when busy; towers and Treasury are separate paid visits.'],
+      ['Where do I reserve?', 'Only through the official cathedral reservation site or app. Third-party skip-the-line cathedral tickets are worthless.'],
+      ['How long should I allow?', '45–90 minutes inside for a first visit, longer for a service, Treasury or Towers.'],
+      ['What should I wear?', 'Modest clothing appropriate to a working cathedral, shoulders covered preferred, and comfortable shoes for stone floors and queues.'],
+    ],
+    sources: [
+      ['Notre-Dame de Paris — official site', 'https://www.notredamedeparis.fr/'],
+      ['Notre-Dame — official free reservations', 'https://resa.notredamedeparis.fr/'],
+    ],
+  },
+  'wat-pho': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Known for', 'The giant Reclining Buddha, next to the Grand Palace axis'],
+      ['Typical visit', '1.5–3 hours; massage school separate'],
+      ['Tickets', 'Paid gate admission via official watpho channels'],
+      ['Dress', 'Cover shoulders and knees; shoes off in halls'],
+      ['Good to know', 'Early morning beats tour-group peaks in the main hall'],
+    ],
+    faqs: [
+      ['How long do I need at Wat Pho?', 'Allow 1.5–3 hours for the Reclining Buddha and a respectful grounds circuit. The massage school has separate queues and fees.'],
+      ['Where do I check hours and tickets?', 'On the official watpho.com Plan Your Visit page on the day you go. Online booking can be intermittent, so do not rely on it alone.'],
+      ['What should I wear?', 'Cover shoulders and knees, remove shoes in ordination halls, and skip beachwear.'],
+      ['How do I get there?', 'River boat to Tha Tien pier then walk, or MRT/bus plus walk. Heat between halls is intense — carry water and take shade breaks.'],
+    ],
+    sources: [
+      ['Wat Pho — official site', 'https://www.watpho.com/'],
+    ],
+  },
+  shwedagon: {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Role', 'Myanmar national pagoda above Yangon'],
+      ['Typical visit', '1.5–3 hours on the platform'],
+      ['Tickets', 'Foreigner admission at temple entrances'],
+      ['Dress', 'Modest clothing; barefoot on the platform'],
+      ['Good to know', 'Dawn and evening illumination are the classic windows'],
+    ],
+    faqs: [
+      ['Where do I buy Shwedagon tickets?', 'At the temple entrances through Board of Trustees channels. Tickets are generally not a reliable casual online purchase — check at the gate.'],
+      ['What are the opening hours?', 'Commonly about 04:00–22:00 with last admission earlier; special lunar days may differ. Confirm at the gate.'],
+      ['What should I wear?', 'Modest clothing covering shoulders and knees. Remove shoes and socks before the platform; marble can be hot and slippery when wet.'],
+      ['How long should I allow?', '1.5–3 hours on the platform for the main stupa and planetary posts, plus Yangon traffic both ways.'],
+    ],
+    sources: [
+      ['Myanmar Tourism — official visitor information', 'https://tourism.gov.mm/'],
+    ],
+  },
+  'golden-temple': {
+    lastChecked: '13 December 2026',
+    factBox: [
+      ['Role', 'Sikhism holiest gurdwara, in Amritsar'],
+      ['Founded', 'Late 16th century sanctum'],
+      ['Entry', 'Free to all; donations voluntary'],
+      ['Typical visit', '2–4 hours'],
+      ['Dress', 'Head covering required; shoes removed, feet washed'],
+    ],
+    faqs: [
+      ['Is the Golden Temple free to enter?', 'Yes. There is no admission ticket and donations are voluntary. Ignore anyone selling VIP entry.'],
+      ['What must I wear?', 'Modest clothing covering shoulders and knees, with a head covering for all genders inside the complex. Remove shoes and wash feet at the entrance.'],
+      ['How long does a visit take?', '2–3 hours for the parikrama and sanctum queue, longer if you eat in or serve at the langar, which operates 24 hours.'],
+      ['When is it calmest?', 'Early morning or evening light on the sarovar is calmer than midday heat. Carry your own light scarf in case free covers run out.'],
+    ],
+    sources: [
+      ['SGPC — official Shiromani Gurdwara Parbandhak Committee', 'https://sgpc.net/'],
+    ],
+  },
 }
