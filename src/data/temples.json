@@ -1992,9 +1992,9 @@
       ]
     },
     "visit": {
-      "intro": "Main grounds free. Optional hall fees — the Sik Sik Yuen site is not reliably reachable, so confirm the rate at the temple.",
-      "hours": "Temple typically 7:30am–4:30pm daily; lunar 1st/15th often to 9:00pm. Garden/office windows differ. Sik Sik Yuen’s site is not reliably reachable — confirm hours at the temple.",
-      "tickets": "Main temple free. Taisui Yuenchen Hall fee was listed on the Sik Sik Yuen FAQ (commonly HK$100; concessions exist). That site is not reliably reachable — confirm the current rate at the temple. Prayer/service fees may apply separately.",
+      "intro": "Main grounds free. Optional halls charge separately — confirm current rates on the Sik Sik Yuen FAQ or at the temple.",
+      "hours": "Temple 7:30am–4:30pm daily per the Sik Sik Yuen FAQ; lunar 1st/15th often to 9:00pm. Taisui Yuenchen Hall and Good Wish Garden open 8:00am–4:30pm.",
+      "tickets": "Main temple free. Taisui Yuenchen Hall charges a separate fee (commonly HK$100; concessions exist) — confirm the current rate on the Sik Sik Yuen FAQ. Prayer/service fees may apply separately.",
       "dress": "Modest clothing in halls; comfortable courtyard shoes.",
       "duration": "1–2 hours for main grounds; longer with optional halls or queues.",
       "access": "Mostly level courtyards from MTR; some steps into halls. Contact temple for disability assistance needs.",
@@ -2010,7 +2010,7 @@
       "entryType": "free",
       "ticketsUrl": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Wong+Tai+Sin+Temple",
       "ticketsLabel": "Hong Kong Fun in 18 Districts — Wong Tai Sin Temple",
-      "ticketsNote": "Main grounds free. Optional Taisui hall fee was listed on the Sik Sik Yuen FAQ (commonly HK$100) — that site is not reliably reachable; confirm the current rate at the temple."
+      "ticketsNote": "Main grounds free. Optional Taisui Yuenchen Hall fee commonly HK$100 — confirm the current rate on the Sik Sik Yuen FAQ or at the temple."
     },
     "etiquette": {
       "intro": "Active Taoist temple — match worshippers’ pace.",

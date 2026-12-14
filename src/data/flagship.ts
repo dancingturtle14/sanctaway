@@ -698,4 +698,101 @@ export const flagship: Record<string, Flagship> = {
       ['UNESCO — Historic Centre of Rome', 'https://whc.unesco.org/en/list/91/'],
     ],
   },
+  'po-lin': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Monastery 1906; Tian Tan Buddha completed 1993'],
+      ['Hours', 'Monastery 9:00am–6:00pm daily, including public holidays'],
+      ['Entry', 'Monastery grounds typically free; cable car is paid'],
+      ['Typical visit', 'Half day including cable car and Buddha climb'],
+      ['Getting there', 'MTR to Tung Chung, then Ngong Ping 360 or bus'],
+    ],
+    faqs: [
+      ['What are Po Lin Monastery opening hours?', 'The monastery’s official visitors page lists 9:00am–6:00pm daily, including public holidays. Cable-car hours vary with weather and season, so verify NP360 notices the morning you go.'],
+      ['Where do I buy Ngong Ping 360 tickets?', 'From the official NP360 webstore or authorised counters — not from random QR touts at Tung Chung. Monastery courtyards are typically free to enter, while some exhibitions or the Buddha podium area may charge separately; check on the day.'],
+      ['How do I get to Po Lin Monastery?', 'Take the MTR Tung Chung Line to Tung Chung Station, then the Ngong Ping 360 cable car or a New Lantao Bus up to Ngong Ping. The cable car suspends in high winds and storms, so keep the bus as your backup plan.'],
+      ['How long does a visit take?', 'Allow half a day including the cable car and the stairs to the Buddha, or a full day if adding Tai O. Dress modestly in the halls and bring a light jacket — Ngong Ping is cooler and windier than central Hong Kong.'],
+    ],
+    sources: [
+      ['Po Lin Monastery — official visitors page', 'https://plm.org.hk/eng/visitors.php'],
+      ['Ngong Ping 360 — official webstore', 'https://webstore.np360.com.hk/en/'],
+    ],
+  },
+  'wong-tai-sin': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', '1921 — Sik Sik Yuen Wong Tai Sin Temple'],
+      ['Hours', 'Temple 7:30am–4:30pm daily; Taisui Yuenchen Hall and Good Wish Garden 8:00am–4:30pm'],
+      ['Entry', 'Main grounds free; optional Taisui hall commonly HK$100'],
+      ['Typical visit', '1–2 hours for the main grounds'],
+      ['Getting there', 'MTR Wong Tai Sin Station Exit B2, about a 3-minute walk'],
+    ],
+    faqs: [
+      ['What are Wong Tai Sin Temple opening hours?', 'The Sik Sik Yuen FAQ lists the temple open 7:30am–4:30pm daily, with Taisui Yuenchen Hall and Good Wish Garden open 8:00am–4:30pm. Hours are often later on lunar 1st and 15th days, commonly to 9:00pm — recheck before festival visits.'],
+      ['Is Wong Tai Sin Temple free to enter?', 'Yes, the main temple grounds are free. Optional halls such as Taisui Yuenchen Hall charge a separate fee, commonly HK$100 with concessions — confirm the current rate on the official FAQ.'],
+      ['How do I get to Wong Tai Sin Temple?', 'Take the MTR Kwun Tong Line to Wong Tai Sin Station, Exit B2, then walk about three minutes to the temple gate.'],
+      ['How long should I allow?', 'Allow 1–2 hours for the main grounds, longer with optional halls or festival queues. Expect dense crowds on lunar 1st and 15th days and major festivals, and follow attendants on incense and kau chim rules.'],
+    ],
+    sources: [
+      ['Sik Sik Yuen — official FAQ', 'https://www2.siksikyuen.org.hk/en/aboutssy/faq'],
+      ['Hong Kong Fun in 18 Districts — Wong Tai Sin Temple', 'https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Wong+Tai+Sin+Temple'],
+    ],
+  },
+  'chi-lin': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Nunnery 1934; Tang-style halls rebuilt 1990s; Nan Lian Garden opened 2006'],
+      ['Hours', 'Nunnery typically 9:00am–4:30pm; Nan Lian Garden typically 7:00am–9:00pm'],
+      ['Entry', 'Free; meals, tea and galleries separate'],
+      ['Typical visit', '2–3 hours for nunnery plus garden loop'],
+      ['Getting there', 'MTR Diamond Hill, then follow signs to Chi Lin Drive'],
+    ],
+    faqs: [
+      ['What are Chi Lin Nunnery and Nan Lian Garden opening hours?', 'They differ: the nunnery commonly opens about 9:00am–4:30pm, while Nan Lian Garden often opens 7:00am–9:00pm. Verify current hours on the official Chi Lin and LCSD pages before you go.'],
+      ['Is entry free?', 'Yes, general entry to both the nunnery and the garden is typically free. Vegetarian dining, tea venues and galleries keep separate hours and may need bookings.'],
+      ['Do they close in typhoons?', 'Weather closure rules differ by site — the nunnery is sensitive to Signal No. 3 and above or black rain, the garden to Signal No. 8 and above. Read the Chi Lin and LCSD notices and check typhoon signals before leaving.'],
+      ['How long does a visit take?', 'Allow 2–3 hours for the nunnery plus a leisurely garden loop. This is a working nunnery, so keep voices low in the halls and stay on the paths; Wong Tai Sin Temple pairs well for a Kowloon temple half-day.'],
+    ],
+    sources: [
+      ['Chi Lin Nunnery — official hours and closures', 'https://en.chilin.org/news-en/contact-zp.html'],
+    ],
+  },
+  'man-mo': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', '1847; managed by Tung Wah since 1908'],
+      ['Hours', 'Typically 8:00am–6:00pm; lunar 1st/15th and festivals often 7:00am–6:00pm'],
+      ['Entry', 'Free admission'],
+      ['Typical visit', '30–60 minutes including Hollywood Road'],
+      ['Location', '124–126 Hollywood Road, Sheung Wan'],
+    ],
+    faqs: [
+      ['What are Man Mo Temple opening hours?', 'Typically 8:00am–6:00pm, and often 7:00am–6:00pm on lunar 1st and 15th days and festival days per Tung Wah listings — verify on the official page before travel.'],
+      ['Is Man Mo Temple free to enter?', 'Yes, admission is free. Incense and offerings are sold for worship; there is no entry ticket.'],
+      ['How long does a visit take?', 'The hall is compact, so allow 30–60 minutes including nearby Hollywood Road. Incense smoke can be intense — step outside if needed, and do not block altar queues for photos.'],
+      ['Which Man Mo Temple is this?', 'The Sheung Wan temple at 124–126 Hollywood Road, managed by Tung Wah since 1908 — distinct from other Man Mo temples elsewhere in Hong Kong. Visitors needing accessibility help are asked to phone ahead.'],
+    ],
+    sources: [
+      ['Tung Wah — Man Mo Temple hours and contacts', 'https://temples.tungwahcsd.org/twghs-man-mo-temple?_lang=en'],
+    ],
+  },
+  'che-kung': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Late-Ming origins; renovated 1890; present main temple built 1994'],
+      ['Hours', 'Typically 8:00am–6:00pm daily (Chinese Temples Committee)'],
+      ['Entry', 'Free admission'],
+      ['Typical visit', '45–90 minutes outside peak festival'],
+      ['Getting there', 'MTR Che Kung Temple Station (Tuen Ma Line)'],
+    ],
+    faqs: [
+      ['What are Che Kung Temple opening hours?', 'Typically 8:00am–6:00pm daily per the Chinese Temples Committee listing — verify before festivals, when crowd arrangements change.'],
+      ['Is Che Kung Temple free to enter?', 'Yes, admission is free. Incense and ritual items are sold for worship; there is no entry ticket gate.'],
+      ['When is Che Kung Temple busiest?', 'The second day of the first lunar month, the Che Kung Festival, when queues dominate. The Chinese Temples Committee lists four annual Che Kung festival dates; ordinary weekdays are far calmer.'],
+      ['How do I get to Che Kung Temple?', 'Take the MTR Tuen Ma Line to Che Kung Temple Station for a short walk to the temple, or walk about 10 minutes from Tai Wai along Che Kung Miu Road. Worshippers turn the large wind wheels — join only as custom and space allow.'],
+    ],
+    sources: [
+      ['Chinese Temples Committee — Che Kung Temple, Sha Tin', 'https://www.ctc.org.hk/en/temple/%e6%b2%99%e7%94%b0%e8%bb%8a%e5%85%ac%e5%bb%9f/'],
+    ],
+  },
 }
