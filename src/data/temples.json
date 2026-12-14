@@ -3934,7 +3934,7 @@
     "visit": {
       "intro": "Timed, ticketed sanctuary visit. Official Tu Boleto only; circuits are mandatory.",
       "hours": "Entry by timed circuit slot — confirm your ticket’s window. Site flows and last-entry rules change with capacity and weather. Dry-season mornings are the most competitive; check the day’s board and your circuit map before queuing.",
-      "tickets": "Buy via Ministerio de Cultura — Tu Boleto (tuboleto.cultura.pe / Llaqta Machupicchu), also linked from machupicchu.gob.pe. Circuit + date + personal ID on the ticket. warn against street and chat-app resellers. Bus tickets Cusco/Aguas Calientes↔citadel are separate products.",
+      "tickets": "Buy via Ministerio de Cultura — Tu Boleto (tuboleto.cultura.pe / Llaqta Machupicchu), also linked from machupicchu.gob.pe. Circuit + date + personal ID on the ticket. Beware street and chat-app resellers. Bus tickets Cusco/Aguas Calientes↔citadel are separate products.",
       "dress": "Layered outdoor clothing for cool mornings and strong sun; sturdy closed-toe shoes for stone stairs. Rain shell in shoulder/wet months. Treat dress as respectful outdoor pilgrimage gear, not beachwear.",
       "duration": "2–4 hours on your assigned circuit; full travel day from Cusco often 12+ hours door-to-door unless you overnight in Aguas Calientes.",
       "access": "Stone stairs, uneven terraces, altitude. Circuits vary in difficulty — read your ticket’s circuit description. Wheelchair / limited-mobility access is constrained; research current sanctuary notices before promising a route.",
@@ -6542,7 +6542,7 @@
     "overview": {
       "body": [
         "Meteora is Greece's iconic \"between heaven and earth\" pilgrimage-tourism landscape — sandstone pillars crowned by Eastern Orthodox monasteries above Kalambaka and Kastraki in Thessaly. It is a UNESCO Mixed World Heritage site with six active houses open to visitors on rotating schedules.",
-        "Plan by the closed-day matrix, not alphabet. The six active monasteries are Great Meteoron, Varlaam, Rousanou, St Nicholas Anapafsas, Holy Trinity, and St Stephen. Each sets its own seasonal hours and weekly closed day — check current the morning of your visit.",
+        "Plan by the closed-day matrix, not alphabet. The six active monasteries are Great Meteoron, Varlaam, Rousanou, St Nicholas Anapafsas, Holy Trinity, and St Stephen. Each sets its own seasonal hours and weekly closed day — check the current schedule on the morning of your visit.",
         "There is no combined online monastery pass. Admission is typically paid cash at each gate — commonly cited figures circulate online, but check on site. Official Great Meteoron site: meteoromonastery.gr. National tourism overview: visitgreece.gr. Tours are separate from gate admission; \"skip-the-line Meteora tickets\" are not a main official booking link.",
         "These are living Orthodox monasteries. Modest dress is required (men: no shorts/sleeveless; women: skirts preferred / follow posted rules at each house). Silence in the katholikon; no drones or disrespectful cliff posing.",
         "St Stephen has bridge access with fewer stairs; Holy Trinity and others involve steep climbs. Build a realistic day around two or three houses. Kalambaka is the logistics base for trains, buses, taxis, and hire cars on the monastery circuit road."
@@ -6558,7 +6558,7 @@
     "visit": {
       "intro": "Active Orthodox monasteries; cash per house; verify each closed day.",
       "hours": "Each monastery sets seasonal hours and a weekly closed day (e.g. Great Meteoron often closed Tue in summer; winter closures can be broader — verify meteoromonastery.gr and on-site notices). Do not assume all six are open the same day. Spring/autumn are kinder for hiking; winter mist is photogenic but trails slippery.",
-      "tickets": "No combined online monastery pass. Admission typically cash at each gate — check current EUR on site Official Great Meteoron: meteoromonastery.gr. Tours is not gate admission. Warn against \"skip-the-line Meteora tickets\" as main booking link.",
+      "tickets": "No combined online monastery pass. Admission typically cash at each gate — check the current EUR amount on site. Official Great Meteoron: meteoromonastery.gr. Tours are not gate admission; beware \"skip-the-line Meteora tickets\" as main booking link.",
       "dress": "Active Orthodox monasteries — modest dress. Men: no shorts or sleeveless tops. Women: skirts preferred at some houses; follow posted rules at the gate. Cover shoulders; silence in churches.",
       "duration": "Half day for two houses; full day for three with travel between. A six-house sweep in one day is usually rushed and disrespectful of hours.",
       "access": "Steep stairs and cliff paths at several houses. St Stephen is the easiest bridge access. Holy Trinity and others demand fitness. Wear grippy shoes; carry water.",
@@ -7219,7 +7219,7 @@
         "The Pantheon in Rome is the best-preserved ancient Roman temple dome, converted in 609 into the basilica of Santa Maria ad Martyres — Rome's highest-demand classical sacred interior, where Roman engineering and Christian worship still share one rotunda and oculus.",
         "Shoulders and knees covered; silence during services; do not lie on the floor for oculus shots when it blocks worship or safety.",
         "Tourist visits require official tickets via Musei Italiani only — portale.museiitaliani.it (site/app) or on-site offices/machines. Info: direzionemuseiroma.cultura.gov.it and cultura.gov.it. The Pantheon is not on Roma Pass / Omnia circuits per official notice. There is no skip-the-line fantasy product.",
-        "Under the MiC–Diocese of Rome agreement, the full admission fee was remodelled effective 1 July 2026 — check current EUR on Musei Italiani / Direzione Musei pages Reductions and free categories (under-18, Rome residents, first Sundays, etc.) follow MiC rules; free first Sundays have no online reservation — collect on site.",
+        "Under the MiC–Diocese of Rome agreement, the full admission fee was remodelled effective 1 July 2026 — check the current EUR amount on Musei Italiani / Direzione Musei pages. Reductions and free categories (under-18, Rome residents, first Sundays, etc.) follow MiC rules; free first Sundays have no online reservation — collect on site.",
         "Hours commonly run about 09:00–19:00 with earlier ticket-office close and last individual entry earlier — check direzionemuseiroma.cultura.gov.it. Mass windows (e.g. Saturday vigil / Sunday morning) allow free entry for worship — distinguish tourist ticket vs worship access. Liturgy can suspend ticket sales about an hour before. CoopCulture \"Oltre il Pantheon\" is an add-on tour, not the primary admission booking link."
       ],
       "highlights": [
@@ -9075,7 +9075,7 @@
     "religionSlugs": [
       "christian"
     ],
-    "summary": "Venice mosaic patriarchal cathedral — nominative timed Procuratoria tickets (tickets.basilicasanmarco.it). Basilica / Pala d’Oro / Museo-Loggia / Campanile are separate SKUs. avoid non-Procuratoria skip-line scalpers.",
+    "summary": "Venice mosaic patriarchal cathedral — nominative timed Procuratoria tickets (tickets.basilicasanmarco.it). Basilica / Pala d’Oro / Museo-Loggia / Campanile are separate SKUs. Avoid non-Procuratoria skip-line scalpers.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Venice%2C_Piazza_San_Marco_%28from_west_wing%29_3.jpg/1920px-Venice%2C_Piazza_San_Marco_%28from_west_wing%29_3.jpg",
     "heroCredit": "Armin Kleiner / Wikimedia Commons",
     "featured": true,
@@ -9095,7 +9095,7 @@
         "St Mark’s Basilica on Piazza San Marco is Venice’s mosaic patriarchal cathedral — gold vaults, Pala d’Oro, Museo and Loggia dei Cavalli, with the Campanile as a related but separate product. It is Italy’s Venice cathedral still filling the Christian monumental set after Milan and Florence Duomo.",
         "Think of it as a living Venetian state church and mosaic theology, not a golden Instagram dome only. Shoulders and knees covered; silence in the nave; large bags restricted when posted.",
         "Official tickets: Procuratoria di San Marco shop only — tickets.basilicasanmarco.it (info basilicasanmarco.it). Tickets are nominative from booking; Basilica entry, Pala d’Oro, Museo/Loggia, full ticket, and Campanile are separate SKUs. Prayer entry via designated door when offered. beware of non-Procuratoria “skip line” scalpers.",
-        "Visitor access uses timed slots via the official shop; worship and Sunday mornings can pause tourist flow in the nave (Museum/Loggia may remain the only visitor area — check current). Acqua alta can affect Piazza access; mosaic restoration may hide vault sections — say check current.",
+        "Visitor access uses timed slots via the official shop; worship and Sunday mornings can pause tourist flow in the nave (Museum/Loggia may remain the only visitor area — check current). Acqua alta can affect Piazza access; mosaic restoration may hide vault sections — check current notices.",
         "Plan for: timed nominative slot only; Campanile is a separate ticket (lift vs stairs); Venice access fee / day rules are city-level, not the Basilica ticket; build buffer for vaporetto and security screening."
       ],
       "highlights": [

@@ -600,4 +600,102 @@ export const flagship: Record<string, Flagship> = {
       ['Grand Palace and Wat Phra Kaew — official site', 'https://www.royalgrandpalace.th/en/buy-ticket'],
     ],
   },
+
+  'mont-saint-michel': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Sanctuary tradition from the 8th century; major medieval abbey complex'],
+      ['UNESCO', 'Mont-Saint-Michel and its Bay'],
+      ['Entry', 'Village free; abbey is a ticketed Centre des monuments nationaux visit'],
+      ['Typical visit', 'Half to full day; abbey interior 1.5–2 hours'],
+      ['Getting there', 'Official mainland parking, then the free Le Passeur shuttle'],
+    ],
+    faqs: [
+      ['Do I need a ticket to enter Mont-Saint-Michel?', 'No ticket is needed for the village commune, which is freely accessible. The abbey buildings at the summit require an abbey ticket through Centre des monuments nationaux channels — ignore apps claiming to sell “Mont entry”.'],
+      ['What are the abbey opening hours?', 'Typically 09:00–19:00 from May to August and 09:30–18:00 the rest of the year, closed 1 January, 1 May and 25 December, with last entry about an hour before closing. Confirm on the official abbey practical-information page before travel.'],
+      ['How do I get to the Mont?', 'Park in the official mainland parking and ride the free Le Passeur shuttle to the foot of the Mont, or walk the bridge causeway. From there the only way up to the abbey is on foot through the steep village streets.'],
+      ['Can I walk across the bay?', 'Only with an accredited guide. Tides and quicksand are real hazards, so never improvise a bay crossing on the sands.'],
+    ],
+    sources: [
+      ['Mont-Saint-Michel Abbey — practical information and tickets', 'https://www.abbaye-mont-saint-michel.fr/en/visit/practical-information'],
+    ],
+  },
+  'machu-picchu': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', '15th-century Inca citadel and sacred landscape'],
+      ['UNESCO', 'Historic Sanctuary of Machu Picchu'],
+      ['Entry', 'Timed circuit entry only; circuit, date and ID must match'],
+      ['Typical visit', '2–4 hours on circuit; a full day from Cusco'],
+      ['Tickets', 'Ministerio de Cultura Tu Boleto only; bus and treks separate'],
+    ],
+    faqs: [
+      ['Where do I buy Machu Picchu tickets?', 'Only through Peru’s Ministerio de Cultura Tu Boleto system, also linked from machupicchu.gob.pe. Your circuit, date and passport must match — ignore street and chat-app resellers.'],
+      ['How do I get to Machu Picchu?', 'Most visitors train from Cusco or the Sacred Valley to Machu Picchu Pueblo (Aguas Calientes), then take the shuttle bus up to the citadel gate. Bus tickets are separate, and treks require their own permits and authorised operators.'],
+      ['How long does a visit take?', 'Allow 2–4 hours on your assigned circuit. From Cusco it is often a 12-hour-plus door-to-door day unless you overnight in Aguas Calientes.'],
+      ['When should I book?', 'Well ahead for dry-season dawn slots, roughly May to September, which sell out first. Huayna Picchu and Machu Picchu Mountain are separate capped tickets when those routes are open.'],
+    ],
+    sources: [
+      ['Ministerio de Cultura — Tu Boleto (Llaqta Machupicchu)', 'https://tuboleto.cultura.pe/'],
+    ],
+  },
+  meteora: {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Medieval hermit settlement; Great Meteoron traditionally 14th century'],
+      ['UNESCO', 'Meteora, Mixed World Heritage'],
+      ['Houses', 'Six active Orthodox monasteries on rotating schedules'],
+      ['Typical visit', 'Half to full day for two or three houses'],
+      ['Tickets', 'Cash at each gate; no combined online pass'],
+    ],
+    faqs: [
+      ['Is there a combined Meteora ticket?', 'No. There is no combined online monastery pass — admission is typically paid in cash at each gate, so bring cash and check the current amount on site. Third-party “skip-the-line” products are tours, not official multi-house tickets.'],
+      ['Are all six monasteries open every day?', 'No. Each house sets its own seasonal hours and weekly closed day, so plan by the closed-day matrix and verify each house on the morning of your visit rather than assuming all six are open.'],
+      ['What should I wear?', 'Modest dress at every gate: men no shorts or sleeveless tops, women skirts preferred where posted. These are living Orthodox monasteries — keep silence in the katholikon.'],
+      ['How many monasteries can I visit in a day?', 'Two or three is a realistic pace; a six-house sweep is usually rushed. St Stephen has bridge access with fewer stairs, while Holy Trinity and others involve steep climbs. Base yourself in Kalambaka or Kastraki.'],
+    ],
+    sources: [
+      ['Great Meteoron — official visit page', 'https://www.meteoromonastery.gr/en/visit/'],
+    ],
+  },
+  'basilica-san-marco': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Consecrated', '1094, in its present Byzantine-form fabric'],
+      ['UNESCO', 'Venice and its Lagoon'],
+      ['Entry', 'Nominative timed Procuratoria tickets'],
+      ['Typical visit', '1–2 hours for Basilica plus Pala d’Oro or Museo'],
+      ['Good to know', 'Pala d’Oro, Museo-Loggia and Campanile are separate tickets'],
+    ],
+    faqs: [
+      ['Where do I buy St Mark’s Basilica tickets?', 'Only through the Procuratoria di San Marco shop at tickets.basilicasanmarco.it. Tickets are nominative and timed — arrive for your slot and ignore non-Procuratoria “skip line” scalpers.'],
+      ['Does one ticket cover everything?', 'No. Basilica entry, Pala d’Oro, Museo and Loggia dei Cavalli, and the Campanile are separate products as published in the official shop, so choose the combination you actually want.'],
+      ['Can I visit on a Sunday morning?', 'Tourist access yields to liturgy: on Sunday mornings and during services the nave may be closed to visitors, with the Museum and Loggia the only visitor areas when published. Check the current calendar before planning.'],
+      ['What should I wear?', 'Cover shoulders and knees and keep silence in the nave; large bags are restricted when posted. Build in buffer for vaporetto travel, security screening and possible acqua alta on the piazza.'],
+    ],
+    sources: [
+      ['Procuratoria di San Marco — official tickets', 'https://tickets.basilicasanmarco.it/'],
+      ['St Mark’s Basilica — official site', 'https://www.basilicasanmarco.it/'],
+    ],
+  },
+  'pantheon-rome': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Agrippan origins 27–25 BCE; Hadrianic rebuild, 2nd century'],
+      ['Consecrated', 'Santa Maria ad Martyres, 609'],
+      ['UNESCO', 'Within the Historic Centre of Rome'],
+      ['Typical visit', '45–90 minutes on a timed slot'],
+      ['Tickets', 'Musei Italiani only; not on Roma Pass or Omnia'],
+    ],
+    faqs: [
+      ['Where do I buy Pantheon tickets?', 'Only via Musei Italiani at portale.museiitaliani.it or on-site official offices and machines. The Pantheon is not on Roma Pass or Omnia circuits, and there is no legitimate skip-the-line product.'],
+      ['What are the opening hours?', 'Commonly about 09:00–19:00, with the ticket office and last individual entry earlier, and hours shifting around liturgy. Check the Direzione Musei pages for the current calendar.'],
+      ['Is entry free during Mass?', 'Worship windows allow free entry for liturgy, but that is worship access, not a sightseeing loophole — enter as a worshipper and keep silence. Ticket sales can pause about an hour before Mass.'],
+      ['What should I wear?', 'Cover shoulders and knees in this consecrated basilica, and do not lie on the floor for oculus photos where it blocks worship or safety. Rain through the oculus can leave the floor wet.'],
+    ],
+    sources: [
+      ['Musei Italiani — official Pantheon tickets', 'https://portale.museiitaliani.it'],
+      ['UNESCO — Historic Centre of Rome', 'https://whc.unesco.org/en/list/91/'],
+    ],
+  },
 }
