@@ -795,4 +795,104 @@ export const flagship: Record<string, Flagship> = {
       ['Chinese Temples Committee — Che Kung Temple, Sha Tin', 'https://www.ctc.org.hk/en/temple/%e6%b2%99%e7%94%b0%e8%bb%8a%e5%85%ac%e5%bb%9f/'],
     ],
   },
+  petra: {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Nabataean capital flourishing by the 1st century BCE–CE'],
+      ['UNESCO', 'Petra, inscribed 1985'],
+      ['Tickets', 'PDTRA PetraPass online or Wadi Musa Visitor Center'],
+      ['Typical visit', 'Full walking day for the Siq and Basin'],
+      ['Getting there', 'Road to Wadi Musa from Amman or Aqaba; most visitors overnight there'],
+    ],
+    faqs: [
+      ['Where do I buy Petra tickets?', 'Through the official PDTRA PetraPass site or the Wadi Musa Visitor Center; visitpetra.jo carries hours and fees. Passport or ID must match, and tickets are typically date-bound and non-transferable. A Jordan Pass may include Petra — check its inclusions and day count before relying on it.'],
+      ['How long do I need at Petra?', 'Allow a full walking day for the Siq, Al-Khazneh and the Basin highlights, and add hours for the Monastery climb. Multi-day tickets exist as official products if you need them — confirm on visitpetra.jo.'],
+      ['What are Petra opening hours?', 'Hours are seasonal and published on visitpetra.jo, with summer often opening earlier and last-entry rules applying. Petra by Night and special trails are separate timed tickets when scheduled, never assume nightly access.'],
+      ['Can I ride a horse or buggy through the Siq?', 'Regulated horse and buggy segments are optional — clarify rules and agree terms clearly at the gate. Otherwise expect long distances, stairs and sand or stone underfoot, and stay on marked trails without climbing façades.'],
+    ],
+    sources: [
+      ['PDTRA PetraPass — official online ticketing', 'https://petrapass.pdtra.gov.jo/'],
+      ['UNESCO — Petra', 'https://whc.unesco.org/en/list/326/'],
+    ],
+  },
+  'chichen-itza': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Major Terminal Classic / Postclassic Maya centre'],
+      ['UNESCO', 'Pre-Hispanic City of Chichen-Itza, inscribed 1988'],
+      ['Hours', 'Typically daily about 8:00–17:00; last entry often 16:00'],
+      ['Tickets', 'Official CATVI windows; INAH plus Yucatán state fees often both apply'],
+      ['Typical visit', '2–4 hours on site, plus road time'],
+    ],
+    faqs: [
+      ['Where do I buy Chichén Itzá tickets?', 'At the official CATVI ticket offices for the zone. INAH warns the federal fee is only part of the cost — Yucatán state fees are added for many visitors, with combined foreign-adult totals published around MXN 697 in 2026 notices. Confirm the current total at the window and ignore unofficial online resellers.'],
+      ['What are Chichén Itzá opening hours?', 'Typically daily about 8:00–17:00, with last entry often at 16:00 — some listings note earlier last access, so check the day’s board and INAH notices. Equinox operativos can change flows and close secondary complexes.'],
+      ['Can I climb El Castillo?', 'No. Climbing El Castillo (Temple of Kukulcán) has long been prohibited for conservation and safety. Stay behind barriers, do not touch reliefs, and follow INAH stewards.'],
+      ['How long does a visit take?', 'Allow 2–3 hours for the core, or 4 hours with a licensed guide and the wider groups, plus 2–3 hours road time each way from Cancún in traffic. Arrive at opening: shade is limited and midday heat is brutal.'],
+    ],
+    sources: [
+      ['INAH — Zona Arqueológica de Chichén Itzá', 'https://www.inah.gob.mx/zonas/146-zona-arqueologica-de-chichen-itza'],
+      ['UNESCO — Pre-Hispanic City of Chichen-Itza', 'https://whc.unesco.org/en/list/483/'],
+    ],
+  },
+  'acropolis-parthenon': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Classical Periclean programme, 5th century BCE, on an earlier sacred rock'],
+      ['UNESCO', 'Acropolis, Athens, inscribed 1987'],
+      ['Tickets', 'Timed Acropolis & Slopes e-tickets via hhticket.gr only'],
+      ['Typical visit', '2–3 hours on the rock; the museum is a separate visit'],
+      ['Getting there', 'Athens Metro to Acropoli or Monastiraki, then uphill on foot'],
+    ],
+    faqs: [
+      ['Where do I buy Acropolis tickets?', 'Only through the official Hellenic Heritage e-ticket portal, hhticket.gr, for timed Acropolis & Slopes entry. Ministry notices warn that “skip the line” Acropolis ads are misleading — there is no such official product. Unified multi-site tickets exist; check inclusions.'],
+      ['Is the Acropolis Museum included?', 'No. The Acropolis Museum on the southern slope is a separate ticketed visit. Doing the rock and the museum well on the same day needs a separate half-block of time for each — plan it, do not sprint it.'],
+      ['What are Acropolis opening hours?', 'Archaeological-site hours are seasonal and change with daylight, so check current listings on hhticket.gr. Timed slots are mandatory; arrive about 30 minutes early for security, and prefer early slots in summer when the marble heat is intense.'],
+      ['How long does a visit take?', 'Allow 2–3 hours on the rock for the Parthenon, Propylaea, Erechtheion and Temple of Athena Nike within your timed window. Stay behind barriers, do not climb marble, and wear shoes with grip — worn or wet marble is slippery.'],
+    ],
+    sources: [
+      ['Hellenic Heritage e-tickets — Acropolis & Slopes', 'https://hhticket.gr/'],
+      ['UNESCO — Acropolis, Athens', 'https://whc.unesco.org/en/list/404/'],
+    ],
+  },
+  'kinkaku-ji': {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Ashikaga Yoshimitsu’s villa begun 1397; pavilion rebuilt 1955 after the 1950 fire'],
+      ['UNESCO', 'Part of Historic Monuments of Ancient Kyoto, inscribed 1994'],
+      ['Hours', 'Commonly 09:00–17:00 daily year-round'],
+      ['Tickets', 'Paid admission at the gate; no official skip-line e-ticket'],
+      ['Typical visit', '45–90 minutes on the one-way garden path'],
+    ],
+    faqs: [
+      ['What are Kinkaku-ji opening hours?', 'Commonly 09:00–17:00 daily year-round — verify on the official Shōkoku-ji access page, as hours may change for special exhibitions. Arriving at opening is the best way to thin the coach waves.'],
+      ['Where do I buy Kinkaku-ji tickets?', 'At the gate. Cash and the temple’s Omairi Pay are commonly accepted for admission — check the current amount on shokoku-ji.jp. There is no official skip-line e-ticket; third-party listings are tours or transport.'],
+      ['Can I go inside the Golden Pavilion?', 'No. Kinkaku-ji is an active Rinzai Zen temple and visitors view the pavilion from the garden path only; there is no public interior entry. Keep voices quiet and stay behind the pond-edge barriers.'],
+      ['How long does a visit take?', 'Allow 45–90 minutes for the one-way circuit; photo stops at Mirror Pond create queues. Beyond the pavilion viewpoint there are steps, so wheelchairs and strollers typically turn back there, and there are no on-site lockers.'],
+    ],
+    sources: [
+      ['Kinkaku-ji — official access and admission (Shōkoku-ji)', 'https://www.shokoku-ji.jp/en/kinkakuji/access/'],
+      ['UNESCO — Historic Monuments of Ancient Kyoto', 'https://whc.unesco.org/en/list/688/'],
+    ],
+  },
+  alhambra: {
+    lastChecked: '14 December 2026',
+    factBox: [
+      ['Founded', 'Nasrid dynasty palace-city, 13th–15th century'],
+      ['UNESCO', 'Alhambra, Generalife and Albayzín, Granada, inscribed 1984'],
+      ['Hours', 'Day visit commonly 08:30–18:00 in winter, 08:30–20:00 in summer'],
+      ['Tickets', 'Patronato official site only; nominative, original ID required'],
+      ['Typical visit', '3–5 hours; Nasrid Palaces at the exact ticket time'],
+    ],
+    faqs: [
+      ['Where do I buy Alhambra tickets?', 'Only from the Patronato de la Alhambra y Generalife official ticket site. Tickets are nominative and need the original DNI or passport with the QR code; beware third-party “skip line / guaranteed Nasrid” scalpers. Nasrid slots can sell out weeks ahead in peak season.'],
+      ['What are Alhambra opening hours?', 'The day visit commonly runs 08:30–18:00 from 15 October to 31 March and 08:30–20:00 from 1 April to 14 October — verify on the Patronato site. Night and Gardens-only products follow separate windows, and the site closes on 25 December and 1 January when published.'],
+      ['What happens if I am late for the Nasrid Palaces?', 'Entry is at the exact time printed on your ticket, so build in buffer before your slot — late arrival can mean missing the Palaces. Plan the Alcazaba and Generalife around that fixed gate time.'],
+      ['How long does a visit take?', 'Allow 3–5 hours for the full monumental circuit of Alcazaba, Nasrid Palaces, Partal and Generalife. Under-12s still need their own ticket even when a free tier applies, and Alcazaba routes can change for conservation, so recheck Patronato notices.'],
+    ],
+    sources: [
+      ['Patronato de la Alhambra y Generalife — official tickets', 'https://tickets.alhambra-patronato.es/'],
+      ['UNESCO — Alhambra, Generalife and Albayzín, Granada', 'https://whc.unesco.org/en/list/314/'],
+    ],
+  },
 }
