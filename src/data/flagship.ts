@@ -895,4 +895,104 @@ export const flagship: Record<string, Flagship> = {
       ['UNESCO — Alhambra, Generalife and Albayzín, Granada', 'https://whc.unesco.org/en/list/314/'],
     ],
   },
+  'western-wall': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Herodian retaining wall of the Temple Mount, 1st century BCE'],
+      ['UNESCO', 'Old City of Jerusalem and its Walls, inscribed 1981'],
+      ['Hours', 'Prayer plaza typically open 24 hours a day, after security screening'],
+      ['Entry', 'Free; Western Wall Tunnels are a separate ticketed product'],
+      ['Dress', 'Modest dress; men cover their heads in the prayer area'],
+    ],
+    faqs: [
+      ['Is the Western Wall free to visit?', 'Yes. Entry to the prayer plaza is free and it is typically open 24 hours a day, but every visitor passes a security checkpoint with bag inspection. Do not buy plaza “tickets” from street sellers; the Western Wall Tunnels are a separate paid product booked through official channels.'],
+      ['What should I wear at the Western Wall?', 'Dress modestly with covered shoulders and knees. Men should cover their heads in the prayer area — free paper kippot are usually offered — and wraps are often available at the entrances.'],
+      ['Can I take photos at the Western Wall?', 'On Shabbat (Friday sunset to Saturday nightfall) and major Jewish holidays, photography and electronic devices are prohibited in the plaza — keep phones out of sight. At other times, do not photograph worshippers without clear consent.'],
+      ['How do I get to the Western Wall?', 'The most direct approach is via Dung Gate, which is also the primary wheelchair route. From Jaffa Gate or Zion Gate it is a 15–20 minute walk through the Old City. The plaza has separate men’s and women’s prayer sections; egalitarian prayer options exist nearby at Robinson’s Arch.'],
+    ],
+    sources: [
+      ['Western Wall Heritage Foundation — visitor information', 'https://english.thekotel.org/visitor-information/'],
+      ['UNESCO — Old City of Jerusalem and its Walls', 'https://whc.unesco.org/en/list/148/'],
+    ],
+  },
+  'ginkaku-ji': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Ashikaga Yoshimasa’s Higashiyama villa; Rinzai Zen temple of the Shōkoku-ji lineage'],
+      ['UNESCO', 'Part of Historic Monuments of Ancient Kyoto, inscribed 1994'],
+      ['Hours', 'Summer (1 Mar–30 Nov) 8:30 a.m.–5:00 p.m.; winter (1 Dec–28 Feb) 9:00 a.m.–4:30 p.m.'],
+      ['Tickets', 'Gate admission: general 1,000 yen; primary/middle school 500 yen'],
+      ['Typical visit', 'About 30 minutes on the garden circuit'],
+    ],
+    faqs: [
+      ['What are Ginkaku-ji opening hours?', 'Summer (1 March–30 November) 8:30 a.m.–5:00 p.m. and winter (1 December–28 February) 9:00 a.m.–4:30 p.m., open all year round per the official Shōkoku-ji access page. Admission hours may change for special exhibitions, so arrive with margin before closing.'],
+      ['How much is Ginkaku-ji admission?', 'General admission is 1,000 yen and primary and middle school students 500 yen at the gate, with no group discount. Fees may change for special exhibitions — confirm on the official access page.'],
+      ['Can I go inside the Silver Pavilion?', 'No. On ordinary days you visit the moss and sand gardens; the Kannonden (the pavilion itself) is not open to the public. Selected buildings open only during special spring and autumn viewings — check the official FAQ.'],
+      ['Is Ginkaku-ji the same ticket as Kinkaku-ji?', 'No. Ginkaku-ji (Silver Pavilion) and Kinkaku-ji (Golden Pavilion) are sister Shōkoku-ji-group temples with separate sites, gates and admissions. City Bus to Ginkakuji-michi or Ginkakuji-mae serves Ginkaku-ji; confirm route numbers on the day.'],
+    ],
+    sources: [
+      ['Ginkaku-ji — official access and admission (Shōkoku-ji)', 'https://www.shokoku-ji.jp/en/ginkakuji/access/'],
+      ['UNESCO — Historic Monuments of Ancient Kyoto', 'https://whc.unesco.org/en/list/688/'],
+    ],
+  },
+  stonehenge: {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Neolithic / Bronze Age ceremonial monument on Salisbury Plain'],
+      ['UNESCO', 'Stonehenge, Avebury and Associated Sites, inscribed 1986'],
+      ['Tickets', 'Timed English Heritage tickets only; book ahead in summer'],
+      ['Typical visit', '2–3 hours including visitor centre and shuttle'],
+      ['Getting there', 'Visitor centre west of Amesbury, then shuttle to the stones'],
+    ],
+    faqs: [
+      ['Where do I buy Stonehenge tickets?', 'Only through English Heritage — its Stonehenge page and bookings site. Membership and overseas visitor passes may apply, and inner-circle or special access are separate products when offered. Avoid unofficial resellers and check current GBP rates on the official booking pages.'],
+      ['How long does a Stonehenge visit take?', 'Allow 2–3 hours including the visitor centre exhibition and Neolithic houses, the shuttle to the stones, and time on the rope-line circuit. Last entry is earlier than closing, so check English Heritage opening times for your date.'],
+      ['Can I walk among the stones at Stonehenge?', 'Standard tickets stay behind the ropes and climbing the stones is never allowed. Stone Circle Experience and solstice or equinox access are separate regimes with their own rules — read the English Heritage notices if that is your goal.'],
+      ['How do I get to Stonehenge?', 'Arrive at the English Heritage visitor centre west of Amesbury, then take the shuttle to the stones; there is no casual roadside pull-up to the circle and A303 views are not entry. Common patterns are train to Salisbury then the Stonehenge Tour bus or a taxi, or driving to visitor-centre parking. Dress for exposed plain weather.'],
+    ],
+    sources: [
+      ['English Heritage — Stonehenge (official)', 'https://www.english-heritage.org.uk/visit/places/stonehenge/'],
+      ['UNESCO — Stonehenge, Avebury and Associated Sites', 'https://whc.unesco.org/en/list/373/'],
+    ],
+  },
+  'cologne-cathedral': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Gothic cathedral begun 1248; completed 1880'],
+      ['UNESCO', 'Cologne Cathedral, inscribed 1996'],
+      ['Hours', 'Tourist visiting usually 10:00–17:45; Sundays/feast days 13:30–16:30'],
+      ['Tickets', 'Tourist visits ticketed since 1 July 2026 via tickets.koelner-dom.de'],
+      ['Entry', 'Prayer, services and candle-lighting free via the north entrance'],
+    ],
+    faqs: [
+      ['Do I need a ticket for Cologne Cathedral?', 'For tourist sightseeing (Besichtigung), yes — since 1 July 2026 interior tourist visits require a ticket from the official portal, tickets.koelner-dom.de, or the on-site central ticket office. Tower ascent and the treasury (Domschatzkammer) are separate products or combos. Check current EUR prices on the official portal.'],
+      ['Can I enter Cologne Cathedral free to pray?', 'Yes. Attending a service, personal prayer, or lighting a candle at the Schmuckmadonna needs no ticket — use the free north entrance on the Hauptbahnhof side, generally open outside services from about 6:00 a.m. to 8:00 p.m. per the Dom FAQ.'],
+      ['What are Cologne Cathedral tourist visiting hours?', 'Usually daily 10:00–17:45 with last entry 17:30, and on Sundays and church feast days 13:30–16:30 with last entry 16:15, outside liturgical times. Liturgy can cut tourist access, so verify on koelner-dom.de for the day you visit.'],
+      ['How long does a visit take?', 'Allow 1–2 hours for the ticketed nave circuit, including the Shrine of the Three Kings. The south tower is 533 steps with no lift — plan about 30–45 minutes — and the treasury is a separate indoor visit. The cathedral is immediately beside Köln Hauptbahnhof; no large suitcases in the nave.'],
+    ],
+    sources: [
+      ['Kölner Dom — official tickets and FAQ', 'https://tickets.koelner-dom.de/'],
+      ['UNESCO — Cologne Cathedral', 'https://whc.unesco.org/en/list/292/'],
+    ],
+  },
+  'florence-duomo': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Cathedral consecrated 1436; Brunelleschi dome'],
+      ['UNESCO', 'Historic Centre of Florence, inscribed 1982'],
+      ['Entry', 'Cathedral floor free; Opera Passes for Dome and companion monuments'],
+      ['Tickets', 'Brunelleschi / Giotto / Ghiberti Passes via tickets.duomo.firenze.it only'],
+      ['Typical visit', '30–60 minutes for the nave; half a day or more with a Pass'],
+    ],
+    faqs: [
+      ['Is Florence Cathedral free to enter?', 'The cathedral floor is free — you do not need a Pass to enter the nave when it is open to visitors. The Dome, Bell Tower, Baptistery, Museum and Santa Reparata require a paid Opera Pass from the official shop, tickets.duomo.firenze.it; avoid non-Opera resellers.'],
+      ['Which Florence Duomo Pass do I need?', 'The Brunelleschi Pass covers all monuments including the Dome; the Giotto Pass covers the Bell Tower, Baptistery, Museum and Santa Reparata; the Ghiberti Pass covers the Baptistery, Museum and Santa Reparata. Passes are valid for 3 calendar days from the selected date, and Dome and Bell Tower use timed slots — book the Dome slot early.'],
+      ['What are Florence Cathedral opening hours?', 'The cathedral commonly has Monday–Saturday visitor windows and is closed to tourist visiting on Sundays and major feasts for worship; Pass monuments follow timed slots and seasonal calendars, and the Museo dell’Opera is closed the first Tuesday of the month when published. Verify current hours on duomo.firenze.it.'],
+      ['How hard is the Florence Dome climb?', 'It is many steps with no lift, unsuitable for limited mobility and some medical conditions — plan accordingly and follow Opera luggage rules before entry. Shoulders and knees must be covered in the nave. Allow half a day or more if you combine the climb with the other Pass monuments.'],
+    ],
+    sources: [
+      ['Opera di Santa Maria del Fiore — official tickets', 'https://tickets.duomo.firenze.it/en/'],
+      ['UNESCO — Historic Centre of Florence', 'https://whc.unesco.org/en/list/174/'],
+    ],
+  },
 }
