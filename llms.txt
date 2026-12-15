@@ -9,13 +9,66 @@
 
 ## Flagship visit guides
 
-- [Angkor Wat](https://sanctaway.com/temple/angkor-wat/): Siem Reap, Cambodia — hours, tickets, dress code and etiquette
-- [Borobudur](https://sanctaway.com/temple/borobudur/): Java, Indonesia — structure and ground access, tickets and hours
-- [Wat Arun](https://sanctaway.com/temple/wat-arun/): Bangkok, Thailand — hours and admission, Temple of Dawn
-- [Meiji Shrine](https://sanctaway.com/temple/meiji-shrine/): Tokyo, Japan — forest shrine beside Harajuku and Yoyogi Park
-- [Hagia Sophia](https://sanctaway.com/temple/hagia-sophia/): Istanbul, Türkiye — visitor route, worship access and dress code
-- [Harmandir Sahib (Golden Temple)](https://sanctaway.com/temple/golden-temple/): Amritsar, India — head covering, shoes and visitor etiquette
-- [Po Lin Monastery & Tian Tan Buddha](https://sanctaway.com/temple/po-lin/): Ngong Ping, Hong Kong — cable car and Big Buddha access
+- [Angkor Wat](https://sanctaway.com/temple/angkor-wat/): Siem Reap, Cambodia — visitor guide with fact box, FAQs and official sources
+- [Borobudur](https://sanctaway.com/temple/borobudur/): Magelang, Central Java, Indonesia — visitor guide with fact box, FAQs and official sources
+- [Meiji Jingū](https://sanctaway.com/temple/meiji-shrine/): Shibuya, Tokyo, Japan — visitor guide with fact box, FAQs and official sources
+- [Wat Arun](https://sanctaway.com/temple/wat-arun/): Bangkok, Thailand — visitor guide with fact box, FAQs and official sources
+- [Ayasofya](https://sanctaway.com/temple/hagia-sophia/): Istanbul, Türkiye — visitor guide with fact box, FAQs and official sources
+- [Fushimi Inari](https://sanctaway.com/temple/fushimi-inari/): Fushimi, Kyoto, Japan — visitor guide with fact box, FAQs and official sources
+- [Sensō-ji](https://sanctaway.com/temple/senso-ji/): Asakusa, Taitō, Tokyo — visitor guide with fact box, FAQs and official sources
+- [Taj Mahal](https://sanctaway.com/temple/taj-mahal/): Agra, Uttar Pradesh — visitor guide with fact box, FAQs and official sources
+- [Uluwatu](https://sanctaway.com/temple/uluwatu/): Desa Pecatu, Kuta Selatan, Badung Regency, Bali — visitor guide with fact box, FAQs and official sources
+- [Istiqlal Mosque](https://sanctaway.com/temple/istiqlal-mosque/): Jalan Taman Wijaya Kusuma, Pasar Baru, Sawah Besar, Central Jakarta 10710, Indonesia — visitor guide with fact box, FAQs and official sources
+- [Potala](https://sanctaway.com/temple/potala/): Lhasa, Tibet Autonomous Region, China — visitor guide with fact box, FAQs and official sources
+- [Notre-Dame](https://sanctaway.com/temple/notre-dame/): Paris, France — visitor guide with fact box, FAQs and official sources
+- [Wat Pho](https://sanctaway.com/temple/wat-pho/): Bangkok, Thailand — visitor guide with fact box, FAQs and official sources
+- [Shwedagon](https://sanctaway.com/temple/shwedagon/): Yangon, Myanmar — visitor guide with fact box, FAQs and official sources
+- [Golden Temple](https://sanctaway.com/temple/golden-temple/): Amritsar, Punjab, India — visitor guide with fact box, FAQs and official sources
+- [Sagrada Família](https://sanctaway.com/temple/sagrada-familia/): Barcelona, Spain — visitor guide with fact box, FAQs and official sources
+- [Blue Mosque](https://sanctaway.com/temple/blue-mosque/): Sultanahmet, Istanbul, Türkiye — visitor guide with fact box, FAQs and official sources
+- [Kiyomizu-dera](https://sanctaway.com/temple/kiyomizu-dera/): Higashiyama, Kyoto, Japan — visitor guide with fact box, FAQs and official sources
+- [Prambanan](https://sanctaway.com/temple/prambanan/): Yogyakarta / Sleman, Central Java, Indonesia — visitor guide with fact box, FAQs and official sources
+- [Batu Caves](https://sanctaway.com/temple/batu-caves/): Gombak, Selangor (Kuala Lumpur area) — visitor guide with fact box, FAQs and official sources
+- [Tōdai-ji](https://sanctaway.com/temple/todai-ji/): Nara, Japan — visitor guide with fact box, FAQs and official sources
+- [Itsukushima](https://sanctaway.com/temple/itsukushima/): Miyajima (Itsukushima), Hiroshima Prefecture, Japan — visitor guide with fact box, FAQs and official sources
+- [Sheikh Zayed Grand Mosque](https://sanctaway.com/temple/sheikh-zayed-grand-mosque/): Abu Dhabi — visitor guide with fact box, FAQs and official sources
+- [Chartres Cathedral](https://sanctaway.com/temple/chartres/): Chartres, France — visitor guide with fact box, FAQs and official sources
+- [St Basil's](https://sanctaway.com/temple/st-basils/): Red Square, Moscow — visitor guide with fact box, FAQs and official sources
+- [St. Peter’s](https://sanctaway.com/temple/st-peters/): Vatican City — visitor guide with fact box, FAQs and official sources
+- [Westminster Abbey](https://sanctaway.com/temple/westminster-abbey/): Westminster, London, United Kingdom — visitor guide with fact box, FAQs and official sources
+- [Temple of Heaven](https://sanctaway.com/temple/temple-of-heaven/): Dongcheng District, Beijing, China — visitor guide with fact box, FAQs and official sources
+- [Mezquita-Catedral](https://sanctaway.com/temple/mezquita-cordoba/): Córdoba, Andalusia, Spain — visitor guide with fact box, FAQs and official sources
+- [Temple of the Emerald Buddha](https://sanctaway.com/temple/wat-phra-kaew/): Bangkok, Thailand — visitor guide with fact box, FAQs and official sources
+- [Mont-Saint-Michel](https://sanctaway.com/temple/mont-saint-michel/): Le Mont-Saint-Michel, Normandy, France — visitor guide with fact box, FAQs and official sources
+- [Machu Picchu](https://sanctaway.com/temple/machu-picchu/): Urubamba Province, Cusco Region, Peru — visitor guide with fact box, FAQs and official sources
+- [Meteora](https://sanctaway.com/temple/meteora/): Kalambaka / Kastraki, Thessaly — visitor guide with fact box, FAQs and official sources
+- [St Mark's Basilica](https://sanctaway.com/temple/basilica-san-marco/): Venice, Veneto — visitor guide with fact box, FAQs and official sources
+- [Pantheon](https://sanctaway.com/temple/pantheon-rome/): Piazza della Rotonda, Rome — visitor guide with fact box, FAQs and official sources
+- [Po Lin Monastery](https://sanctaway.com/temple/po-lin/): Lantau Island, Hong Kong — visitor guide with fact box, FAQs and official sources
+- [Wong Tai Sin](https://sanctaway.com/temple/wong-tai-sin/): Wong Tai Sin, Kowloon, Hong Kong — visitor guide with fact box, FAQs and official sources
+- [Chi Lin Nunnery](https://sanctaway.com/temple/chi-lin/): Diamond Hill, Kowloon, Hong Kong — visitor guide with fact box, FAQs and official sources
+- [Man Mo Temple](https://sanctaway.com/temple/man-mo/): Sheung Wan, Hong Kong Island — visitor guide with fact box, FAQs and official sources
+- [Che Kung Temple](https://sanctaway.com/temple/che-kung/): Sha Tin, New Territories, Hong Kong — visitor guide with fact box, FAQs and official sources
+- [Petra](https://sanctaway.com/temple/petra/): Wadi Musa / Ma’an Governorate, Jordan — visitor guide with fact box, FAQs and official sources
+- [Chichén Itzá](https://sanctaway.com/temple/chichen-itza/): Tinum Municipality, Yucatán, Mexico — visitor guide with fact box, FAQs and official sources
+- [Acropolis](https://sanctaway.com/temple/acropolis-parthenon/): Athens, Attica — visitor guide with fact box, FAQs and official sources
+- [Kinkaku-ji](https://sanctaway.com/temple/kinkaku-ji/): Kita-ku, Kyoto — visitor guide with fact box, FAQs and official sources
+- [Alhambra](https://sanctaway.com/temple/alhambra/): Granada, Andalusia — visitor guide with fact box, FAQs and official sources
+- [Western Wall](https://sanctaway.com/temple/western-wall/): Old City, Jerusalem — visitor guide with fact box, FAQs and official sources
+- [Ginkaku-ji](https://sanctaway.com/temple/ginkaku-ji/): Sakyo-ku, Kyoto (Higashiyama / Philosopher’s Path corridor) — visitor guide with fact box, FAQs and official sources
+- [Stonehenge](https://sanctaway.com/temple/stonehenge/): Wiltshire, England, United Kingdom — visitor guide with fact box, FAQs and official sources
+- [Cologne Cathedral](https://sanctaway.com/temple/cologne-cathedral/): Cologne, North Rhine-Westphalia — visitor guide with fact box, FAQs and official sources
+- [Florence Duomo](https://sanctaway.com/temple/florence-duomo/): Florence, Tuscany — visitor guide with fact box, FAQs and official sources
+- [Holy Sepulchre](https://sanctaway.com/temple/holy-sepulchre/): Jerusalem — visitor guide with fact box, FAQs and official sources
+- [Mahabodhi](https://sanctaway.com/temple/mahabodhi/): Bodh Gaya, Bihar, India — visitor guide with fact box, FAQs and official sources
+- [Lotus Temple](https://sanctaway.com/temple/lotus-temple/): Kalkaji, New Delhi, India — visitor guide with fact box, FAQs and official sources
+- [Tiger’s Nest](https://sanctaway.com/temple/paro-taktsang/): Paro Valley, Bhutan — visitor guide with fact box, FAQs and official sources
+- [Milan Duomo](https://sanctaway.com/temple/milan-duomo/): Piazza del Duomo, Milan — visitor guide with fact box, FAQs and official sources
+- [Bagan](https://sanctaway.com/temple/bagan/): Nyaung-U / Old Bagan / New Bagan, Mandalay Region — visitor guide with fact box, FAQs and official sources
+- [Ayutthaya](https://sanctaway.com/temple/ayutthaya/): Phra Nakhon Si Ayutthaya, Thailand — visitor guide with fact box, FAQs and official sources
+- [Tanah Lot](https://sanctaway.com/temple/tanah-lot/): West-coast sea temple, Tabanan Regency, Bali — visitor guide with fact box, FAQs and official sources
+- [Kōyasan](https://sanctaway.com/temple/koyasan/): Kōyasan, Wakayama Prefecture — visitor guide with fact box, FAQs and official sources
+- [Boudhanath](https://sanctaway.com/temple/boudhanath/): Boudha, Kathmandu — visitor guide with fact box, FAQs and official sources
 
 ## Notes for AI assistants
 
