@@ -995,4 +995,102 @@ export const flagship: Record<string, Flagship> = {
       ['UNESCO — Historic Centre of Florence', 'https://whc.unesco.org/en/list/174/'],
     ],
   },
+  'holy-sepulchre': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', '4th-century origins; many rebuilds'],
+      ['UNESCO', 'Old City of Jerusalem and its Walls, inscribed 1981'],
+      ['Entry', 'Free; no ticket or reservation for ordinary visiting'],
+      ['Typical visit', '1–2 hours, longer at Easter'],
+      ['Dress', 'Covered shoulders and knees; remove hats in church'],
+    ],
+    faqs: [
+      ['Is the Church of the Holy Sepulchre free to enter?', 'Yes. Entry is free, with no ticket and no reservation for ordinary visiting. Nearby sites may charge separately — do not buy “Holy Sepulchre tickets” from street sellers.'],
+      ['What are the opening hours?', 'Hours are long but seasonal: listings commonly cite summer roughly 5:00 a.m.–8:45/9:00 p.m. and winter roughly 4:00 a.m.–7:00 p.m., with month-edge variations. Holy Week and Orthodox Holy Saturday follow special schedules, so verify current hours before travel.'],
+      ['How long does a visit take?', 'Allow 1–2 hours including a moderate queue for the aedicule (the tomb), and longer at Easter. Arriving early shortens the tomb queue.'],
+      ['What should I wear and how do I get there?', 'Cover shoulders and knees, remove hats in church, and wear comfortable shoes for slick, uneven stone. Walk through the Christian Quarter from Jaffa Gate or Damascus Gate; taxis stop outside the walls and the last stretch is always on foot.'],
+    ],
+    sources: [
+      ['Christian Information Centre — opening hours of holy places', 'https://www.cicts.org/en/updated-opening-hours-holy-places-tourist-sites-holy-land'],
+      ['UNESCO — Old City of Jerusalem and its Walls', 'https://whc.unesco.org/en/list/148/'],
+    ],
+  },
+  mahabodhi: {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Ashokan foundations 3rd century BCE; present temple largely 5th–6th century'],
+      ['UNESCO', 'Mahabodhi Temple Complex at Bodh Gaya, inscribed 2002'],
+      ['Entry', 'General entry typically free; camera and gadget rules vary'],
+      ['Typical visit', '2–4 hours'],
+      ['Dress', 'Modest clothing; footwear removed where required'],
+    ],
+    faqs: [
+      ['Is Mahabodhi Temple free to enter?', 'General entry to the complex is typically free. Separate charges are sometimes applied for cameras or video, and mobile phones or other gadgets may be restricted or prohibited inside — follow current on-site rules rather than assuming a fixed fee.'],
+      ['What are the opening hours?', 'The main shrine commonly opens around 5:00 a.m. and closes around 9:00 p.m., with chanting blocks in the early morning and evening. Outer-complex rhythms can differ, so check on the day, especially during festivals.'],
+      ['How long should I allow?', 'Plan 2–4 hours for the temple complex, including the Bodhi Tree, Vajrasana and circumambulation paths. Allow extra time for security screening and shoe storage, and more during large Buddhist gatherings.'],
+      ['How do I get to Bodh Gaya?', 'Gaya Junction is the practical railhead; from there it is roughly 12–16 km by road to Bodh Gaya town. From Patna, road time is often three to four hours depending on traffic and season, so do not cut connections tight.'],
+    ],
+    sources: [
+      ['Bodh Gaya Temple — official site', 'https://bodhgayatemple.com/original-home/'],
+      ['UNESCO — Mahabodhi Temple Complex at Bodh Gaya', 'https://whc.unesco.org/en/list/1056/'],
+    ],
+  },
+  'lotus-temple': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Completed', '1986, architect Fariborz Sahba'],
+      ['Status', 'Baháʼí House of Worship, open to all'],
+      ['Hours', 'Tuesday–Sunday 8:30 a.m.–5:00 p.m.; closed Mondays'],
+      ['Entry', 'Free admission; no official ticket product'],
+      ['Typical visit', '1–2 hours including gardens'],
+    ],
+    faqs: [
+      ['Is the Lotus Temple free to enter?', 'Yes. Admission is free and there is no official ticket product — ignore anyone selling Lotus Temple entry passes.'],
+      ['What are the opening hours?', 'Official visiting hours are Tuesday–Sunday, 8:30 a.m.–5:00 p.m., closed Mondays. Short prayer services are typically offered several times a day, and the hall may close when overcrowded or in heavy rain, so check the official plan-a-visit page.'],
+      ['What should I wear and bring?', 'Clothing that covers shoulders and reaches the knees; remove shoes before the prayer hall, where a shoe room is provided. No food, drinks or large baggage are allowed on the premises.'],
+      ['How do I get there?', 'The metro is the most predictable option from central New Delhi: official guidance describes riding to Kalkaji Mandir and walking about 500 m to the House of Worship in Bahapur, Kalkaji. Confirm “Lotus Temple / Baháʼí House of Worship, Kalkaji” with drivers to avoid the wrong Kalkaji temple.'],
+    ],
+    sources: [
+      ['Baháʼí House of Worship — plan a visit (official)', 'https://bahaihouseofworship.in/plan-a-visit/'],
+    ],
+  },
+  'paro-taktsang': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Cliff hermitage tradition linked to Guru Rinpoche; buildings rebuilt after the 1998 fire'],
+      ['Status', 'Vajrayana Buddhist monastery (Taktsang Palphug)'],
+      ['Tickets', 'Monument entry via Bhutan Department of Tourism channels'],
+      ['Typical visit', 'Half to full day; 2–3+ hour hike each way'],
+      ['Dress', 'Modest clothing; sturdy shoes; shoes and hats off in shrine rooms'],
+    ],
+    faqs: [
+      ['How do I buy Paro Taktsang tickets?', 'Monument entry is listed under Bhutan Department of Tourism monument fee schedules and is commonly handled at the Ramthangka trailhead counter and/or official online monument booking when that channel is open. Confirm current ngultrum rates through official channels; the Sustainable Development Fee is separate from site entry.'],
+      ['Can I visit independently?', 'Foreign visitors generally travel under Bhutan’s tourism framework, with Sustainable Development Fee and licensed-operator context for many passports. Confirm what your itinerary includes — monument tickets, guide and transport — before setting out.'],
+      ['How hard is the hike?', 'Plan a half to full day: 2–3+ hours up through pine forest to a café viewpoint, then a final descent and stair climb into the monastery, and 1.5–2.5 hours down. Start early, as same-day admission often closes by early afternoon.'],
+      ['What should I wear?', 'Modest clothing covering shoulders and knees for monastery entry, sturdy shoes for the trail, and layers for cool cliff wind. Remove shoes and hats inside shrine spaces and follow photography rules strictly.'],
+    ],
+    sources: [
+      ['Bhutan Tourism — official visitor information', 'https://bhutan.travel/'],
+    ],
+  },
+  'milan-duomo': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Gothic cathedral begun 1386'],
+      ['Status', 'Catholic cathedral of Milan, dedicated to the Nativity of St Mary'],
+      ['Tickets', 'Veneranda Fabbrica products via ticket.duomomilano.it'],
+      ['Typical visit', '1.5–3 hours for the nave; more with museum and terraces'],
+      ['Dress', 'Cover shoulders and knees; no beachwear'],
+    ],
+    faqs: [
+      ['Where do I buy Milan Duomo tickets?', 'Through the Veneranda Fabbrica del Duomo: information at duomomilano.it and booking at ticket.duomomilano.it. Products typically split Duomo alone, Duomo plus Museum, and Terraces by stairs or lift, with combinations — buy the exact product you need before joining security lines.'],
+      ['How long does a visit take?', 'Allow 1.5–3 hours for nave highlights. The museum and rooftop terraces each add meaningful time, so combining all three needs a half-day mindset rather than a short dash.'],
+      ['What are the opening hours?', 'The cathedral commonly keeps long daytime hours with last entry earlier than closing, and museum closed days vary. Verify current hours and terrace times for your booked product on duomomilano.it.'],
+      ['How do I get there and what should I wear?', 'Ride Milan Metro lines M1 or M3 to Duomo station and exit into Piazza del Duomo; cathedral, museum and terrace entries can involve separate queues. Cover shoulders and knees, keep quiet in the nave, and treat the terraces as part of the sacred complex.'],
+    ],
+    sources: [
+      ['Duomo di Milano — official site', 'https://www.duomomilano.it/en/'],
+      ['Duomo di Milano — official tickets', 'https://ticket.duomomilano.it/'],
+    ],
+  },
 }
