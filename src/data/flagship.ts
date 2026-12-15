@@ -1093,4 +1093,104 @@ export const flagship: Record<string, Flagship> = {
       ['Duomo di Milano — official tickets', 'https://ticket.duomomilano.it/'],
     ],
   },
+  bagan: {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Imperial Bagan florescence, roughly 11th–13th centuries'],
+      ['UNESCO', 'Bagan, inscribed 2019'],
+      ['Tickets', 'Archaeological zone fee at airport or checkpoints; keep the receipt'],
+      ['Typical visit', '2–3 days for the temple circuits'],
+      ['Dress', 'Cover shoulders and knees; shoes and socks off inside temples'],
+    ],
+    faqs: [
+      ['How do I pay the Bagan zone fee?', 'The Bagan Archaeological Zone fee is collected by the Department of Archaeology at Nyaung-U Airport, road checkpoints and designated counters. Keep the receipt, as it is checked at major temples; third-party “Bagan tickets” are usually tours or hotels, not the zone fee.'],
+      ['Can I climb the temples at sunrise?', 'No. Climbing stupas and temples is not allowed — watch dawn and dusk from designated viewing mounds and authorised viewpoints only, and obey fencing or caretaker signs at individual monuments.'],
+      ['How long do I need in Bagan?', 'Allow two to three days for circuits around Old Bagan, Nyaung-U and New Bagan by e-bike or car. One rushed day only samples a fraction of the temple plain.'],
+      ['What should I wear, and when should I go?', 'Cover shoulders and knees, and remove shoes and socks inside temples; never touch murals. November to February is cooler, while March to May brings extreme heat, so start early and carry water. Re-check Myanmar travel advisories, visa and insurance before booking.'],
+    ],
+    sources: [
+      ['Myanmar Tourism — official context', 'https://tourism.gov.mm/'],
+      ['UNESCO — Bagan', 'https://whc.unesco.org/en/list/1588/'],
+    ],
+  },
+  ayutthaya: {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Ayutthaya kingdom capital from 1350; sacked 1767'],
+      ['UNESCO', 'Historic City of Ayutthaya, inscribed 1991'],
+      ['Tickets', 'Fine Arts Department per-site tickets or multi-site pass'],
+      ['Typical visit', 'Half to full day for the island circuit'],
+      ['Dress', 'Cover shoulders and knees; do not climb restricted brickwork'],
+    ],
+    faqs: [
+      ['Where do I buy Ayutthaya Historical Park tickets?', 'At official Fine Arts Department desks, either per site or as a multi-site pass covering core wats when published, with Thai and foreign tiers. Confirm which wats your ticket covers; a third-party “Ayutthaya pass” is not a Fine Arts product unless verified.'],
+      ['What are the opening hours?', 'Historical Park sites commonly open around 8:00 a.m.–6:00 p.m. Verify current hours with the Fine Arts Department or TAT, start early for the heat, and leave a last-entry buffer if you want sunset at a riverside wat.'],
+      ['How long does a visit take?', 'Half a day covers a focused island circuit such as Wat Phra Si Sanphet and Wat Mahathat. Allow a full day if you add west-bank Wat Chaiwatthanaram and slower photography.'],
+      ['How do I get there from Bangkok?', 'Trains, buses and vans take roughly 1.5–2.5 hours depending on mode and traffic. On the historic island, bicycle, tuk-tuk and boat circuits are common — plan Wat Chaiwatthanaram deliberately, as it sits on the west bank.'],
+    ],
+    sources: [
+      ['Tourism Authority of Thailand — official site', 'https://www.tourismthailand.org/'],
+      ['UNESCO — Historic City of Ayutthaya', 'https://whc.unesco.org/en/list/576/'],
+    ],
+  },
+  'tanah-lot': {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Traditional foundation attributed to the Dang Hyang Nirartha era'],
+      ['Status', 'Living Balinese Hindu sea temple on an offshore rock'],
+      ['Tickets', 'Official gate booths; foreign adult IDR 75,000 on the official price list'],
+      ['Typical visit', '90–150 minutes for terraces and sunset viewpoints'],
+      ['Dress', 'Sarong and sash often required; shoulders covered'],
+    ],
+    faqs: [
+      ['How much is Tanah Lot entry?', 'The official price list gives IDR 75,000 for a foreign adult and IDR 40,000 for a foreign child, with lower domestic tiers; parking and cultural-show products are separate when sold. Confirm the current fare at the official gate booth before paying.'],
+      ['Can I walk out to the temple rock?', 'Only when tide and ceremony allow. The inner islet crossing is tide-dependent and ceremony lanes close to visitors, so do not force a crossing and respect closures of the inner sanctum.'],
+      ['When is the best time to visit?', 'Sunset from the cliff terraces is famous — and crowded with coaches. Arrive earlier for calmer terraces, and check official Tanah Lot or Bali tourism notices for current complex hours.'],
+      ['How do I get there, and what should I wear?', 'From Kuta, Seminyak or Canggu bases expect about 1–1.5 hours by car or coach to the west-coast site in Tabanan. Bring or rent a sarong and sash, cover your shoulders, and watch your footing on cliff paths and wet rock.'],
+    ],
+    sources: [
+      ['Tanah Lot — official ticket prices', 'https://tanahlot.id/page/harga-tiket'],
+      ['Indonesia Travel — official tourism notices', 'https://www.indonesia.travel/'],
+    ],
+  },
+  koyasan: {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Founded', 'Early 9th century, by Kūkai (Kōbō Daishi)'],
+      ['UNESCO', 'Sacred Sites and Pilgrimage Routes in the Kii Mountain Range, inscribed 2004'],
+      ['Tickets', 'Separate paid halls; Okunoin approach generally free'],
+      ['Typical visit', 'Half day minimum; overnight temple lodging is the classic pattern'],
+      ['Dress', 'Modest dress; no photography beyond Gobyo-bashi'],
+    ],
+    faqs: [
+      ['Is there a single Koyasan ticket?', 'No. The Okunoin approach and mausoleum area are generally free, with offerings and goshuin separate, while Kongōbu-ji, the Kondō, Konpon Daitō and the Tokugawa mausoleum are separate paid halls. Confirm charges on Visit Wakayama or at each hall window.'],
+      ['What are the opening hours?', 'Kongōbu-ji and the Danjo Garan halls commonly open around 8:30 a.m.–5:00 p.m., with seasonal variation at Okunoin. Check current hours at the halls or on visitwakayama.jp, and watch cable-car and bus last times on a day trip.'],
+      ['How long should I allow?', 'Half a day covers Okunoin, Kongōbu-ji and the Garan at a minimum pace. Staying overnight in a shukubo (temple lodging) adds morning service and a fuller, quieter rhythm.'],
+      ['How do I get to Mount Koya?', 'Take the Nankai Koya Line to Gokurakubashi, transfer to the Koyasan Cable Car, then the Nankai Rinkan Bus into town. A day trip from Osaka is possible with a very early start, but overnight is the classic pattern.'],
+    ],
+    sources: [
+      ['Visit Wakayama — Kongōbu-ji (official)', 'https://visitwakayama.jp/en/attractions/detail_524.html'],
+      ['UNESCO — Sacred Sites and Pilgrimage Routes in the Kii Mountain Range', 'https://whc.unesco.org/en/list/1142'],
+    ],
+  },
+  boudhanath: {
+    lastChecked: '15 December 2026',
+    factBox: [
+      ['Status', 'Great Tibetan Buddhist stupa; one of seven Kathmandu Valley monument zones'],
+      ['UNESCO', 'Kathmandu Valley, inscribed 1979'],
+      ['Tickets', 'On-site plaza gate booths; foreign, SAARC and Nepali tiers, cash NPR common'],
+      ['Typical visit', '1–3 hours for the kora and monastery courtyards'],
+      ['Dress', 'Modest dress in monastery courtyards; walk the kora clockwise'],
+    ],
+    faqs: [
+      ['Where do I buy Boudhanath tickets?', 'At the on-site plaza entry booths — there is no reliable official advance e-ticket, so plan a gate purchase. Foreign, SAARC and Nepali tiers apply, cash in Nepali rupees is common, and you should keep your stub.'],
+      ['What are the opening hours?', 'The plaza and ticket counters commonly run from early morning to evening; check on site for the day. Dawn and dusk are when the clockwise kora is densest with practitioners.'],
+      ['How long does a visit take?', 'Allow 1–3 hours for the kora and monastery courtyards, longer with rooftop cafés. Combining Boudhanath with Pashupatinath on the same day needs a traffic buffer.'],
+      ['How do I get there, and how should I behave?', 'Take a taxi or local bus to Boudha, east of central Kathmandu near the Pashupatinath corridor, and enter through the ticketed plaza gates. Walk clockwise with practitioners, dress modestly in monastery courtyards, and ask before photographing monks.'],
+    ],
+    sources: [
+      ['Nepal Tourism Board — heritage site entry fees', 'https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees'],
+      ['UNESCO — Kathmandu Valley', 'https://whc.unesco.org/en/list/121'],
+    ],
+  },
 }

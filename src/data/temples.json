@@ -7549,9 +7549,9 @@
     ],
     "overview": {
       "body": [
-        "Bagan’s archaeological zone is a UNESCO Buddhist temple plain of thousands of stupas and temples along the Ayeyarwady — Southeast Asia’s other Angkor-scale sacred landscape, still thin in SanctaWay’s Thai / Khmer / Javanese set.",
+        "Bagan’s archaeological zone is a UNESCO Buddhist temple plain of thousands of stupas and temples along the Ayeyarwady — Southeast Asia’s other Angkor-scale sacred landscape.",
         "Think of it as a living pilgrimage plain, not a “temple safari rooftop.” Shoulders and knees covered; shoes and socks off inside temples; no touching murals; no climbing stupas or temples — use designated viewing mounds and authorised viewpoints only.",
-        "Official zone fee is collected by the Department of Archaeology and National Museum (Bagan branch) at Nyaung-U Airport, road checkpoints, and designated counters — keep the receipt (checked at major temples). Tourism context: tourism.gov.mm. Third-party “Bagan tickets” are usually tours or hotels, not the zone fee. quote verify-on-arrival.",
+        "Official zone fee is collected by the Department of Archaeology and National Museum (Bagan branch) at Nyaung-U Airport, road checkpoints, and designated counters — keep the receipt (checked at major temples). Tourism context: tourism.gov.mm. Third-party “Bagan tickets” are usually tours or hotels, not the zone fee; confirm the current fee on arrival.",
         "Temples are generally daylight access. Cool dry season (roughly Nov–Feb) is preferred; March–May extreme heat. Balloon rides are separate commercial products when operating — they are not the zone ticket.",
         "Post-quake closures and fencing of some temples — follow caretaker signs."
       ],
@@ -7566,7 +7566,7 @@
     "visit": {
       "intro": "Archaeological zone fee on arrival; daylight temple circuits; no climbing.",
       "hours": "Temples generally daylight access; specific monuments may fence or close earlier — follow caretaker signs. Dawn/dusk photography from designated viewing mounds only.",
-      "tickets": "Bagan Archaeological Zone fee collected by Department of Archaeology at Nyaung-U Airport / road checkpoints / designated counters — keep receipt for temple checks. Context: tourism.gov.mm. Third-party “Bagan tickets” are usually tours/hotels, not the zone fee. verify-on-arrival. Balloon is not zone ticket.",
+      "tickets": "Bagan Archaeological Zone fee collected by Department of Archaeology at Nyaung-U Airport / road checkpoints / designated counters — keep receipt for temple checks. Context: tourism.gov.mm. Third-party “Bagan tickets” are usually tours/hotels, not the zone fee; confirm the current fee on arrival. A balloon ride is not the zone ticket.",
       "dress": "Living Buddhist sacred landscape — shoulders and knees covered; shoes + socks off inside temples; no touching murals or climbing structures.",
       "duration": "Two to three days for Old Bagan / Nyaung-U / New Bagan circuits by e-bike or car. One rushed day only samples a fraction.",
       "access": "E-bike / e-scooter / horse cart / car+driver inside the zone. Dust, heat, and battery range matter. Some temples fenced after quake damage — obey signs.",
@@ -7625,7 +7625,7 @@
       "intro": "Notes · Verify before visit",
       "bullets": [
         "Re-check Myanmar travel advisories, visa, and insurance before any booking.",
-        "Zone fee verify-on-arrival; keep receipt.",
+        "Confirm the zone fee on arrival and keep the receipt.",
         "SanctaWay is a visitor guide and does not sell tickets"
       ]
     }
@@ -12697,7 +12697,7 @@
     "religionSlugs": [
       "buddhist"
     ],
-    "summary": "UNESCO Shingon pilgrimage mountain — Kūkai’s headquarters with Kongōbu-ji, Danjo Garan halls, and Okunoin cedar cemetery. Hall charges via Visit Wakayama or the window (koyasan.jp was not reachable). Okunoin approach/mausoleum area generally free (offerings/goshuin separate); Kongōbu-ji / Kondō / Konpon Daitō / Tokugawa mausoleum are separate paid halls — no single “Koyasan ticket”. No photography past Gobyo-bashi. Ise remains deferred — not on this page.",
+    "summary": "UNESCO Shingon pilgrimage mountain — Kūkai’s headquarters with Kongōbu-ji, Danjo Garan halls, and Okunoin cedar cemetery. Hall charges are listed by Visit Wakayama and at each hall window. Okunoin approach/mausoleum area generally free (offerings/goshuin separate); Kongōbu-ji / Kondō / Konpon Daitō / Tokugawa mausoleum are separate paid halls — no single “Koyasan ticket”. No photography past Gobyo-bashi.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Konpon_Daito_Pagoda_-_Garan_Complex_-_Koyasan_-_Japan_%2847950047772%29.jpg/1920px-Konpon_Daito_Pagoda_-_Garan_Complex_-_Koyasan_-_Japan_%2847950047772%29.jpg",
     "heroCredit": "Adam Jones / Wikimedia Commons",
     "featured": true,
@@ -12717,7 +12717,7 @@
         "Mount Kōya (Kōyasan) is the Shingon pilgrimage mountain founded by Kūkai — Kongōbu-ji headquarters, Danjo Garan halls, and the Okunoin cedar cemetery where Kōbō Daishi is believed to rest in eternal meditation.",
         "Not “creepy graveyard Instagram.” Purify / quiet on approaches; no photography beyond Gobyo-bashi toward the mausoleum; no food/drink on the inner approach; bow at Ichi-no-hashi. Overnight shukubo (temple lodging) is the classic pattern.",
         "Official tickets: Okunoin approach / mausoleum area is generally free (offerings and goshuin separate). do not sell a single “Koyasan ticket”.",
-        "Kongōbu-ji / Garan halls commonly ~08:30–17:00 class; Okunoin offering hall seasonal; Tōrōdō lantern hall earlier — check at the halls or on visitwakayama.jp (koyasan.jp was not reachable). Night Okunoin walk is atmospheric but dark and uneven — torch. Cable-car and bus last times are hard considerations in winter.",
+        "Kongōbu-ji / Garan halls commonly ~08:30–17:00 class; Okunoin offering hall seasonal; Tōrōdō lantern hall earlier — check at the halls or on visitwakayama.jp. Night Okunoin walk is atmospheric but dark and uneven — torch. Cable-car and bus last times are hard considerations in winter.",
         "Shukubo etiquette; photo ban past Gobyo-bashi). Ise Jingū remains deferred and is not added here."
       ],
       "highlights": [
@@ -12730,19 +12730,19 @@
     },
     "visit": {
       "intro": "Separate hall tickets — Okunoin approach free; no single mountain pass.",
-      "hours": "Kongōbu-ji / Garan halls commonly ~08:30–17:00 class; Okunoin offering hall seasonal; Tōrōdō earlier — check at the halls or on visitwakayama.jp (koyasan.jp was not reachable). Night Okunoin walk possible but dark/uneven.",
-      "tickets": "Okunoin approach / mausoleum area generally free (offerings / goshuin separate). Kongōbu-ji, Kondō, Konpon Daitō, Tokugawa mausoleum are separate paid halls — confirm charges on Visit Wakayama or at the hall window — koyasan.jp was not reachable. do not sell a single “Koyasan ticket.”",
+      "hours": "Kongōbu-ji / Garan halls commonly ~08:30–17:00 class; Okunoin offering hall seasonal; Tōrōdō earlier — check at the halls or on visitwakayama.jp. Night Okunoin walk possible but dark/uneven.",
+      "tickets": "Okunoin approach / mausoleum area generally free (offerings / goshuin separate). Kongōbu-ji, Kondō, Konpon Daitō, Tokugawa mausoleum are separate paid halls — confirm charges on Visit Wakayama or at the hall window; there is no single “Koyasan ticket”.",
       "dress": "Living Shingon headquarters — modest dress; cover shoulders/legs especially at Okunoin; yukata from shukubo is indoor-only — change before halls / morning service / Okunoin.",
       "duration": "Half day for Okunoin + Kongōbu-ji + Garan; overnight shukubo for morning service + fuller pace.",
       "access": "Nankai Koya Line to Gokurakubashi → Koyasan Cable Car → Nankai Rinkan Bus into town (Senjuinbashi / Okunoin-mae / Ichi-no-hashi). Day-trip from Osaka is long but possible with early start.",
       "tips": [
-        "Check Visit Wakayama or the hall window for prices and hours — koyasan.jp was not reachable.",
+        "Check Visit Wakayama or the hall window for prices and hours.",
         "Okunoin approach is generally free; paid halls are separate.",
         "No photography beyond Gobyo-bashi toward the mausoleum.",
         "Bow at Ichi-no-hashi; no food/drink on the inner Okunoin approach.",
         "Watch cable-car and bus last times — winter ice on Okunoin path.",
         "Shukubo yukata is indoor-only — change before sacred sites.",
-        "Ise remains deferred — this page is Kōyasan only."
+        "This page covers Kōyasan only; Ise Jingū is a separate pilgrimage."
       ],
       "entryType": "verify",
       "ticketsUrl": "https://visitwakayama.jp/en/attractions/detail_524.html",
@@ -14120,7 +14120,7 @@
     "religionSlugs": [
       "buddhist"
     ],
-    "summary": "UNESCO Historic City of Ayutthaya — Siamese Buddhist royal-temple ruins (Wat Phra Si Sanphet / Wat Mahathat / Wat Chaiwatthanaram…). Fine Arts Department Historical Park tickets: per-site or multi-site pass products (Thai vs foreign tiers) — check current Fine Arts / TAT tourismthailand.org / on-site desks. do not treat random third-party resellers “Ayutthaya pass” as Fine Arts without verify.",
+    "summary": "UNESCO Historic City of Ayutthaya — Siamese Buddhist royal-temple ruins (Wat Phra Si Sanphet / Wat Mahathat / Wat Chaiwatthanaram…). Fine Arts Department Historical Park tickets: per-site or multi-site pass products (Thai vs foreign tiers) — check current details with the Fine Arts Department, TAT (tourismthailand.org) or on-site desks; a third-party “Ayutthaya pass” is not a Fine Arts product unless verified.",
     "heroImage": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1600&q=80",
     "heroCredit": "Unsplash",
     "featured": true,
@@ -14139,7 +14139,7 @@
       "body": [
         "Ayutthaya Historical Park is the UNESCO Historic City of the former Siamese capital — Wat Phra Si Sanphet, Wat Mahathat, Wat Chaiwatthanaram and peer royal-temple ruins that still structure a day-trip from Bangkok.",
         "Not “ruin selfie park only.” Shoulders and knees covered; no climbing buddha heads or restricted bricks (the Wat Mahathat tree-root head is a viewing spot — do not touch).",
-        "Official tickets: Fine Arts Department Historical Park — per-site or multi-site pass products (Thai vs foreign tiers) covering core wats when published (Wat Phra Si Sanphet / Wat Mahathat / Wat Chaiwatthanaram class). check current Fine Arts desks / TAT tourismthailand.org. do not treat random third-party resellers “Ayutthaya pass” as a Fine Arts product without verify.",
+        "Official tickets: Fine Arts Department Historical Park — per-site or multi-site pass products (Thai vs foreign tiers) covering core wats when published, such as Wat Phra Si Sanphet, Wat Mahathat and Wat Chaiwatthanaram. Check current details at Fine Arts desks or with TAT (tourismthailand.org); a third-party “Ayutthaya pass” is not a Fine Arts product unless verified.",
         "Historical Park sites commonly ~08:00–18:00 class — verify Fine Arts / TAT notices. Early for heat; sunset at riverside wats is popular — leave buffer for last entry.",
         "Plan for: which wats sit on which ticket; bicycle heat; flood-season paths; pair with live Bangkok wats without repeating Bangkok prose. SanctaWay is a visitor guide and does not sell tickets."
       ],
