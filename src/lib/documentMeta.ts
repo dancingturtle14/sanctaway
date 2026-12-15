@@ -15,6 +15,7 @@ import { meijiShrineSeoFromRoute } from './meiji-shrine-seo'
 import { uluwatuSeoFromRoute } from './uluwatu-seo'
 import { istiqlalMosqueSeoFromRoute } from './istiqlal-mosque-seo'
 import { watArunSeoFromRoute } from './wat-arun-seo'
+import { flagship } from '../data/flagship'
 
 const BRAND = 'SanctaWay'
 const HOME_TITLE = 'SanctaWay — Visit guides to the world’s sacred places'
@@ -41,9 +42,18 @@ function setMetaDescription(content: string) {
 }
 
 /** Apply document title + meta description (client-side SPA). */
-export function setDocumentMeta(title: string, description: string, keywords?: string[]) {
+export function setDocumentMeta(title: string, description: string, keywords?: string[], robots?: string) {
   document.title = title
   setMetaDescription(description)
+  const robotsEl = document.querySelector('meta[name="robots"]')
+  if (robots) {
+    const el = robotsEl ?? document.createElement('meta')
+    el.setAttribute('name', 'robots')
+    el.setAttribute('content', robots)
+    if (!robotsEl) document.head.appendChild(el)
+  } else if (robotsEl) {
+    robotsEl.remove()
+  }
   if (keywords && keywords.length > 0) {
     let el = document.querySelector('meta[name="keywords"]')
     if (!el) {
@@ -59,11 +69,28 @@ export function setDocumentMeta(title: string, description: string, keywords?: s
 }
 
 /** Client hook: set document title + meta description on mount / navigate. */
-export function useDocumentMeta(title: string, description: string, keywords?: string[]) {
+export function useDocumentMeta(title: string, description: string, keywords?: string[], robots?: string) {
   const keywordKey = keywords?.join(', ') ?? ''
   useEffect(() => {
-    setDocumentMeta(title, description, keywords)
-  }, [title, description, keywordKey])
+    setDocumentMeta(title, description, keywords, robots)
+  }, [title, description, keywordKey, robots])
+}
+
+/**
+ * Thin templated chapters stay live for readers but out of the index
+ * (15 Dec 2026 consolidation): English notes pages for every place
+ * (median ~31 words), plus etiquette/best-time for non-flagship places
+ * (median ~34/~58 words). Flagship etiquette/best-time and all localised
+ * chapters remain indexable. Sitemap must match: see prerender-html tests.
+ */
+export function robotsForRoute(route: Route): string | undefined {
+  if (route.name !== 'temple' || route.locale) return undefined
+  const chapter = route.chapter ?? 'overview'
+  if (chapter === 'notes') return 'noindex,follow'
+  if ((chapter === 'etiquette' || chapter === 'best-time') && !flagship[route.id]) {
+    return 'noindex,follow'
+  }
+  return undefined
 }
 
 function chapterLabel(chapter: TempleChapter, locale?: Locale, templeId?: string): string {
@@ -78,7 +105,15 @@ function chapterLabel(chapter: TempleChapter, locale?: Locale, templeId?: string
   return TEMPLE_CHAPTERS.find((c) => c.id === chapter)?.label ?? chapter
 }
 
-export function metaForRoute(route: Route): { title: string; description: string } & { keywords?: string[] } {
+export function metaForRoute(
+  route: Route,
+): { title: string; description: string } & { keywords?: string[]; robots?: string } {
+  const meta = metaForRouteInner(route)
+  const robots = robotsForRoute(route)
+  return robots ? { ...meta, robots } : meta
+}
+
+function metaForRouteInner(route: Route): { title: string; description: string } & { keywords?: string[] } {
   // Check if this is a Fushimi Inari route via the new lookup
   const fushimi = fushimiSeoFromRoute(route)
 

@@ -13,8 +13,8 @@ import { TempleTourPage } from './pages/TempleTour'
 
 function DocumentHead() {
   const { route } = useRouter()
-  const { title, description, keywords } = metaForRoute(route)
-  useDocumentMeta(title, description, keywords)
+  const { title, description, keywords, robots } = metaForRoute(route)
+  useDocumentMeta(title, description, keywords, robots)
   const jsonLd = jsonLdForRoute(route)
   if (!jsonLd) return null
   return (

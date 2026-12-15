@@ -24,9 +24,16 @@ if (!template.includes('GTM-TF6HFGXT')) {
 }
 
 const sitemap = readFileSync(join(root, 'public', 'sitemap.xml'), 'utf8')
-const paths = [...new Set([...sitemapPathnames(sitemap), ...fushimiI18nPathnames(), ...sensoJiI18nPathnames(), ...meijiI18nPathnames(), ...uluwatuI18nPathnames(), ...istiqlalI18nPathnames(), ...watArunI18nPathnames()])]
-
 const temples = JSON.parse(readFileSync(join(root, 'src', 'data', 'temples.json'), 'utf8'))
+// Prerender every chapter page for readers even when it is noindex and
+// absent from the sitemap (thin-chapter consolidation, 15 Dec 2026).
+const templePaths = temples.flatMap((temple) => [
+  `/temple/${temple.id}/`,
+  ...['visit', 'etiquette', 'getting-there', 'best-time', 'notes'].map(
+    (chapter) => `/temple/${temple.id}/${chapter}/`,
+  ),
+])
+const paths = [...new Set([...sitemapPathnames(sitemap), ...templePaths, ...fushimiI18nPathnames(), ...sensoJiI18nPathnames(), ...meijiI18nPathnames(), ...uluwatuI18nPathnames(), ...istiqlalI18nPathnames(), ...watArunI18nPathnames()])]
 const heroById = new Map(temples.filter((temple) => temple.heroImage).map((temple) => [temple.id, temple.heroImage]))
 
 /** Preload the hero image of a temple page so it starts before the JS parses. */
@@ -74,6 +81,7 @@ for (const pathname of paths) {
     title: rendered.title,
     description: rendered.description,
     keywords: rendered.keywords,
+    robots: rendered.robots,
     canonical: canonicalUrl(pathname),
     lang: rendered.lang,
     preloadImage: heroPreload(pathname),
@@ -135,5 +143,12 @@ if (!existsSync(join(dist, 'CNAME')) || !existsSync(join(dist, 'sitemap.xml')) |
   process.exit(1)
 }
 
-console.log(`Prerendered ${paths.length} sitemap routes into dist/**/index.html`)
+const notesPage = readOut('/temple/angkor-wat/notes')
+assertIncludes('angkor-wat/notes', notesPage, 'name="robots" content="noindex,follow"')
+const flagshipEtiquette = readOut('/temple/angkor-wat/etiquette')
+if (flagshipEtiquette.includes('noindex')) {
+  console.error('flagship etiquette page must stay indexable')
+  process.exit(1)
+}
+console.log(`Prerendered ${paths.length} routes into dist/**/index.html`)
 console.log('SPA fallback: dist/404.html (empty #root)')

@@ -17,6 +17,7 @@ import {
 
 const jiti = createJiti(import.meta.url)
 const { regions, religions } = jiti('../src/lib/temples.ts')
+const { flagship } = jiti('../src/data/flagship.ts')
 
 const SHELL = `<!doctype html>
 <html lang="en">
@@ -118,7 +119,7 @@ test('canonicalUrl uses official trailing-slash URLs', () => {
 test('sitemap lists trailing-slash official URLs including live Fushimi locale pages', () => {
   const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
   const paths = sitemapPathnames(xml)
-  assert.equal(paths.length, 2369)
+  assert.equal(paths.length, 1448)
   assert.equal(paths.length, new Set(paths).size)
   for (const path of paths) {
     assert.ok(path.startsWith('/'), path)
@@ -151,4 +152,25 @@ test('sitemap lists trailing-slash official URLs including live Fushimi locale p
       !path.includes('/temple/wat-arun/'),
   )
   assert.deepEqual(unexpected, [])
+})
+
+test('sitemap excludes thin noindex chapters but keeps flagship long-tail chapters', () => {
+  const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
+  const paths = sitemapPathnames(xml)
+  // English notes pages are noindex for every place (locale notes stay).
+  assert.deepEqual(paths.filter((path) => /^\/temple\/[^/]+\/notes\/$/.test(path)), [])
+  for (const chapter of ['etiquette', 'best-time']) {
+    const inSitemap = paths
+      .map((path) => path.match(new RegExp(`^/temple/([^/]+)/${chapter}/$`))?.[1])
+      .filter(Boolean)
+    assert.deepEqual(new Set(inSitemap), new Set(Object.keys(flagship)), chapter)
+  }
+  // Overview, visit and getting-there stay indexable for every place.
+  for (const chapter of ['visit', 'getting-there']) {
+    assert.equal(
+      paths.filter((path) => new RegExp(`^/temple/[^/]+/${chapter}/$`).test(path)).length,
+      347,
+      chapter,
+    )
+  }
 })

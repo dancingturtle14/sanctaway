@@ -65,7 +65,7 @@ export function hreflangAlternates(pathname) {
  * Fill the Vite SPA shell with prerendered content.
  * Leaves GTM, stylesheet, and module script untouched.
  */
-export function applyShell(template, { html, title, description, canonical, lang = 'en', keywords, preloadImage }) {
+export function applyShell(template, { html, title, description, canonical, lang = 'en', keywords, robots, preloadImage }) {
   if (!template.includes(ROOT)) {
     throw new Error('SPA shell is missing <div id="root"></div>')
   }
@@ -88,6 +88,9 @@ export function applyShell(template, { html, title, description, canonical, lang
     `<meta name="twitter:title" content="${escapeHtml(title)}" />`,
     `<meta name="twitter:description" content="${escapeHtml(description)}" />`,
   ]
+  if (robots) {
+    headExtras.push(`<meta name="robots" content="${escapeHtml(robots)}" />`)
+  }
   if (Array.isArray(keywords) && keywords.length > 0) {
     headExtras.push(`<meta name="keywords" content="${escapeHtml(keywords.join(', '))}" />`)
   }
