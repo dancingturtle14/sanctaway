@@ -116,6 +116,61 @@ function FlagshipGuide({ temple }: { temple: Temple }) {
   )
 }
 
+const INTENT_LINKS: { chapter: TempleChapter; label: (name: string) => string }[] = [
+  { chapter: 'visit', label: (n) => `${n} opening hours and tickets` },
+  { chapter: 'etiquette', label: (n) => `${n} dress code and etiquette` },
+  { chapter: 'getting-there', label: (n) => `How to get to ${n}` },
+  { chapter: 'best-time', label: (n) => `Best time to visit ${n}` },
+]
+
+/**
+ * Long-tail intent chapters (visit / etiquette / getting-there / best-time)
+ * are the pages visitors actually search for, so flagship guides carry
+ * their dated fact box, official sources and descriptive internal links
+ * there too — not only on the overview. English only; localised chapters
+ * keep their own translated content. FAQs stay on the overview to avoid
+ * duplicating the same Q&A across five URLs.
+ */
+function FlagshipChapterGuide({ temple, chapter }: { temple: Temple; chapter: TempleChapter }) {
+  const f = flagship[temple.id]
+  if (!f) return null
+  return (
+    <section className="flagship-guide mt-10" aria-label={`${temple.shortName} visitor guide facts`}>
+      <p className="flagship-kicker">Visitor guide · Last checked {f.lastChecked}</p>
+      <div className="flagship-facts">
+        {f.factBox.map(([k, v]) => (
+          <div key={k}><span>{k}</span><strong>{v}</strong></div>
+        ))}
+      </div>
+      <nav aria-label={`Plan your visit to ${temple.shortName}`}>
+        <h3 className="font-display text-2xl">Plan your visit</h3>
+        <ul className="mt-3 space-y-2">
+          {INTENT_LINKS.filter((l) => l.chapter !== chapter).map((l) => (
+            <li key={l.chapter}>
+              <Link
+                to={{ name: 'temple', id: temple.id, chapter: l.chapter }}
+                className="font-semibold text-cinnabar"
+              >
+                {l.label(temple.shortName)} →
+              </Link>
+            </li>
+          ))}
+          <li>
+            <Link to={{ name: 'temple', id: temple.id }} className="font-semibold text-cinnabar">
+              {temple.shortName} visitor guide and FAQs →
+            </Link>
+          </li>
+        </ul>
+      </nav>
+      <p className="flagship-sources">Official sources:{' '}
+        {f.sources.map(([label, url], i) => (
+          <span key={url}>{i > 0 ? ' · ' : ''}<a href={url} target="_blank" rel="noreferrer">{label}</a></span>
+        ))}
+      </p>
+    </section>
+  )
+}
+
 function VisitChapter({ temple }: { temple: Temple }) {
   const { chrome } = useLocaleChrome(temple.id)
   const v = temple.visit
@@ -380,6 +435,9 @@ export function TempleDetailPage({
 
           <div>
             {renderChapter(temple, chapter)}
+            {!locale && chapter !== 'overview' && chapter !== 'notes' ? (
+              <FlagshipChapterGuide temple={temple} chapter={chapter} />
+            ) : null}
             <TempleChapterPager templeId={temple.id} chapter={chapter} />
           </div>
         </div>

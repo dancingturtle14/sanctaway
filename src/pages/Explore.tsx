@@ -4,7 +4,9 @@ import { ExploreFilters } from '../components/ExploreFilters'
 import { TempleCard } from '../components/TempleCard'
 import { routeForFilters, type PlaceFilters } from '../lib/exploreFilters'
 import { useRouter } from '../lib/router'
-import { filterTemples, regionLabel, religionLabel } from '../lib/temples'
+import { filterTemples, regionLabel, religionLabel, temples } from '../lib/temples'
+import { flagship } from '../data/flagship'
+import { Link } from '../lib/router'
 
 export function ExplorePage({
   initialQ,
@@ -38,6 +40,27 @@ export function ExplorePage({
     navigate(routeForFilters(next))
   }
 
+  // Hub editorial for the two tradition hubs with proven search demand
+  // (GSC Dec 2026: /religion/buddhist/ and /religion/christian/ kept
+  // impressions while temple pages fell). Concentrated internal links to
+  // flagship intent pages, not an even spread across every card.
+  const hubEditorial: Record<string, string[]> = {
+    buddhist: [
+      'Buddhist sacred places range from working monasteries and pilgrimage temples to ancient cave shrines, and visitor rules differ at each one: some are free and open from dawn, others sell timed tickets, close for ceremonies, or ask visitors to cover shoulders and knees and remove shoes before entering a hall.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every Buddhist place on SanctaWay. Hours and admission change, so each guide links its official source and shows when it was last checked.',
+    ],
+    christian: [
+      'Christian sacred places on SanctaWay include cathedrals, basilicas, monasteries and pilgrimage churches. Many are free to enter for worship but ticket sightseeing separately, pause visitor access during services, or require modest dress — the practical details matter more than the headline name.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every Christian place on SanctaWay. Hours and admission change, so each guide links its official source and shows when it was last checked.',
+    ],
+  }
+  const hubStart =
+    religion && hubEditorial[religion]
+      ? temples
+          .filter((t) => t.religionSlugs.includes(religion) && flagship[t.id])
+          .slice(0, 6)
+      : []
+
   const title =
     heading ??
     (region
@@ -56,6 +79,32 @@ export function ExplorePage({
             'Hours, dress, etiquette & directions — one guide per place.'}
         </p>
       </header>
+
+      {religion && hubEditorial[religion] ? (
+        <section className="mt-8 max-w-3xl space-y-4" aria-label={`${religionLabel(religion)} visitor guidance`}>
+          {hubEditorial[religion].map((para) => (
+            <p key={para.slice(0, 48)} className="text-pretty text-ink-soft">{para}</p>
+          ))}
+          <h2 className="font-display text-2xl">Start with these visitor guides</h2>
+          <ul className="space-y-2">
+            {hubStart.map((t) => (
+              <li key={t.id}>
+                <Link to={{ name: 'temple', id: t.id, chapter: 'visit' }} className="font-semibold text-cinnabar">
+                  {t.shortName} opening hours and tickets
+                </Link>
+                <span className="text-ink-soft"> — {t.location}. </span>
+                <Link to={{ name: 'temple', id: t.id, chapter: 'etiquette' }} className="font-semibold text-cinnabar">
+                  Dress code
+                </Link>
+                <span className="text-ink-soft"> · </span>
+                <Link to={{ name: 'temple', id: t.id, chapter: 'getting-there' }} className="font-semibold text-cinnabar">
+                  How to get there
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       <ExploreFilters
         className="mt-8"
