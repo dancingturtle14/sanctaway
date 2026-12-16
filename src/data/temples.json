@@ -1426,7 +1426,7 @@
     "visit": {
       "intro": "Paid timed entry. Book official tickets early; do not trust street hawkers on Avinguda Gaudí.",
       "hours": "Seasonal — e.g. winter often Mon–Sat ~9:00–18:00 and Sundays from mid-morning; summer weekdays can run to ~20:00 with shorter Saturdays and later Sunday openings. Verify https://sagradafamilia.org/ for your date.",
-      "tickets": "Buy on https://sagradafamilia.org/ (tickets section) or official app. Nominative tickets; present matching ID. Towers and guided options are separate selections at checkout. Prices vary by product and season — confirm current",
+      "tickets": "Buy on https://sagradafamilia.org/ (tickets section) or the official app. Tickets are nominative, so present matching photo ID. Towers and guided options are separate selections at checkout. Prices vary by product and season — confirm current prices for your date before paying.",
       "dress": "Modest clothing; no beachwear. Cover shoulders; skirts/trousers to at least mid-thigh. Follow chapel-specific stricter rules when posted.",
       "duration": "1–2 hours for nave + audio; add time for towers if booked.",
       "access": "Security checks at entry. Towers involve narrow stairs and are unsuitable for many mobility or vertigo conditions — read the ticket conditions. Nave floors are more manageable but crowded.",
@@ -1442,18 +1442,17 @@
       "entryType": "paid",
       "ticketsUrl": "https://sagradafamilia.org/en/tickets",
       "ticketsLabel": "Sagrada Família — official tickets",
-      "ticketsNote": "Timed nominative tickets via official site/app only. confirm current prices and tower availability for your date."
+      "ticketsNote": "Timed nominative tickets via official site/app only. Confirm current prices and tower availability for your date."
     },
     "etiquette": {
-      "intro": "An active basilica under construction — wonder without disrupting worship.",
+      "intro": "The Sagrada Família is an active basilica still under construction, so the visit combines wonder with worship and works zones: dress modestly, keep quiet, and follow the stewards.",
       "bullets": [
-        "Keep voices low; silence phones.",
-        "No eating or drinking in the nave.",
-        "Obey photo restrictions near chapels and worshippers.",
-        "Do not cross barriers into works zones.",
-        "Follow stewards during Mass or special liturgies.",
-        "Dress checks happen — comply politely.",
-        "On towers, hold rails and follow one-way flow."
+        "Dress modestly for an active basilica: cover shoulders, wear skirts or trousers to at least mid-thigh, and avoid beachwear. Dress checks happen at entry — comply politely, and follow stricter chapel rules when posted.",
+        "Keep voices low, silence phones, and do not eat or drink in the nave.",
+        "Obey photo restrictions near chapels and worshippers, and follow stewards' directions during Mass or special liturgies.",
+        "Do not cross barriers into construction zones; cranes and works areas are part of the visit, not areas to explore.",
+        "Tickets are timed and nominative: arrive before your slot for security with the same photo ID used at booking, because late entry is frequently denied.",
+        "On the towers, hold the rails and follow the one-way flow; the narrow stairs are unsuitable for many mobility or vertigo conditions, so read the ticket conditions before choosing a tower."
       ]
     },
     "gettingThere": {
@@ -1471,14 +1470,16 @@
       ]
     },
     "bestTime": {
-      "intro": "Weekday mornings for light and slightly thinner crowds.",
+      "intro": "Weekday mornings give the famous coloured light with slightly thinner crowds, but the timed ticket — booked well ahead in peak season — decides the visit.",
       "paragraphs": [
-        "Book morning slots for the famous coloured light on the nave floor. Weekends and summer evenings are popular; Sundays open later and coincide with worship patterns.",
-        "Construction noise and cranes are part of the visit — not a defect. If you want quieter audio-guide focus, avoid peak holiday weeks when possible."
+        "Book a morning slot for the coloured light through the stained glass on the nave floor, and choose a weekday where you can: weekends and summer evenings are popular, and Sundays open later and coincide with worship patterns. In peak season, official tickets can need booking weeks ahead.",
+        "Hours are seasonal — winter often runs Monday to Saturday around 9:00–18:00 with later Sunday openings, while summer weekdays can run to around 20:00 — so verify your exact date on sagradafamilia.org. Allow 1–2 hours for the nave with an audio guide and add time for a booked tower.",
+        "Construction noise and cranes are part of the visit, not a defect. In summer, hydrate before security; after high winds, recheck tower status, because towers can close even when the nave stays open."
       ],
       "bullets": [
         "Best: weekday morning timed entry",
         "Golden light: mornings through the stained glass",
+        "Book official tickets weeks ahead in peak season",
         "Summer: hydrate before security",
         "Recheck tower status after high winds"
       ]
@@ -1559,15 +1560,15 @@
       "ticketsNote": "Cathedral entry is free. Use only official reservation. Towers/Treasury are separate paid visits."
     },
     "etiquette": {
-      "intro": "A parish cathedral that also receives the world — keep liturgy first.",
+      "intro": "Notre-Dame is a working parish cathedral that also receives the world, so liturgy comes first: dress for church, keep quiet, and let worshippers and processions pass.",
       "bullets": [
-        "Silence phones; speak softly.",
-        "Do not obstruct aisles during services.",
-        "Follow photo rules — no flash toward worshippers if restricted.",
+        "Wear modest clothing appropriate to a working cathedral, with shoulders covered preferred, and comfortable shoes for stone floors and queues.",
+        "Silence phones and speak softly, especially near prayer spaces and during services.",
+        "Do not obstruct aisles during Mass or offices, and yield to processions; worshippers may use dedicated lines near service times and need no tourist reservation.",
+        "Follow the photo rules and never use flash toward worshippers where photography is restricted.",
         "No eating or drinking in the nave.",
-        "Yield to processions and prayer spaces.",
-        "Security instructions are not optional.",
-        "Dress for church, not for the riverbank beach look."
+        "Expect security screening on the parvis and follow stewards' instructions — security instructions are not optional, and bag limits apply.",
+        "Join the correct queue for reserved visits, walk-ups or worshippers, and ignore anyone selling cathedral entry on the bridges or parvis: the nave is free and only official free reservations are valid."
       ]
     },
     "gettingThere": {
@@ -1585,14 +1586,16 @@
       ]
     },
     "bestTime": {
-      "intro": "Weekday mornings and official late Thursday hours help.",
+      "intro": "Weekday mornings and the official late Thursday opening are usually calmer than weekend middays, and a free timed reservation matters most in peak season.",
       "paragraphs": [
-        "Weekday opening slots are usually kinder than weekend midday. Thursday evenings (when late hours apply) can offer a different pace after day-trip crowds leave.",
-        "Major feast days and school holidays lengthen every queue — reservation becomes essential, not optional."
+        "Weekday opening slots are usually kinder than weekend midday. The cathedral typically opens Monday to Friday around 7:50am–7:00pm and Saturday to Sunday around 8:15am–7:30pm, with last entry 30 minutes before closing; Thursday often runs later into the evening, which can offer a different pace after day-trip crowds leave.",
+        "Reserve a free timed slot on the official reservation site or app the day before or on the same day, and arrive a little before your window — late arrivals may lose the slot in peak periods. Major feast days and school holidays lengthen every queue, making the reservation essential rather than optional.",
+        "Allow 45–90 minutes inside for a first visit, longer if you attend a service or add the Treasury or Towers, which are separate paid visits. Recheck hours around Christmas, Easter and other solemnities on the official cathedral site."
       ],
       "bullets": [
         "Best: weekday morning reserved slot",
         "Try Thursday late opening when listed",
+        "Last entry 30 minutes before closing",
         "Avoid assuming walk-up is fast in peak season",
         "Recheck hours around Christmas and Easter"
       ]
@@ -10863,11 +10866,11 @@
     },
     "visit": {
       "intro": "Active grand mosque — book visitor access on szgmc.gov.ae; worshippers use separate free gates.",
-      "hours": "Visitor windows commonly Sat–Thu ~09:00–20:30; Fri morning + afternoon with midday prayer pause. Sura night tours after evening close. check szgmc.gov.ae; prayer / Eid override tourist flow.",
-      "tickets": "Sheikh Zayed Grand Mosque Centre — szgmc.gov.ae individual booking / visitor access pass. Worshippers enter designated gates without tourist pass. Free walk-in cultural tours when offered. Private / Sura products may need ≥24h booking. Prefer official SZGMC; warn resellers. check current fee categories on szgmc.gov.ae.",
+      "hours": "Visitor windows commonly run Saturday to Thursday around 09:00–20:30, with Friday split into morning and afternoon windows around the midday prayer pause. Sura night tours run after evening closing as a separate product. Prayer times and Eid schedules override tourist flow, so confirm the day's windows on szgmc.gov.ae.",
+      "tickets": "Book the visitor access pass through the Sheikh Zayed Grand Mosque Centre at szgmc.gov.ae. Worshippers enter designated gates without a tourist pass. Free walk-in cultural tours run when offered, while private and Sura products may need booking at least 24 hours ahead. Prefer official SZGMC channels over resellers, and check current fee categories on the official site.",
       "dress": "Active grand mosque — abaya / modest dress often provided or required at visitor entry; shoes off where posted; quiet in prayer halls; no disruptive photography during worship.",
       "duration": "Half day for Visitor Centre routes and halls; add time for guided cultural tour or Sura night product.",
-      "access": "Fly into AUH / drive / taxi / city bus to SZGMC Visitor Centre. Follow Visitor Centre wayfinding — visitor routes is not worshipper gates.",
+      "access": "Fly into Abu Dhabi (AUH) or arrive by road, then take a taxi, ride-hail or city bus to the SZGMC Visitor Centre. Follow Visitor Centre wayfinding: visitor routes are separate from the worshipper gates.",
       "tips": [
         "Book the visitor access pass only on szgmc.gov.ae — ignore non-SZGMC resellers as main booking link.",
         "Worshippers enter designated gates without a tourist pass — do not conflate paths.",
@@ -10883,11 +10886,15 @@
       "ticketsNote": "Worshippers free via designated gates. Prefer official SZGMC"
     },
     "etiquette": {
-      "intro": "Living mosque — dress, quiet, and visitor vs worshipper.",
+      "intro": "Sheikh Zayed Grand Mosque is a living national mosque first and a visitor attraction second, so dress, quiet and staying on the visitor route matter more than getting the perfect photo.",
       "bullets": [
-        "Modest dress / abaya when required; shoes off where posted.",
-        "Quiet in prayer halls; no disruptive photography during worship.",
-        "Stay on visitor routes from the Visitor Centre."
+        "Visitors enter through the Visitor Centre on designated visitor routes with an online access pass booked via szgmc.gov.ae; worshippers use separate designated gates without a tourist pass — do not mix the two flows.",
+        "Modest dress is enforced at visitor entry. Expect a dress check, and accept an abaya or alternative covering when staff provide or require one.",
+        "Remove shoes where posted and keep voices low in the prayer halls.",
+        "Do not take disruptive photographs during worship; prayer and Eid schedules override tourist flow.",
+        "On Fridays, visitor windows pause for midday prayer — plan a morning or afternoon window instead of arriving at midday.",
+        "Allow half a day for the Visitor Centre routes and halls, and carry water: the walk between outdoor plazas is hot, so use shade and pace yourself.",
+        "Prefer official SZGMC booking channels over resellers, and recheck hours and fee categories on szgmc.gov.ae before you travel."
       ]
     },
     "gettingThere": {
@@ -10899,20 +10906,22 @@
       ],
       "bullets": [
         "AUH / road → SZGMC Visitor Centre",
-        "Visitor routes is not worshipper gates",
+        "Visitor routes are separate from worshipper gates",
         "Taxi / bus / ride-hail common"
       ]
     },
     "bestTime": {
-      "intro": "Cooler hours and non-Friday windows are easier; Eid overrides.",
+      "intro": "Saturday to Thursday gives the fullest visitor day; Friday is split by midday prayer, and cooler morning or late-afternoon hours are easier on the outdoor plazas.",
       "paragraphs": [
-        "Morning and late afternoon are cooler for outdoor plazas. Friday midday is a prayer pause for visitors.",
-        "Eid and major Islamic calendar peaks change capacity and hours — always recheck szgmc.gov.ae."
+        "Visitor windows commonly run Saturday to Thursday around 09:00–20:30, so a weekday outside Friday is the simplest choice. Friday visiting splits into morning and afternoon windows with a midday prayer pause, which suits a shorter visit rather than a half-day plan.",
+        "Morning and late afternoon are cooler for the outdoor plazas, while the middle of the day is the hardest in the heat. Allow half a day for the Visitor Centre routes and halls, and add time if you join a guided cultural tour when one is offered.",
+        "Sura night tours run after evening closing as a separate product and may need booking at least 24 hours ahead. Eid and major Islamic calendar peaks change capacity and hours, so always recheck szgmc.gov.ae before travelling."
       ],
       "bullets": [
-        "Sat–Thu full visitor day common",
-        "Friday = split windows + midday pause",
-        "Sura night tours = separate product",
+        "Easiest: Saturday–Thursday, morning or late afternoon",
+        "Friday = split windows + midday prayer pause",
+        "Sura night tours = separate product, book ahead",
+        "Eid and prayer schedules override tourist flow",
         "Check szgmc.gov.ae before travel"
       ]
     },
