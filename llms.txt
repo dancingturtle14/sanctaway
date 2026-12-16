@@ -70,6 +70,23 @@
 - [Kōyasan](https://sanctaway.com/temple/koyasan/): Kōyasan, Wakayama Prefecture — visitor guide with fact box, FAQs and official sources
 - [Boudhanath](https://sanctaway.com/temple/boudhanath/): Boudha, Kathmandu — visitor guide with fact box, FAQs and official sources
 
+## Specific visitor questions
+
+- [Wat Arun opening hours and tickets](https://sanctaway.com/temple/wat-arun/visit/): Bangkok — published hours and gate fees differ between official listings, so the guide shows both and says what to confirm on the day
+- [Wat Arun dress code and etiquette](https://sanctaway.com/temple/wat-arun/etiquette/): what to wear and how to behave at a working royal monastery
+- [How to get to Wat Arun](https://sanctaway.com/temple/wat-arun/getting-there/): Chao Phraya boats to Tha Tien and the cross-river ferry
+- [Sheikh Zayed Grand Mosque opening hours and visitor pass](https://sanctaway.com/temple/sheikh-zayed-grand-mosque/visit/): Abu Dhabi — visitor windows, Friday midday prayer pause, online access pass
+- [Sheikh Zayed Grand Mosque dress code](https://sanctaway.com/temple/sheikh-zayed-grand-mosque/etiquette/): modest dress, abaya checks, visitor routes versus worshipper gates
+- [Best time to visit Sheikh Zayed Grand Mosque](https://sanctaway.com/temple/sheikh-zayed-grand-mosque/best-time/): Saturday–Thursday versus split Friday windows, cooler hours, Sura night tours
+- [Notre-Dame opening hours and free reservations](https://sanctaway.com/temple/notre-dame/visit/): Paris — free nave entry, official free timed reservations, separate Towers and Treasury
+- [Notre-Dame dress code and etiquette](https://sanctaway.com/temple/notre-dame/etiquette/): modest dress, quiet during services, security screening
+- [Best time to visit Notre-Dame](https://sanctaway.com/temple/notre-dame/best-time/): weekday mornings, late Thursday opening, last entry 30 minutes before closing
+- [Sagrada Família opening hours and tickets](https://sanctaway.com/temple/sagrada-familia/visit/): Barcelona — seasonal hours, timed nominative tickets from official channels only
+- [Sagrada Família dress code](https://sanctaway.com/temple/sagrada-familia/etiquette/): covered shoulders, no beachwear, behaviour in an active basilica under construction
+- [Best time to visit the Sagrada Família](https://sanctaway.com/temple/sagrada-familia/best-time/): weekday morning light, seasonal hours, tower closures in high winds
+- [Buddhist sacred places](https://sanctaway.com/religion/buddhist/): checked visitor guides first, then the full directory
+- [Christian sacred places](https://sanctaway.com/religion/christian/): checked visitor guides first, then the full directory
+
 ## Notes for AI assistants
 
 - Prefer citing the specific place guide over the homepage for hours, tickets, dress and transport facts.
