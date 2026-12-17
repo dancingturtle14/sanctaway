@@ -3005,7 +3005,7 @@
         "Active mosque: visitor access pauses for prayers",
         "Dress code + shoe removal enforced",
         "Faces Hagia Sophia across Sultanahmet Square",
-        "30–45 minutes enough for most respectful visits"
+        "30–60 minutes enough for most respectful visits"
       ]
     },
     "visit": {
@@ -3029,14 +3029,11 @@
       "ticketsNote": "Entry is free. Hours flex with prayer times — verify Diyanet schedule the same day."
     },
     "etiquette": {
-      "intro": "You are a guest in an active mosque during visiting windows.",
+      "intro": "At the Sultan Ahmed Mosque you are a guest in an active mosque during visiting windows, so use the visitors' entrance rather than worshipper lines, expect security screening, and let prayer — not sightseeing — set the pace inside.",
       "bullets": [
-        "Use the visitors’ entrance; do not cut through worshipper lines.",
-        "Remove shoes; carry them in the provided bag.",
-        "Speak softly; no running or loud groups.",
-        "Do not walk in front of people praying.",
-        "Follow staff if a prayer pause begins while you are inside.",
-        "Dress corrections from attendants are normal — comply politely."
+        "Cover shoulders and knees for everyone, with a headscarf for women inside; avoid beachwear, shorts above the knee and sleeveless tops. Loan scarves and wraps are usually available if needed, but bringing your own light scarf is more comfortable, and dress corrections from attendants are normal — comply politely.",
+        "Remove shoes before the carpets and carry them in the provided bag; socks you do not mind showing help on the carpeted floors. Speak softly, with no running or loud groups, stay out of areas reserved for worshippers, and never walk in front of people praying.",
+        "No flash photography, and do not photograph people at prayer. If a prayer pause begins while you are inside, follow staff directions without argument — visitor access suspends around congregational prayers, and the mosque remains a working place of worship first."
       ]
     },
     "gettingThere": {
@@ -3054,16 +3051,15 @@
       ]
     },
     "bestTime": {
-      "intro": "Prayer clocks and cruise-ship midday peaks define the experience.",
+      "intro": "Prayer clocks and cruise-ship midday peaks define a Blue Mosque visit: morning soon after visitor opening, outside prayer pauses, is usually the smoothest window, and Fridays are the hardest day for tourist timing.",
       "paragraphs": [
-        "Morning soon after visitor opening is usually smoother than midday cruise crowds. Late afternoon can be beautiful in the courtyard light but may collide with Asr/Maghrib transitions depending on season.",
-        "Fridays are the hardest day for tourist timing because of congregational prayer — plan other sights in the morning and the mosque after mid-afternoon unless you are attending prayer as a worshipper."
+        "Visitors are generally admitted daily from about 08:30, often until around 17:00 in cooler months and 19:00 in warmer months with last entry earlier, but access suspends from roughly 30 minutes before congregational prayers until shortly after, so check the day's Istanbul prayer times via Diyanet and the on-site boards before you queue. Avoid starting a queue twenty minutes before the next prayer; if a pause catches you, walk the Hippodrome instead of waiting at the door. Allow 30–60 minutes including security and queues.",
+        "On Fridays tourist visits typically begin only after the midday congregational prayer, commonly cited from about 14:30, so plan other sights in the morning. Late afternoon courtyard light can be beautiful but may collide with Asr and Maghrib transitions depending on season, and pairing with Hagia Sophia across Sultanahmet Square works best with flexible timing, since one may be mid-prayer when you finish the other."
       ],
       "bullets": [
-        "Best bet: morning outside prayer pauses",
-        "Fridays: expect afternoon-only tourist access",
-        "Winter closes earlier to visitors than summer evenings",
-        "If a pause starts, walk the Hippodrome instead of waiting angrily at the door"
+        "Best bet: morning, between prayer windows, before midday crowds.",
+        "Fridays: expect afternoon-only tourist access after congregational prayer.",
+        "Check Diyanet prayer times the morning of your visit."
       ]
     },
     "notes": {
@@ -4164,18 +4160,14 @@
       "entryType": "paid",
       "ticketsUrl": "https://www.kiyomizudera.or.jp/",
       "ticketsLabel": "Kiyomizu-dera — official site (Visit / admission)",
-      "ticketsNote": "Day admission at the gate. confirm current yen rates and night-viewing extras on the official site."
+      "ticketsNote": "Day admission at the gate. Confirm current yen rates and night-viewing extras on the official site."
     },
     "etiquette": {
-      "intro": "Active Japanese Buddhist temple with heavy tourist flow — keep worship space usable.",
+      "intro": "Kiyomizu-dera is an active Kannon temple on Kyoto's Higashiyama hillside with heavy tourist flow, so the etiquette is mostly about keeping worship space usable: quiet on the wooden stage, patience at the Otowa waterfall, and respect for worshippers at the Kannon halls.",
       "bullets": [
-        "Speak quietly on the stage and in halls.",
-        "Do not block Otowa waterfall for group photos.",
-        "Follow one-way flow where marked.",
-        "No climbing railings or going off-path under the stage.",
-        "Respect worshippers at Kannon halls.",
-        "Tripods and drones only where explicitly allowed.",
-        "Pack out trash from Higashiyama streets."
+        "Speak quietly on the stage and in the halls, follow one-way flow where marked, and never climb railings or go off-path under the stage. Comfortable shoes matter as much as modest, respectful clothing — the approaches are slopes and temple steps, and hillside wind and rain are common, so bring weather layers.",
+        "At the Otowa waterfall, the three streams are traditionally linked to different wishes; observe local etiquette and do not block the line for posed group photos. The same patience applies on the stage and in the dense Sannenzaka approach streets.",
+        "Tripods and drones belong only where explicitly allowed, and pack out trash from the Higashiyama streets rather than leaving it on the slopes. Wheelchair users should check the official map's emergency-road and Chawan-zaka notes, as not every terrace is step-free."
       ]
     },
     "gettingThere": {
@@ -4193,23 +4185,22 @@
       ]
     },
     "bestTime": {
-      "intro": "First light on the stage; night viewing only when officially scheduled.",
+      "intro": "First light on the stage is the crowd hack at Kiyomizu-dera: arrive near the 06:00 opening to beat the Higashiyama tour-bus waves, and treat night viewing as a bonus only when it is officially scheduled.",
       "paragraphs": [
-        "Early morning is the crowd hack. Cherry blossom and autumn colour peaks are beautiful and intensely packed — arrive at opening or consider a verified night-viewing date instead of midday.",
-        "Summer closings run later; winter evenings are earlier. Never assume night illumination without checking that year’s official announcement."
+        "The temple typically opens at 06:00, with seasonal closing often around 18:00 and later in summer; winter evenings end earlier, and last entry is before closing. Special night-viewing windows in cherry season, Obon and autumn are announced yearly on kiyomizudera.jp, so verify that year's dates rather than assuming every evening is lit or promising evening photos. Allow 1.5–2.5 hours on the grounds plus approach time through Higashiyama, where city buses to Kiyomizu-michi or Gojo-zaka are crowded in peak seasons — build in slack.",
+        "Cherry blossom and autumn colour are beautiful and intensely packed, so at those peaks arrive at opening or choose a verified night-viewing date instead of midday. In rain the wooden stage is slippery, so slow down on the boards and steps."
       ],
       "bullets": [
-        "Best: arrive at 06:00 opening",
-        "Sakura / koyo: expect dense approaches",
-        "Night viewing: only on announced dates",
-        "Rain: wooden stage is slippery — slow down"
+        "Best: arrive at the 06:00 opening, before approach crowds build.",
+        "Night viewing only on officially announced dates — check kiyomizudera.jp.",
+        "Sakura and autumn colour: expect dense approaches all day."
       ]
     },
     "notes": {
       "intro": "Notes · Verify before visit",
       "bullets": [
         "Confirm hours and any night-viewing tickets on kiyomizudera.jp.",
-        "SanctaWay is a visitor guide and does not sell tickets; it does not sell temple tickets."
+        "SanctaWay is a visitor guide and does not sell tickets."
       ]
     }
   },
@@ -5272,7 +5263,7 @@
       "body": [
         "Wat Pho (Wat Phra Chetuphon) sits next to Bangkok’s Grand Palace axis as one of the city’s great royal monasteries — famous for the enormous Reclining Buddha and for the temple-linked school of traditional Thai massage.",
         "Treat vihara halls as living worship space. Cover shoulders and knees; shoes off in ordination halls; no climbing Buddha images; keep respectful distance from monks. The massage school is a temple-linked service — behave as guests, not spa-mall customers inside sacred zones.",
-        "Temple admission is sold at the gates. Official site: watpho.com. An online booking domain (watphobooking.com) has existed but availability can be intermittent — check current,. Thai and foreign tiers have historically differed.",
+        "Temple admission is sold at the gates. Official site: watpho.com. An online booking domain (watphobooking.com) has existed but availability can be intermittent — check current. Thai and foreign tiers have historically differed.",
         "Early morning beats tour groups at the Reclining Buddha hall. Mother-of-pearl inlay on the feet is a highlight worth slow looking. Combine with Wat Phra Kaew / Grand Palace the same day only if you budget security, dress checks, and heat.",
         "Access: Chao Phraya river boat to Tha Tien then a short walk is classic; MRT/bus plus walk also works. Do not expect reliable temple-door vehicle drop-off in peak traffic."
       ],
@@ -5305,15 +5296,12 @@
       "ticketsNote": "Admission at gates; online booking domain may be intermittent — check current."
     },
     "etiquette": {
-      "intro": "Living Thai royal monastery — modest, shoes off, monks first.",
+      "intro": "Wat Pho is a living Thai royal monastery beside the Grand Palace axis, not only the hall of the giant Reclining Buddha, so treat every vihara as worship space: modest dress, shoes off in the halls, and monks and worshippers first.",
       "bullets": [
-        "Cover shoulders and knees.",
-        "Shoes off in ordination halls and where signed.",
-        "Never climb or sit on Buddha images.",
-        "Respectful distance from monks; women follow posted guidance.",
-        "Quiet in the Reclining Buddha hall.",
-        "Massage school: guest behaviour, not mall energy inside vihara zones.",
-        "No blocking prayer paths for group photos."
+        "Cover shoulders and knees and skip beachwear. Rentals are sometimes available nearby if you arrive underdressed, but do not rely on that as a plan — arrive already dressed for a royal monastery.",
+        "Remove shoes in ordination halls and wherever signed, keep quiet in the Reclining Buddha hall, and never climb or sit on Buddha images. The mother-of-pearl inlay on the feet rewards slow looking from where visitors are meant to stand.",
+        "Keep a respectful distance from monks, with women following the posted guidance, and do not block prayer paths for group photos. Step aside and let worshippers pass rather than treating a hall as a photo set.",
+        "The temple-linked traditional Thai massage school is a separate service with its own queues and fees — behave as guests there too, not spa-mall customers inside sacred zones, and ask staff about timing rather than assuming walk-in entry."
       ]
     },
     "gettingThere": {
@@ -5331,16 +5319,15 @@
       ]
     },
     "bestTime": {
-      "intro": "Early morning for the Reclining Buddha; heat builds fast.",
+      "intro": "Early morning is the kindest window at Wat Pho: the Reclining Buddha hall before tour groups peak, and outdoor courtyards before Bangkok heat builds.",
       "paragraphs": [
-        "Early morning is the kindest window for the Reclining Buddha hall and for outdoor courtyards. Midday heat and coach groups make the visit harder.",
-        "Evening light can be beautiful on outer chedis when hours allow — still verify last admission and hall closures on watpho.com rather than assuming late free roam."
+        "Long daily hours are listed on the official watpho.com Plan Your Visit page, commonly morning to evening, but verify them on the day you go rather than assuming a fixed clock. Arriving early beats the coach waves in the main hall; by midday, heat between halls is intense and the grounds are denser, so carry water and plan shade breaks. Allow 1.5–3 hours for the Reclining Buddha and a respectful grounds circuit, with massage-school time extra on its own queue.",
+        "Evening light can be beautiful on the outer chedis when hours allow, but still verify last admission and hall closures on watpho.com instead of assuming late free roaming. Combining Wat Pho with Wat Phra Kaew and the Grand Palace the same day works only if you budget for security screening, dress checks and heat, and the Chao Phraya river boat to Tha Tien plus a short walk is often kinder than fighting peak road traffic."
       ],
       "bullets": [
-        "Early morning beats tour groups",
-        "Midday: heat + denser halls",
-        "Confirm last admission on watpho.com",
-        "Massage school: separate timing from hall visits"
+        "Best: early morning, before tour groups and midday heat.",
+        "Confirm the day's hours and last admission on watpho.com.",
+        "Massage school timing is separate from hall visits."
       ]
     },
     "notes": {
