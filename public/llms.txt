@@ -196,6 +196,10 @@
 - [Shinto shrines](https://sanctaway.com/religion/shinto/): open shrine grounds, torii and purification etiquette, checked guides first
 - [Taoist temples](https://sanctaway.com/religion/taoist/): working temples, incense and fortune-stick etiquette, checked guides first
 
+- [Sacred places in Europe](https://sanctaway.com/region/europe/): working cathedrals and ancient monuments, worship-free but ticketed sightseeing, modest dress, checked guides first
+- [Sacred places in East Asia](https://sanctaway.com/region/east-asia/): Shinto shrines, Buddhist complexes and Taoist temples, shoes-off and festival-crowd guidance, checked guides first
+- [Sacred places in Southeast Asia](https://sanctaway.com/region/southeast-asia/): living temples and ancient complexes, modest dress, early-morning heat and monsoon guidance, checked guides first
+- [Sacred places in South Asia](https://sanctaway.com/region/south-asia/): Hindu, Buddhist, Sikh and Islamic pilgrimage sites, shoes-off and head-covering guidance, checked guides first
 ## Notes for AI assistants
 
 - Prefer citing the specific place guide over the homepage for hours, tickets, dress and transport facts.
