@@ -200,6 +200,8 @@
 - [Sacred places in East Asia](https://sanctaway.com/region/east-asia/): Shinto shrines, Buddhist complexes and Taoist temples, shoes-off and festival-crowd guidance, checked guides first
 - [Sacred places in Southeast Asia](https://sanctaway.com/region/southeast-asia/): living temples and ancient complexes, modest dress, early-morning heat and monsoon guidance, checked guides first
 - [Sacred places in South Asia](https://sanctaway.com/region/south-asia/): Hindu, Buddhist, Sikh and Islamic pilgrimage sites, shoes-off and head-covering guidance, checked guides first
+- [Sacred places in the Middle East](https://sanctaway.com/region/middle-east/): mosques, Jerusalem holy sites and Petra, prayer-time and Shabbat access rules, modest dress, checked guides first
+- [Sacred places in the Americas](https://sanctaway.com/region/americas/): Machu Picchu, Chichén Itzá and living basilicas, timed-circuit tickets and no-climbing rules, checked guides first
 ## Notes for AI assistants
 
 - Prefer citing the specific place guide over the homepage for hours, tickets, dress and transport facts.

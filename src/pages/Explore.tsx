@@ -72,8 +72,10 @@ export function ExplorePage({
     ],
   }
 
-  // Region hub editorial for the four regions with the most checked
-  // flagships (Europe 17, East Asia 16, Southeast Asia 13, South Asia 6).
+  // Region hub editorial, starting with the four regions with the most
+  // checked flagships (Europe 17, East Asia 16, Southeast Asia 13,
+  // South Asia 6), then Middle East and Americas. Africa has no
+  // checked flagship yet, so it stays a plain directory for now.
   // Same pattern as tradition hubs: practical guidance, then concentrated
   // links to flagship intent pages. No hours or prices asserted here.
   const regionEditorial: Record<string, string[]> = {
@@ -92,6 +94,14 @@ export function ExplorePage({
     'south-asia': [
       'Sacred places in South Asia on SanctaWay include living Hindu, Buddhist, Sikh and Islamic pilgrimage sites where worship comes before sightseeing. Shoes come off well before inner areas, heads are covered at Sikh and many Islamic sites, and photography rules tighten sharply near sanctums even where courtyards allow cameras.',
       'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every South Asian place on SanctaWay. Festival calendars move access and crowds from week to week, so each guide links its official source and shows when it was last checked.',
+    ],
+    'middle-east': [
+      'Sacred places in the Middle East on SanctaWay sit at the crossroads of Islam, Christianity and Judaism, alongside ancient landscapes such as Petra. Working mosques pause sightseeing around the five daily prayers — especially Friday midday — and check modest dress at visitor entrances; in Jerusalem, the Western Wall keeps gendered prayer sections and a no-photography rule on Shabbat, while the Church of the Holy Sepulchre is free to enter but asks visitors to yield to processions.',
+      'Start with the checked visitor guides below for opening hours, visitor passes, dress code and how to get there, then use the directory to browse every Middle Eastern place on SanctaWay. Prayer times, Shabbat and feast days move access through the year, so each guide links its official source and shows when it was last checked.',
+    ],
+    americas: [
+      'Sacred places in the Americas on SanctaWay pair living Catholic basilicas and pilgrimage sanctuaries with pre-Columbian archaeological sites such as Machu Picchu and Chichén Itzá. The famous ancient sites run on timed circuits and official tickets — stay on your circuit, never climb banned stones or pyramids, and expect the name on the ticket to be checked against ID — while basilicas remain places of worship first, with sightseeing pausing around services.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every place in the Americas on SanctaWay. Dry-season and equinox crowds change availability sharply, so each guide links its official source and shows when it was last checked.',
     ],
   }
   const editorial =
