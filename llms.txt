@@ -191,6 +191,10 @@
 - [Best time to visit the Western Wall](https://sanctaway.com/temple/western-wall/best-time/): early weekday mornings quietest, Kabbalat Shabbat Friday sunset, check the Jewish calendar
 - [Buddhist sacred places](https://sanctaway.com/religion/buddhist/): checked visitor guides first, then the full directory
 - [Christian sacred places](https://sanctaway.com/religion/christian/): checked visitor guides first, then the full directory
+- [Islamic sacred places](https://sanctaway.com/religion/islamic/): mosques and historic complexes, prayer-time pauses, modest dress and visitor passes, checked guides first
+- [Hindu sacred places](https://sanctaway.com/religion/hindu/): living temples and ancient complexes, shoes off, modest dress and sanctum photography rules, checked guides first
+- [Shinto shrines](https://sanctaway.com/religion/shinto/): open shrine grounds, torii and purification etiquette, checked guides first
+- [Taoist temples](https://sanctaway.com/religion/taoist/): working temples, incense and fortune-stick etiquette, checked guides first
 
 ## Notes for AI assistants
 
