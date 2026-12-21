@@ -71,12 +71,46 @@ export function ExplorePage({
       'Start with the checked visitor guides below for opening hours, etiquette and how to get there, then use the directory to browse every Taoist place on SanctaWay. Hours change on festival days, so each guide links its official source and shows when it was last checked.',
     ],
   }
-  const hubStart =
+
+  // Region hub editorial for the four regions with the most checked
+  // flagships (Europe 17, East Asia 16, Southeast Asia 13, South Asia 6).
+  // Same pattern as tradition hubs: practical guidance, then concentrated
+  // links to flagship intent pages. No hours or prices asserted here.
+  const regionEditorial: Record<string, string[]> = {
+    europe: [
+      'Sacred places in Europe on SanctaWay are mostly working cathedrals, abbeys and pilgrimage churches alongside a smaller number of ancient and Islamic monuments. Many are free to enter for worship but ticket sightseeing, towers and cloisters separately, pause visitor routes during services, and enforce modest dress at the door — shorts and bare shoulders are the usual reason visitors are turned away.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every European place on SanctaWay. Timed-entry slots at the famous sites sell out well ahead in summer, so each guide links its official source and shows when it was last checked.',
+    ],
+    'east-asia': [
+      'Sacred places in East Asia on SanctaWay mix open Shinto shrine grounds, Buddhist temple complexes and working Taoist neighbourhood temples. Shrine grounds are usually entered freely while inner halls keep their own hours; Buddhist halls ask for shoes off and quiet photography, and Taoist temples are busiest around incense and fortune-stick rituals rather than sightseeing.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every East Asian place on SanctaWay. Festival days and cherry-blossom or autumn-foliage peaks change crowds sharply, so each guide links its official source and shows when it was last checked.',
+    ],
+    'southeast-asia': [
+      'Sacred places in Southeast Asia on SanctaWay range from living Buddhist and Hindu temples to vast ancient complexes visited as archaeological parks. Expect modest dress with shoulders and knees covered, shoes off before inner areas, and heat that makes early morning the sensible visiting window at the outdoor sites; sunrise is also when the famous complexes are at their quietest.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every Southeast Asian place on SanctaWay. Monsoon season and festival days change access, so each guide links its official source and shows when it was last checked.',
+    ],
+    'south-asia': [
+      'Sacred places in South Asia on SanctaWay include living Hindu, Buddhist, Sikh and Islamic pilgrimage sites where worship comes before sightseeing. Shoes come off well before inner areas, heads are covered at Sikh and many Islamic sites, and photography rules tighten sharply near sanctums even where courtyards allow cameras.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every South Asian place on SanctaWay. Festival calendars move access and crowds from week to week, so each guide links its official source and shows when it was last checked.',
+    ],
+  }
+  const editorial =
     religion && hubEditorial[religion]
-      ? temples
-          .filter((t) => t.religionSlugs.includes(religion) && flagship[t.id])
-          .slice(0, 6)
-      : []
+      ? hubEditorial[religion]
+      : region && regionEditorial[region]
+        ? regionEditorial[region]
+        : null
+  const hubStart = editorial
+    ? temples
+        .filter(
+          (t) =>
+            flagship[t.id] &&
+            (religion
+              ? t.religionSlugs.includes(religion)
+              : t.regionSlug === region),
+        )
+        .slice(0, 6)
+    : []
 
   const title =
     heading ??
@@ -97,9 +131,9 @@ export function ExplorePage({
         </p>
       </header>
 
-      {religion && hubEditorial[religion] ? (
-        <section className="mt-8 max-w-3xl space-y-4" aria-label={`${religionLabel(religion)} visitor guidance`}>
-          {hubEditorial[religion].map((para) => (
+      {editorial ? (
+        <section className="mt-8 max-w-3xl space-y-4" aria-label={`${religion ? religionLabel(religion) : regionLabel(region ?? '')} visitor guidance`}>
+          {editorial.map((para) => (
             <p key={para.slice(0, 48)} className="text-pretty text-ink-soft">{para}</p>
           ))}
           <h2 className="font-display text-2xl">Start with these visitor guides</h2>
