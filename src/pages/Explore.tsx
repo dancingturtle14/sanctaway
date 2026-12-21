@@ -40,9 +40,10 @@ export function ExplorePage({
     navigate(routeForFilters(next))
   }
 
-  // Hub editorial for the two tradition hubs with proven search demand
-  // (GSC Dec 2026: /religion/buddhist/ and /religion/christian/ kept
-  // impressions while temple pages fell). Concentrated internal links to
+  // Hub editorial for tradition hubs. Buddhist and Christian kept search
+  // impressions in GSC Dec 2026 while temple pages fell; Islamic, Hindu,
+  // Shinto and Taoist are the next largest hubs with checked flagships.
+  // Concentrated internal links to
   // flagship intent pages, not an even spread across every card.
   const hubEditorial: Record<string, string[]> = {
     buddhist: [
@@ -52,6 +53,22 @@ export function ExplorePage({
     christian: [
       'Christian sacred places on SanctaWay include cathedrals, basilicas, monasteries and pilgrimage churches. Many are free to enter for worship but ticket sightseeing separately, pause visitor access during services, or require modest dress — the practical details matter more than the headline name.',
       'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every Christian place on SanctaWay. Hours and admission change, so each guide links its official source and shows when it was last checked.',
+    ],
+    islamic: [
+      'Islamic sacred places on SanctaWay range from working mosques that pause sightseeing around the five daily prayers — especially Friday midday — to historic palace and tomb complexes that run on timed tickets. Visitor entrances, routes and dress checks are usually separate from worshipper gates, and modest clothing covering shoulders, arms and legs is the baseline; women are commonly asked to cover their hair inside a prayer hall.',
+      'Start with the checked visitor guides below for opening hours, visitor passes, dress code and how to get there, then use the directory to browse every Islamic place on SanctaWay. Prayer times shift through the year, so each guide links its official source and shows when it was last checked.',
+    ],
+    hindu: [
+      'Hindu sacred places on SanctaWay include living temples where worship comes before sightseeing, and ancient temple complexes visited as archaeological parks. Expect to remove shoes before inner areas, dress modestly with shoulders and knees covered, and follow each site on photography — inner sanctums are often off-limits to cameras even where courtyards are not.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every Hindu place on SanctaWay. Festival days change access and crowds, so each guide links its official source and shows when it was last checked.',
+    ],
+    shinto: [
+      'Shinto shrines on SanctaWay are open, living places of worship rather than ticketed monuments: grounds are usually entered freely, while inner halls and treasure houses keep their own hours. Walk to the side of the approach rather than its centre, bow lightly at the torii, rinse hands at the purification basin if you pray, and keep photography discreet around ceremonies.',
+      'Start with the checked visitor guides below for opening hours, dress code and how to get there, then use the directory to browse every Shinto place on SanctaWay. Shrine festivals change crowds and access, so each guide links its official source and shows when it was last checked.',
+    ],
+    taoist: [
+      'Taoist temples on SanctaWay are mostly working neighbourhood temples, busy with incense, fortune-stick shaking and festival days rather than sightseeing queues. Entry is usually free, dress modestly, ask before photographing worshippers, and give people praying at an altar clear space — the ritual in front of you is the point of the place.',
+      'Start with the checked visitor guides below for opening hours, etiquette and how to get there, then use the directory to browse every Taoist place on SanctaWay. Hours change on festival days, so each guide links its official source and shows when it was last checked.',
     ],
   }
   const hubStart =
