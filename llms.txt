@@ -75,6 +75,9 @@
 - [Wat Phra That Doi Suthep](https://sanctaway.com/temple/doi-suthep/): Chiang Mai, Thailand — visitor guide with fact box, FAQs and official sources
 - [Ta Prohm](https://sanctaway.com/temple/ta-prohm/): Angkor, Siem Reap, Cambodia — visitor guide with fact box, FAQs and official sources
 - [Bayon Temple](https://sanctaway.com/temple/bayon/): Angkor Thom, Siem Reap, Cambodia — visitor guide with fact box, FAQs and official sources
+- [St Paul's Cathedral](https://sanctaway.com/temple/st-pauls-cathedral/): City of London, United Kingdom — visitor guide with fact box, FAQs and official sources
+- [Santiago de Compostela Cathedral](https://sanctaway.com/temple/santiago-de-compostela/): Santiago de Compostela, Galicia, Spain — visitor guide with fact box, FAQs and official sources
+- [Sanctuary of Our Lady of Lourdes](https://sanctaway.com/temple/lourdes/): Lourdes, Hautes-Pyrenees, France — visitor guide with fact box, FAQs and official sources
 
 ## Specific visitor questions
 
@@ -207,6 +210,12 @@
 - [Best time to visit Ta Prohm](https://sanctaway.com/temple/ta-prohm/best-time/): early canopy light, cooler November-February months, Angkor Pass only
 - [Bayon Temple etiquette and rules](https://sanctaway.com/temple/bayon/etiquette/): no climbing face towers, do not touch carved faces, Angkor Pass only
 - [Best time to visit Bayon](https://sanctaway.com/temple/bayon/best-time/): early or late light on the face towers, avoid midday heat and crowds
+- [St Paul's Cathedral etiquette and Sunday rules](https://sanctaway.com/temple/st-pauls-cathedral/etiquette/): sightseeing ticket vs free worship, silence in quire, Sunday normally closed for sightseeing
+- [Best time to visit St Paul's Cathedral](https://sanctaway.com/temple/st-pauls-cathedral/best-time/): weekday mornings, Dome Galleries from 09:30, seasonal Dome Sundays
+- [Santiago Cathedral etiquette and backpack rules](https://sanctaway.com/temple/santiago-de-compostela/etiquette/): free basilica via Porta de Praterias, no touring during Pilgrim's Mass, packs in lockers
+- [Best time to visit Santiago Cathedral](https://sanctaway.com/temple/santiago-de-compostela/best-time/): early or evening outside Mass, book Portico and rooftop slots ahead
+- [Lourdes sanctuary etiquette](https://sanctaway.com/temple/lourdes/etiquette/): free entry, silence at the Grotto, baths as pastoral ministry not attraction
+- [Best time to visit Lourdes](https://sanctaway.com/temple/lourdes/best-time/): early Grotto calm, torchlight procession in season, winter hours conflict
 - [Buddhist sacred places](https://sanctaway.com/religion/buddhist/): checked visitor guides first, then the full directory
 - [Christian sacred places](https://sanctaway.com/religion/christian/): checked visitor guides first, then the full directory
 - [Islamic sacred places](https://sanctaway.com/religion/islamic/): mosques and historic complexes, prayer-time pauses, modest dress and visitor passes, checked guides first
