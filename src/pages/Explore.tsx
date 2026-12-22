@@ -74,8 +74,8 @@ export function ExplorePage({
 
   // Region hub editorial, starting with the four regions with the most
   // checked flagships (Europe 17, East Asia 16, Southeast Asia 13,
-  // South Asia 6), then Middle East and Americas. Africa has no
-  // checked flagship yet, so it stays a plain directory for now.
+  // South Asia 6), then Middle East, Americas and Africa (Lalibela,
+  // Hassan II Mosque and Karnak checked 22 Dec 2026).
   // Same pattern as tradition hubs: practical guidance, then concentrated
   // links to flagship intent pages. No hours or prices asserted here.
   const regionEditorial: Record<string, string[]> = {
@@ -102,6 +102,10 @@ export function ExplorePage({
     americas: [
       'Sacred places in the Americas on SanctaWay pair living Catholic basilicas and pilgrimage sanctuaries with pre-Columbian archaeological sites such as Machu Picchu and Chichén Itzá. The famous ancient sites run on timed circuits and official tickets — stay on your circuit, never climb banned stones or pyramids, and expect the name on the ticket to be checked against ID — while basilicas remain places of worship first, with sightseeing pausing around services.',
       'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every place in the Americas on SanctaWay. Dry-season and equinox crowds change availability sharply, so each guide links its official source and shows when it was last checked.',
+    ],
+    africa: [
+      'Sacred places in Africa on SanctaWay range from living Orthodox rock churches and working mosques to pharaonic temple precincts visited as archaeological sites. The rules differ sharply by place: Lalibela asks for modest dress, shoes off and silence around liturgy; Hassan II Mosque admits visitors only on its foundation guided circuit with dress checked at the door; Karnak runs on a Ministry ticket, marked routes and no climbing, with midday heat as the main opponent.',
+      'Start with the checked visitor guides below for opening hours, tickets, dress code and how to get there, then use the directory to browse every African place on SanctaWay. Prayer times, feast days and seasonal heat move access through the year, so each guide links its official source and shows when it was last checked.',
     ],
   }
   const editorial =

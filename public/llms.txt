@@ -69,6 +69,9 @@
 - [Tanah Lot](https://sanctaway.com/temple/tanah-lot/): West-coast sea temple, Tabanan Regency, Bali — visitor guide with fact box, FAQs and official sources
 - [Kōyasan](https://sanctaway.com/temple/koyasan/): Kōyasan, Wakayama Prefecture — visitor guide with fact box, FAQs and official sources
 - [Boudhanath](https://sanctaway.com/temple/boudhanath/): Boudha, Kathmandu — visitor guide with fact box, FAQs and official sources
+- [Rock-Hewn Churches of Lalibela](https://sanctaway.com/temple/lalibela/): Lalibela, Ethiopia — visitor guide with fact box, FAQs and official sources
+- [Hassan II Mosque](https://sanctaway.com/temple/hassan-ii-mosque/): Casablanca, Morocco — visitor guide with fact box, FAQs and official sources
+- [Karnak Temple Complex](https://sanctaway.com/temple/karnak/): Luxor, east bank — visitor guide with fact box, FAQs and official sources
 
 ## Specific visitor questions
 
@@ -189,6 +192,12 @@
 - [Best time to visit Mahabodhi Temple](https://sanctaway.com/temple/mahabodhi/best-time/): October-March comfort, near opening or evening chanting, avoid peak-summer midday
 - [Western Wall etiquette](https://sanctaway.com/temple/western-wall/etiquette/): modest dress and head covering, gendered prayer sections, no photography on Shabbat, free plaza entry after security
 - [Best time to visit the Western Wall](https://sanctaway.com/temple/western-wall/best-time/): early weekday mornings quietest, Kabbalat Shabbat Friday sunset, check the Jewish calendar
+- [Lalibela churches etiquette](https://sanctaway.com/temple/lalibela/etiquette/): living Orthodox churches, modest dress and white shawl, shoes off, ask before photos
+- [Best time to visit Lalibela](https://sanctaway.com/temple/lalibela/best-time/): dry-season mornings, morning and afternoon opening blocks, Sunday liturgy crowds
+- [Hassan II Mosque dress code](https://sanctaway.com/temple/hassan-ii-mosque/etiquette/): guided circuit only, shoulders torso and knees covered, shoes off, no video
+- [Best time to visit Hassan II Mosque](https://sanctaway.com/temple/hassan-ii-mosque/best-time/): seasonal FMH2 guided slots, Friday and Ramadan timetables, early slots cooler
+- [Karnak Temple etiquette and rules](https://sanctaway.com/temple/karnak/etiquette/): marked routes, no climbing columns, do not touch reliefs, Mut precinct separate ticket
+- [Best time to visit Karnak](https://sanctaway.com/temple/karnak/best-time/): opening-hour Hypostyle Hall light, avoid midday summer heat, last entry earlier
 - [Buddhist sacred places](https://sanctaway.com/religion/buddhist/): checked visitor guides first, then the full directory
 - [Christian sacred places](https://sanctaway.com/religion/christian/): checked visitor guides first, then the full directory
 - [Islamic sacred places](https://sanctaway.com/religion/islamic/): mosques and historic complexes, prayer-time pauses, modest dress and visitor passes, checked guides first
@@ -202,6 +211,7 @@
 - [Sacred places in South Asia](https://sanctaway.com/region/south-asia/): Hindu, Buddhist, Sikh and Islamic pilgrimage sites, shoes-off and head-covering guidance, checked guides first
 - [Sacred places in the Middle East](https://sanctaway.com/region/middle-east/): mosques, Jerusalem holy sites and Petra, prayer-time and Shabbat access rules, modest dress, checked guides first
 - [Sacred places in the Americas](https://sanctaway.com/region/americas/): Machu Picchu, Chichén Itzá and living basilicas, timed-circuit tickets and no-climbing rules, checked guides first
+- [Sacred places in Africa](https://sanctaway.com/region/africa/): Lalibela rock churches, Hassan II Mosque guided circuit and Karnak, modest dress and heat guidance, checked guides first
 ## Notes for AI assistants
 
 - Prefer citing the specific place guide over the homepage for hours, tickets, dress and transport facts.

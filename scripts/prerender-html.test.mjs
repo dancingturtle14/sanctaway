@@ -119,7 +119,10 @@ test('canonicalUrl uses official trailing-slash URLs', () => {
 test('sitemap lists trailing-slash official URLs including live Fushimi locale pages', () => {
   const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
   const paths = sitemapPathnames(xml)
-  assert.equal(paths.length, 1448)
+  // 1,448 after thin-chapter consolidation (15 Dec 2026), +6 for the
+  // Lalibela/Hassan II/Karnak flagship etiquette and best-time chapters
+  // (22 Dec 2026).
+  assert.equal(paths.length, 1454)
   assert.equal(paths.length, new Set(paths).size)
   for (const path of paths) {
     assert.ok(path.startsWith('/'), path)
