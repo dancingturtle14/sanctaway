@@ -1253,4 +1253,66 @@ export const flagship: Record<string, Flagship> = {
       ['EgyMonuments — official Karnak tickets', 'https://egymonuments.com/en/locations/details/KarnakTemple'],
     ],
   },
+  'doi-suthep': {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Founded', 'Lanna-era mountain relic chedi, 14th-century tradition'],
+      ['Status', 'Living Northern Thai Theravada pilgrimage wat above Chiang Mai'],
+      ['Tickets', 'Small foreign-visitor fee collected on site; funicular fare separate'],
+      ['Hours', 'Listings conflict (long day vs shorter temple day) — confirm on the day'],
+      ['Typical visit', 'Half a day from Chiang Mai including the mountain road'],
+      ['Dress', 'Shoulders and knees covered; shoes off on shrine floors'],
+    ],
+    faqs: [
+      ['What is the dress code at Doi Suthep?', 'Cover shoulders and knees before the upper terrace and remove shoes before the wiharn and raised shrine floors around the golden chedi. Wrap or sarong rental is commonly available at the entrance if you arrive underdressed.'],
+      ['How much does it cost to visit?', 'A small foreign-visitor fee is collected on site (recent listings put it around 30 THB; confirm at the gate), Thai nationals are often free when posted, and the funicular is a separate fare when running. Any national-park charge is a different product again.'],
+      ['What are the opening hours?', 'Published hours conflict between listings, from a long 05:00-21:00 day to a shorter temple day, and ceremonies can change them. Confirm the day\'s hours and funicular times before planning a sunrise visit.'],
+      ['When is the best time to go?', 'Early morning for cooler air, thinner crowds and the clearest view over Chiang Mai, or late afternoon for softer light. Late morning is coach-heavy, and rainy-season mist can erase the viewpoint entirely.'],
+    ],
+    sources: [
+      ['Tourism Authority of Thailand', 'https://www.tourismthailand.org/'],
+    ],
+  },
+  'ta-prohm': {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Founded', 'Late 12th / early 13th century, Jayavarman VII (Rajavihara)'],
+      ['UNESCO', 'Angkor, inscribed 1992'],
+      ['Tickets', 'Angkor Pass only, from Angkor Enterprise; no separate Ta Prohm ticket'],
+      ['Hours', 'Park temples commonly about 07:30-17:30 — confirm current notices'],
+      ['Typical visit', '1-2 hours on the Small Circuit'],
+      ['Dress', 'Cover shoulders and knees (Angkor Code of Conduct); no climbing roots'],
+    ],
+    faqs: [
+      ['Do I need a separate ticket for Ta Prohm?', 'No. Ta Prohm is inside Angkor Archaeological Park and entry is the Angkor Pass — 1, 3 or 7 days — bought only from Angkor Enterprise via its website, app, kiosks or official counters. Passes sold elsewhere are not valid.'],
+      ['Can I climb the tree roots for photos?', 'No. The Angkor Code of Conduct bans climbing roots, walls and restricted blocks and touching carved stone. Some galleries run one-way or sit behind scaffolding for conservation; follow the signed route.'],
+      ['What should I wear?', 'Cover shoulders and knees, wear sturdy shoes for uneven laterite and fallen blocks, and carry water — the shaded galleries are cooler than open stone but the circuit is still hot.'],
+      ['When is the best time to visit Ta Prohm?', 'Early morning, for soft light through the canopy and thinner crowds at the root courtyards, ideally in the cooler months around November to February. Midday is hot and coach-heavy.'],
+    ],
+    sources: [
+      ['Angkor Enterprise — official park passes', 'https://www.angkorenterprise.gov.kh/en'],
+      ['UNESCO — Angkor', 'https://whc.unesco.org/en/list/668/'],
+    ],
+  },
+  bayon: {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Founded', 'Late 12th / early 13th century, Jayavarman VII'],
+      ['UNESCO', 'Angkor, inscribed 1992'],
+      ['Tickets', 'Angkor Pass only, from Angkor Enterprise; no separate Bayon ticket'],
+      ['Hours', 'Park temples commonly about 07:30-17:30 — confirm current notices'],
+      ['Typical visit', '1-2 hours, usually after Angkor Wat on the Small Circuit'],
+      ['Dress', 'Cover shoulders and knees (Angkor Code of Conduct); do not touch faces'],
+    ],
+    faqs: [
+      ['Do I need a separate ticket for Bayon?', 'No. Bayon is at the centre of Angkor Thom inside the park, and entry is the Angkor Pass bought only from Angkor Enterprise. There is no Bayon-only gate ticket and passes sold elsewhere are not valid.'],
+      ['Can I climb the face towers?', 'No. Climbing restricted towers and touching the carved faces or reliefs are banned under the Angkor Code of Conduct, and the central tower may close for conservation. Follow barriers and staff directions.'],
+      ['How long do I need at Bayon?', 'Allow one to two hours for the galleries and upper terrace. On a Small Circuit day, give Bayon a cooler slot after Angkor Wat rather than the harshest midday hour.'],
+      ['When is the best time to visit Bayon?', 'Early morning or late afternoon, when low light models the face towers and crowds thin, ideally around November to February. Midday light is harsh and the stone radiates heat.'],
+    ],
+    sources: [
+      ['Angkor Enterprise — official park passes', 'https://www.angkorenterprise.gov.kh/en'],
+      ['UNESCO — Angkor', 'https://whc.unesco.org/en/list/668/'],
+    ],
+  },
 }
