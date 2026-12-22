@@ -72,6 +72,9 @@
 - [Rock-Hewn Churches of Lalibela](https://sanctaway.com/temple/lalibela/): Lalibela, Ethiopia — visitor guide with fact box, FAQs and official sources
 - [Hassan II Mosque](https://sanctaway.com/temple/hassan-ii-mosque/): Casablanca, Morocco — visitor guide with fact box, FAQs and official sources
 - [Karnak Temple Complex](https://sanctaway.com/temple/karnak/): Luxor, east bank — visitor guide with fact box, FAQs and official sources
+- [Wat Phra That Doi Suthep](https://sanctaway.com/temple/doi-suthep/): Chiang Mai, Thailand — visitor guide with fact box, FAQs and official sources
+- [Ta Prohm](https://sanctaway.com/temple/ta-prohm/): Angkor, Siem Reap, Cambodia — visitor guide with fact box, FAQs and official sources
+- [Bayon Temple](https://sanctaway.com/temple/bayon/): Angkor Thom, Siem Reap, Cambodia — visitor guide with fact box, FAQs and official sources
 
 ## Specific visitor questions
 
@@ -198,6 +201,12 @@
 - [Best time to visit Hassan II Mosque](https://sanctaway.com/temple/hassan-ii-mosque/best-time/): seasonal FMH2 guided slots, Friday and Ramadan timetables, early slots cooler
 - [Karnak Temple etiquette and rules](https://sanctaway.com/temple/karnak/etiquette/): marked routes, no climbing columns, do not touch reliefs, Mut precinct separate ticket
 - [Best time to visit Karnak](https://sanctaway.com/temple/karnak/best-time/): opening-hour Hypostyle Hall light, avoid midday summer heat, last entry earlier
+- [Doi Suthep dress code and etiquette](https://sanctaway.com/temple/doi-suthep/etiquette/): shoulders and knees covered, shoes off on shrine floors, clockwise around the golden chedi
+- [Best time to visit Doi Suthep](https://sanctaway.com/temple/doi-suthep/best-time/): early morning views over Chiang Mai, conflicting published hours, rainy-season mist
+- [Ta Prohm etiquette and rules](https://sanctaway.com/temple/ta-prohm/etiquette/): Angkor Code of Conduct, no climbing tree roots, one-way conservation galleries
+- [Best time to visit Ta Prohm](https://sanctaway.com/temple/ta-prohm/best-time/): early canopy light, cooler November-February months, Angkor Pass only
+- [Bayon Temple etiquette and rules](https://sanctaway.com/temple/bayon/etiquette/): no climbing face towers, do not touch carved faces, Angkor Pass only
+- [Best time to visit Bayon](https://sanctaway.com/temple/bayon/best-time/): early or late light on the face towers, avoid midday heat and crowds
 - [Buddhist sacred places](https://sanctaway.com/religion/buddhist/): checked visitor guides first, then the full directory
 - [Christian sacred places](https://sanctaway.com/religion/christian/): checked visitor guides first, then the full directory
 - [Islamic sacred places](https://sanctaway.com/religion/islamic/): mosques and historic complexes, prayer-time pauses, modest dress and visitor passes, checked guides first
