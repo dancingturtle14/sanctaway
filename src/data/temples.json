@@ -3948,7 +3948,7 @@
     "religionSlugs": [
       "christian"
     ],
-    "summary": "Western Christianity’s great pilgrimage cathedral — endpoint of the Camino; basilica and Apostle’s tomb typically free, with museum / Portico / roof visits booked via official cathedral channels.",
+    "summary": "The Camino's pilgrimage cathedral above the Apostle James's tomb — the basilica and tomb are free to enter, while the museum, Portico of Glory and rooftop visits are ticketed through the cathedral's own channels.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Santiago_Compostela_Cathedral_2023_-_View_from_Alameda_Park.jpg/1920px-Santiago_Compostela_Cathedral_2023_-_View_from_Alameda_Park.jpg",
     "heroCredit": "Fernando Pascullo / Wikimedia Commons",
     "featured": true,
@@ -4001,7 +4001,7 @@
       "ticketsNote": "Basilica/tomb typically free. Paid museum/Portico/roof products only via official booking. confirm current rates."
     },
     "etiquette": {
-      "intro": "Active cathedral and pilgrimage shrine — prayer first, tourism second.",
+      "intro": "Santiago Cathedral is the living end of the Camino, not a monument that happens to have pilgrims in it. The basilica and the Apostle's tomb are free, and tourist circulation normally enters by the Porta de Praterias rather than treating the Obradoiro facade as a theme-park gate. Keep silence near the altar and tomb, do not circulate as a sightseeing group during the Pilgrim's Mass or other liturgy, and never touch the Portico of Glory sculptures — they are conserved, capacity-limited and visited on the cathedral's terms. Large Camino backpacks are not welcome inside, so use lockers before you queue, dress modestly for a working cathedral, and follow stewards on the one-way museum and rooftop routes.",
       "bullets": [
         "Silence near the altar and tomb.",
         "No tourist circulating during liturgy.",
@@ -4029,8 +4029,8 @@
     "bestTime": {
       "intro": "Quiet prayer hours beat midday tour surges.",
       "paragraphs": [
-        "Early morning or evening outside Mass times is kinder for a contemplative visit. Midday in high Camino season is dense with groups.",
-        "Holy Years and major feast peaks transform the city — wonderful for pilgrims, hard for rushed sightseeing. Rooftop slots need advance booking in peak months."
+        "Early morning and the evening outside Mass times are the kindest hours for the free basilica: the building keeps long daily hours, but midday in high Camino season fills with arriving pilgrims and tour groups, and liturgy rightly stops tourist circulation. Check the cathedral's own timetable for basilica hours and Pilgrim's Mass on your day, and separate Pilgrim Office queues from cathedral time so you are not rushing the tomb with a full pack.",
+        "The paid layer — museum, Portico of Glory and rooftops — runs on shorter, timed windows booked through the cathedral's official visits channel, and rooftop slots sell out in peak months, so book those ahead rather than hoping at the Obradoiro ticket office. Holy Years and major feasts transform the city: wonderful for pilgrims, hard for rushed sightseeing. Allow 45-90 minutes for basilica and tomb, half a day if you add museum, Portico or roofs."
       ],
       "bullets": [
         "Best calm: early doors outside liturgy",
@@ -7777,7 +7777,7 @@
     "religionSlugs": [
       "christian"
     ],
-    "summary": "Global Marian pilgrimage capital — Grotto of Massabielle, baths, processions. Sanctuary entry free (lourdes-france.com); paid museum/cinema add-ons optional. Pastoral ministries is not tourist attractions.",
+    "summary": "The Marian pilgrimage sanctuary of the Grotto of Massabielle — entry to the sanctuary, Grotto, basilicas and processions is free, with baths and confession as pastoral ministries rather than ticketed attractions.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Basilica_of_Our_Lady_of_the_Rosary_of_Lourdes%2C_as_viewed_from_the_esplanade_%28from_a_distance%29.jpg/1920px-The_Basilica_of_Our_Lady_of_the_Rosary_of_Lourdes%2C_as_viewed_from_the_esplanade_%28from_a_distance%29.jpg",
     "heroCredit": "Hammondtravels / Wikimedia Commons",
     "featured": true,
@@ -7828,7 +7828,7 @@
       "ticketsNote": "No gate ticket. Optional museum/cinema paid add-ons — check current. Third-party “tickets” are tours/transport."
     },
     "etiquette": {
-      "intro": "Active Marian pilgrimage — hospitality and silence, not theme-park miracles.",
+      "intro": "Lourdes is pilgrimage hospitality, not a miracle theme park. Entry to the sanctuary domain, the Grotto of Massabielle, the basilicas and the processions is free — there is no gate ticket, and anything sold as a 'Lourdes admission ticket' is transport, a hotel or a tour. Keep silence at the Grotto, dress modestly, and treat the baths, confession and Eucharist as pastoral ministries, not visitor attractions to photograph or queue-jump. Do not block procession routes for pictures, give pilgrims who are ill or disabled — and the hospitalite volunteers assisting them — the right of way, and remember the commercial town outside the domain is a different place from the sanctuary itself; spring water at the taps is free.",
       "bullets": [
         "Modest dress; silence at the Grotto.",
         "Respect baths, confession, and Eucharist as pastoral ministries.",
@@ -7853,8 +7853,8 @@
     "bestTime": {
       "intro": "Peak pilgrimage summer and Marian feasts; winter quieter.",
       "paragraphs": [
-        "Summer and major Marian dates (including 11 February and Assumption period) are the densest pilgrimage windows. Winter is quieter but cold and wet.",
-        "Early morning at the Grotto is often calmer before day-pilgrim waves."
+        "Early morning at the Grotto is usually the calmest hour, before day-pilgrim waves arrive, and the evening torchlight procession in season is the sanctuary's great gathering. The Grotto keeps very long hours in the pilgrimage season, roughly April to November, and shorter winter hours — published winter closing times conflict between listings, so confirm the day's Grotto, liturgy and procession times on the sanctuary's official schedule before planning around them.",
+        "Summer and the major Marian feasts, including 11 February and the Assumption period in August, are the densest pilgrimage windows; winter is quieter but cold and wet in the Pyrenees foothills. Allow half a day for Grotto and basilicas and longer — ideally overnight — if you want the full rhythm of baths, processions and liturgies rather than a rushed coach stop."
       ],
       "bullets": [
         "Summer + feast peaks",
@@ -10524,7 +10524,7 @@
     "religionSlugs": [
       "christian"
     ],
-    "summary": "Wren’s City cathedral + Dome Galleries — official sightseeing tickets on stpauls.co.uk. Worship / prayer entry free when attending services. Sunday normally closed for sightseeing (seasonal Dome Sundays when published). warn non-cathedral resellers.",
+    "summary": "Sir Christopher Wren's City of London cathedral — paid Monday-to-Saturday sightseeing over the cathedral floor, crypt and Dome Galleries, with worship free and Sundays kept for services (seasonal Dome Sundays aside).",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/St_Paul%27s_Cathedral%2C_London%2C_England_-_Jan_2010.jpg/1920px-St_Paul%27s_Cathedral%2C_London%2C_England_-_Jan_2010.jpg",
     "heroCredit": "Diliff / Wikimedia Commons",
     "featured": true,
@@ -10576,7 +10576,7 @@
       "ticketsNote": "Worship free vs sightseeing paid; Sunday sightseeing usually closed"
     },
     "etiquette": {
-      "intro": "Active Anglican cathedral — worshippers and silence first.",
+      "intro": "St Paul's is a working Anglican cathedral and a place of national liturgy, not only Wren's dome on the skyline. Sightseeing and worship are different doors into the same building: a sightseeing ticket covers the cathedral floor, crypt and Dome Galleries when open, while attending a service or praying is free — do not use a service as a free sightseeing shortcut, and do not tour through liturgy. Dress respectfully, keep silence in the quire and chapels, give worshippers and processions the right of way, and follow bag-check and photography notices. Sundays are normally closed for sightseeing; seasonal Dome Sundays, when the cathedral publishes them, open the galleries only, not a full cathedral-floor tour.",
       "bullets": [
         "Respectful dress; silence in quire and chapels.",
         "Worshippers first; do not treat services as a show.",
@@ -10600,8 +10600,8 @@
     "bestTime": {
       "intro": "Weekday mornings quieter; Sundays are for worship, not sightseeing.",
       "paragraphs": [
-        "Weekday mornings are usually quieter than Saturday coach peaks. Always check the planned-closures calendar.",
-        "Sundays are normally worship-only for the main floor; only published Dome Sundays add limited gallery access."
+        "Weekday mornings are the calmest sightseeing window: doors commonly open at 08:30 Monday to Saturday, the Dome Galleries from 09:30, last sightseeing entry usually 16:00 and the galleries' last entry 16:15 — but services, state events and conservation regularly move those times, so check the cathedral calendar for your exact day before booking. Saturday is the coach peak; arrive at opening if the dome climb matters to you, because the galleries are the first thing a late start loses.",
+        "Sundays are for worship, with no normal sightseeing; in the published season the cathedral sometimes opens the three Dome Galleries on Sundays, which is a narrower ticket than the weekday floor-crypt-dome visit. Allow two to three hours for floor and crypt, plus the stair climb when the galleries are open, and treat a free Evensong as worship to sit through quietly, not as an evening tour slot."
       ],
       "bullets": [
         "Weekday mornings preferred",

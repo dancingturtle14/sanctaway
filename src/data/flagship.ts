@@ -1315,4 +1315,66 @@ export const flagship: Record<string, Flagship> = {
       ['UNESCO — Angkor', 'https://whc.unesco.org/en/list/668/'],
     ],
   },
+  'st-pauls-cathedral': {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Founded', 'Sir Christopher Wren\'s City of London cathedral, built after the Great Fire'],
+      ['Status', 'Working Anglican cathedral and place of national liturgy'],
+      ['Tickets', 'Sightseeing ticket for floor, crypt and Dome Galleries; worship free'],
+      ['Hours', 'Sightseeing Mon-Sat from 08:30, last entry usually 16:00; Sunday worship'],
+      ['Typical visit', '2-3 hours floor and crypt, plus Dome Galleries stair climb'],
+      ['Dress', 'Respectful dress; silence in quire and chapels'],
+    ],
+    faqs: [
+      ['Do I need a ticket for St Paul\'s Cathedral?', 'For sightseeing, yes: the cathedral\'s own ticket covers the cathedral floor, crypt and Dome Galleries when open (adult \u00a327 and child \u00a310.50 on the official planning page when checked, concessions aside). Attending a service or praying is free, but that is worship, not a sightseeing shortcut.'],
+      ['Is St Paul\'s open for sightseeing on Sundays?', 'Normally no: Sundays are for worship. In the published season the cathedral sometimes opens the three Dome Galleries on Sundays, which is a narrower visit than the weekday floor, crypt and dome ticket. Check the cathedral calendar for your date.'],
+      ['What are the opening hours?', 'Sightseeing commonly opens at 08:30 Monday to Saturday, with last entry usually at 16:00; the Dome Galleries open at 09:30 with last entry at 16:15. Services, state events and conservation move these times, so check the official calendar before booking.'],
+      ['When is the best time to visit?', 'A weekday morning, arriving near opening if the dome climb matters. Saturday is the coach peak, and a late start is how visitors lose the galleries. Allow two to three hours plus the stairs.'],
+    ],
+    sources: [
+      ['St Paul\'s Cathedral — planning your visit', 'https://www.stpauls.co.uk/planning-your-visit'],
+      ['St Paul\'s Cathedral — visit us', 'https://www.stpauls.co.uk/visit-us'],
+    ],
+  },
+  'santiago-de-compostela': {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Founded', 'Medieval pilgrimage cathedral over the shrine of Saint James'],
+      ['UNESCO', 'Santiago de Compostela Old Town; Camino routes also inscribed'],
+      ['Tickets', 'Basilica and Apostle\'s tomb free; museum, Portico and roofs ticketed'],
+      ['Hours', 'Long daily basilica hours; shorter timed windows for paid visits'],
+      ['Typical visit', '45-90 minutes basilica; half day with museum, Portico or roofs'],
+      ['Dress', 'Modest dress; large Camino backpacks stay in lockers'],
+    ],
+    faqs: [
+      ['Is Santiago Cathedral free to enter?', 'Yes: the basilica and the Apostle\'s tomb are free, with tourist circulation normally entering by the Porta de Praterias. What you pay for is the separate layer — museum, Portico of Glory and rooftop visits — booked through the cathedral\'s official visits channel. Confirm current rates there.'],
+      ['Can I visit during the Pilgrim\'s Mass?', 'Attend it as worship, not as a tour: do not circulate as a sightseeing group during liturgy, and keep silence near the altar and tomb. Check the cathedral timetable so your visit and the Mass do not collide.'],
+      ['Can I bring my Camino backpack inside?', 'No: large backpacks are not welcome in the cathedral. Use lockers first, and separate Pilgrim Office queues from cathedral time so you are not rushing the tomb with a full pack.'],
+      ['When is the best time to visit?', 'Early morning or evening outside Mass times for the free basilica; book Portico and rooftop slots ahead in peak Camino months. Holy Years and major feasts are wonderful for pilgrims and hard for rushed sightseeing.'],
+    ],
+    sources: [
+      ['Cathedral of Santiago de Compostela', 'https://catedraldesantiago.es/'],
+      ['Cathedral visits — official booking', 'https://visitas.catedraldesantiago.es/'],
+    ],
+  },
+  lourdes: {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Founded', 'Apparitions to Bernadette Soubirous, 1858'],
+      ['Status', 'Marian pilgrimage sanctuary: Grotto, basilicas, baths, processions'],
+      ['Tickets', 'Sanctuary entry free; no gate ticket (optional add-ons aside)'],
+      ['Hours', 'Very long Grotto hours in season; winter closing listings conflict'],
+      ['Typical visit', 'Half day for Grotto and basilicas; longer for full pilgrimage'],
+      ['Dress', 'Modest dress; silence at the Grotto'],
+    ],
+    faqs: [
+      ['Do I need a ticket to enter Lourdes sanctuary?', 'No. Entry to the sanctuary domain, the Grotto of Massabielle, the basilicas and the processions is free. Anything sold as a Lourdes admission ticket is transport, a hotel or a tour; optional museum or guided add-ons are separate.'],
+      ['What are the Grotto opening hours?', 'The Grotto keeps very long hours in the pilgrimage season, roughly April to November, and shorter winter hours; published winter closing times conflict between listings. Confirm the day\'s Grotto, liturgy and procession times on the sanctuary\'s official schedule.'],
+      ['Are the baths a visitor attraction?', 'No: the baths, confession and Eucharist are pastoral ministries. Keep silence at the Grotto, do not block processions for photos, and give pilgrims who are ill or disabled, and hospitalite volunteers, the right of way.'],
+      ['When is the best time to visit Lourdes?', 'Early morning at the Grotto for calm, and the evening torchlight procession in season for the great gathering. Summer and Marian feasts such as 11 February and mid-August are densest; winter is quieter but cold and wet.'],
+    ],
+    sources: [
+      ['Sanctuary of Our Lady of Lourdes', 'https://www.lourdes-france.com/'],
+    ],
+  },
 }
