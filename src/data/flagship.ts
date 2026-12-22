@@ -1193,4 +1193,64 @@ export const flagship: Record<string, Flagship> = {
       ['UNESCO — Kathmandu Valley', 'https://whc.unesco.org/en/list/121'],
     ],
   },
+  lalibela: {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Founded', '12th–13th century, attributed by tradition to King Lalibela'],
+      ['UNESCO', 'Rock-Hewn Churches, Lalibela, inscribed 1978'],
+      ['Status', 'Eleven monolithic churches still in active Ethiopian Orthodox use'],
+      ['Tickets', 'Official cluster ticket at official windows; confirm price and validity days'],
+      ['Typical visit', 'Half to full day for both clusters; 2–3 days with liturgy'],
+      ['Dress', 'Shoulders and knees covered; shoes off in churches; white shawl welcome'],
+    ],
+    faqs: [
+      ['How do Lalibela tickets work?', 'Visitors buy a multi-day church cluster ticket at official ticket points, often near major church gates. Published prices change and foreign-currency quotes are common, so pay only at official windows, get a receipt, and confirm the amount and validity days before paying.'],
+      ['What are the opening hours?', 'Hours often cluster in morning and afternoon blocks with a midday break — patterns around 8:00–12:00 and 14:00–17:00 are commonly cited. Verify locally on arrival, because Sunday worship and feast days reshape tourist flow.'],
+      ['How long do I need at Lalibela?', 'Half to a full day covers the main northern and southern clusters with a licensed guide. Allow two to three days if you are attending liturgy and acclimatising to the altitude.'],
+      ['What should I wear, and can I take photos?', 'Cover shoulders and knees, wear shoes you can remove often, and bring socks for cold stone; a white shawl (netela) is appreciated. Photography rules vary by church and ceremony — ask first, and never photograph sensitive rites.'],
+    ],
+    sources: [
+      ['UNESCO — Rock-Hewn Churches, Lalibela', 'https://whc.unesco.org/en/list/18'],
+    ],
+  },
+  'hassan-ii-mosque': {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Status', 'Working Friday mosque on the Casablanca Corniche; guided visitor circuit only'],
+      ['Tickets', 'FMH2 paid guided visit; foreign adult 140 dhs on the official price list'],
+      ['Hours', 'Seasonal guided slots published by FMH2; Friday shorter, Ramadan differs'],
+      ['Typical visit', 'About 1 hour guided circuit, plus security and ticket-line buffer'],
+      ['Dress', 'Shoulders, torso and below the knees covered; no shorts or sleeveless tops; shoes off'],
+    ],
+    faqs: [
+      ['Can non-Muslims visit Hassan II Mosque?', 'Yes, but only on the Fondation de la Mosquée Hassan II (FMH2) paid guided visit — there is no free roaming. The circuit typically covers the prayer hall, minaret hall areas as directed, and the ablution hall.'],
+      ['How much is the guided visit?', 'The FMH2 official price list gives 140 dhs for foreign adults, with lower tiers for Moroccans, residents and students and private VIP visits by reservation. Confirm current rates on fmh2.ma before you go.'],
+      ['When do guided visits run?', 'FMH2 publishes seasonal morning and afternoon windows: Friday schedules are shorter and Ramadan hours change. Confirm same-week slots on fmh2.ma and arrive early for security screening and ticket lines.'],
+      ['What should I wear?', 'Cover shoulders, torso and below the knees — shorts and sleeveless clothes are forbidden — and remove shoes inside, where bags are typically provided. Video cameras and noisy devices are restricted under FMH2 rules.'],
+    ],
+    sources: [
+      ['Fondation de la Mosquée Hassan II — paid guided visits', 'https://www.fmh2.ma/en/node/564'],
+    ],
+  },
+  karnak: {
+    lastChecked: '22 December 2026',
+    factBox: [
+      ['Founded', 'Pharaonic Theban sacred precinct, evolving over many dynasties'],
+      ['UNESCO', 'Ancient Thebes with its Necropolis, inscribed 1979'],
+      ['Tickets', 'Ministry of Tourism and Antiquities ticket via egymonuments.com or the gate; Mut precinct often separate'],
+      ['Hours', 'Commonly about 06:00–17:00 with last entry earlier — verify MoTA listings'],
+      ['Typical visit', '2–3 hours for the Amun precinct highlights'],
+      ['Dress', 'Modest, sun-protective clothing and closed walking shoes; no climbing'],
+    ],
+    faqs: [
+      ['Where do I buy Karnak tickets?', 'Through the Ministry of Tourism and Antiquities e-ticket portal at egymonuments.com or at the official gate. The Mut precinct is often a separate ticket, nationality and student tiers exist, and the Luxor Pass is an optional multi-site bundle — check inclusions and keep your ticket until exit.'],
+      ['What are the opening hours?', 'Hours commonly run about 06:00–17:00 with last entry earlier, often around 16:00. Verify current hours on the MoTA listings before you go; the Sound and Light show is a separate evening product when scheduled.'],
+      ['How long does a Karnak visit take?', 'Plan two to three hours for the main Amun circuit, including the Great Hypostyle Hall, and add time if the Mut precinct is open on its separate ticket.'],
+      ['How do I get there, and what are the rules?', 'Karnak is on Luxor east bank, roughly 3 km north of Luxor Temple — taxi, caleche or tour bus to the visitor gate. Stay on marked routes, never climb columns or statues, and do not touch painted or carved surfaces.'],
+    ],
+    sources: [
+      ['Ministry of Tourism and Antiquities — Karnak', 'https://egymonuments.gov.eg/archaeological-sites/karnak'],
+      ['EgyMonuments — official Karnak tickets', 'https://egymonuments.com/en/locations/details/KarnakTemple'],
+    ],
+  },
 }
