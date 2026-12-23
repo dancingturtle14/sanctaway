@@ -1377,4 +1377,65 @@ export const flagship: Record<string, Flagship> = {
       ['Sanctuary of Our Lady of Lourdes', 'https://www.lourdes-france.com/'],
     ],
   },
+  guadalupe: {
+    lastChecked: '23 December 2026',
+    factBox: [
+      ['Founded', 'Modern basilica opened 1976; Tepeyac shrine tradition far older'],
+      ['Status', 'Marian pilgrimage shrine of the tilma of St Juan Diego'],
+      ['Tickets', 'Basilica entry free; no admission ticket'],
+      ['Hours', 'Basilica Mon-Sun 06:00-21:00 on official timetable; chapels shorter'],
+      ['Typical visit', '1-2 hours basilica and plaza; 2-3 hours full campus'],
+      ['Dress', 'Modest dress enforced indoors; no caps in worship spaces'],
+    ],
+    faqs: [
+      ['Do I need a ticket for the Basilica of Guadalupe?', 'No: entry to the modern basilica and the tilma viewing walkway is free. Optional museum areas may differ, so confirm on site, and check the shrine official horarios page for chapel and crypt windows.'],
+      ['What is the dress code?', 'Modest dress is enforced in temples, chapels, museum and crypt: shrine guidance bars low-cut tops, bare midriffs, tank tops, short shorts, miniskirts and caps indoors. Cover shoulders and knees and dress before arrival.'],
+      ['What are the opening hours?', 'The official timetable lists the basilica open Monday to Sunday from 06:00 to 21:00 with frequent Masses; the crypt and chapels keep shorter hours. Special liturgies move times, so check the official page for your day.'],
+      ['When is the best time to visit?', 'An ordinary weekday morning. Sundays are busy and the days around 12 December are a mass pilgrimage; allow two to three hours for the full Tepeyac campus and arrive by Metro La Villa-Basilica.'],
+    ],
+    sources: [
+      ['Basilica of Guadalupe — official hours', 'https://virgendeguadalupe.org.mx/horarios/'],
+    ],
+  },
+  teotihuacan: {
+    lastChecked: '23 December 2026',
+    factBox: [
+      ['Founded', 'Classic-period Mesoamerican sacred city, Avenue of the Dead'],
+      ['UNESCO', 'Pre-Hispanic City of Teotihuacan, World Heritage'],
+      ['Tickets', 'INAH ticket; 2026 listings MX$210, MX$105 Mexican/resident'],
+      ['Hours', 'Commonly 08:00-17:00, last entry about 16:30; museums shorter'],
+      ['Typical visit', '3-5 hours Avenue circuit plus site museums'],
+      ['Dress', 'Sun protection, hat, walking shoes; little shade'],
+    ],
+    faqs: [
+      ['Can I climb the pyramids at Teotihuacan?', 'Plan on no. Climbing the Pyramid of the Sun is prohibited, and reports on the Pyramid of the Moon first platform conflict between a 2026 closure notice and a reported reopening. See both from the ground and confirm any platform access at the gate on the day.'],
+      ['How much is the ticket?', '2026 listings citing INAH put general admission at MX$210 and MX$105 for Mexican nationals and foreign residents with ID, with Sunday free entry for that group and site museums included. Confirm the current tariff through INAH before travel.'],
+      ['What are the opening hours?', 'The zone commonly opens at 08:00 and closes at 17:00 with last entry around 16:30; museums keep shorter hours and equinox operativos can change rules. Verify current INAH listings for your date.'],
+      ['When is the best time to visit?', 'At opening on a weekday, for cooler air and thinner Avenue crowds. Sundays are denser with national free entry, and midday heat with little shade is the main constraint.'],
+    ],
+    sources: [
+      ['INAH e-boletos — official ticketing', 'https://ventadeboletosenlinea.inah.gob.mx/'],
+    ],
+  },
+  'abu-simbel': {
+    lastChecked: '23 December 2026',
+    factBox: [
+      ['Founded', '19th Dynasty rock temples of Ramesses II and Nefertari'],
+      ['UNESCO', 'Nubian Monuments from Abu Simbel to Philae; rescued for Lake Nasser'],
+      ['Tickets', 'MoTA official page: standard adult EGP 822, student EGP 445.5'],
+      ['Hours', 'From 06:00, last entry 16:00, all seasons on official page'],
+      ['Typical visit', '1.5-3 hours on site; half-day minimum from Aswan'],
+      ['Dress', 'Modest, sun-protective clothing; closed shoes'],
+    ],
+    faqs: [
+      ['How much are Abu Simbel tickets?', 'The official egymonuments page lists standard adult EGP 822 and student EGP 445.5, with Sun Alignment tickets on 22 February and 22 October at adult EGP 1,272 and student EGP 670.5; a lower separate tier is also listed. Confirm your category on the official page before booking.'],
+      ['What are the opening hours?', 'The official ticket page lists opening from 06:00 with last entry at 16:00 in summer, winter and Ramadan alike. Sun Alignment mornings follow special arrangements, so verify before remote travel from Aswan.'],
+      ['How do I get to Abu Simbel?', 'Base in Aswan and either fly to Abu Simbel or join an early licensed convoy or tour bus to the Lake Nasser site. It is a half-day minimum door to door; on site, walk the marked path between the Great and Small Temples.'],
+      ['When is the best time to visit?', 'Earliest practical entry, before Lake Nasser heat builds and after checking your return flight or convoy. The 22 February and 22 October Sun Alignment mornings are spectacular but extreme peaks with special ticketing.'],
+    ],
+    sources: [
+      ['MoTA e-tickets — Abu Simbel Temple', 'https://egymonuments.com/details/AbuSimbelTemple'],
+      ['EgyMonuments — official site information', 'https://egymonuments.gov.eg/'],
+    ],
+  },
 }
