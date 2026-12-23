@@ -30,17 +30,17 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   borobudur: {
-    lastChecked: '13 December 2026',
+    lastChecked: '24 December 2026',
     factBox: [
       ['Founded', '8th–9th century, Sailendra dynasty'],
       ['UNESCO', 'Borobudur Temple Compounds, inscribed 1991'],
       ['Typical visit', '2–3 hours on site'],
-      ['Tickets', 'Timed official structure tickets; book ahead'],
+      ['Tickets', 'Temple Structure IDR 455,000 foreign adult (Dec 2026 listings); timed hourly slots 08:30–15:30'],
       ['Dress', 'Modest clothing; provided sandals on the structure'],
     ],
     faqs: [
-      ['Do I need to book Borobudur tickets in advance?', 'Yes — structure access is timed and quota-limited, and slots sell out. Book through the official park ticket site and arrive 30–45 minutes before your slot.'],
-      ['What is the difference between grounds and structure tickets?', 'Grounds-only products do not include climbing the monument. Read exactly what your ticket includes before paying.'],
+      ['How much is the Borobudur ticket and do I book ahead?', 'The Temple Structure (climb-up) ticket is IDR 455,000 for foreign adults in December 2026 listings, including the guided climb and upanat sandals, in hourly slots from 08:30 to 15:30. Book days ahead on the official site — morning slots sell out — and arrive 30–45 minutes early. Child prices conflict between listings (IDR 305,000 vs 350,000), so trust the booking page for your date.'],
+      ['What is the difference between grounds and structure tickets?', 'Grounds-only entry does not include climbing the monument, and in current listings that cheaper ticket is marked for domestic visitors. Foreign visitors should plan on the Temple Structure ticket; sunrise on the monument is a separate limited product, listed around IDR 1,000,000 with breakfast.'],
       ['How long does a visit take?', 'Allow 2–4 hours on site including queues, or half a day with transfers from Yogyakarta.'],
       ['What should I wear?', 'Modest clothing covering knees and shoulders as required, plus a sun hat and water. Wear the provided sandals on the structure and stay on open terraces.'],
     ],
@@ -364,19 +364,19 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   prambanan: {
-    lastChecked: '13 December 2026',
+    lastChecked: '24 December 2026',
     factBox: [
       ['Founded', '9th-century Central Javanese Hindu compounds'],
       ['UNESCO', 'Prambanan Temple Compounds, inscribed 1991'],
       ['Typical visit', '2–4 hours on the compound paths'],
-      ['Tickets', 'Official park ticketing; confirm what your ticket includes'],
+      ['Tickets', 'Foreign IDR 400,000 adult / 250,000 child; main temples closed Mondays'],
       ['Dress', 'Modest clothing; footwear for gravel and uneven stone'],
     ],
     faqs: [
-      ['Where do I buy Prambanan tickets?', 'Through the official park ticket channels only. A typical ticket covers Prambanan with Lumbung, Bubrah, Sewu and the museum, but confirm the inclusions and current price at booking and avoid street resellers.'],
+      ['How much is Prambanan and where do I buy tickets?', 'Foreign visitors pay IDR 400,000 per adult and IDR 250,000 per child (3–10), same every day in December 2026 operator listings; one ticket covers Prambanan, Lumbung, Bubrah, Sewu and the museum. Buy on ticket.injourneydestination.id or at the counter (06:30–17:00), never from street resellers.'],
       ['How long does a visit take?', 'Allow 2–4 hours for the main courts and Sewu, plus road time from Yogyakarta. Same-day Borobudur is possible only with separate tickets and enough energy for both.'],
       ['What should I wear?', 'Modest clothing covering shoulders and knees where possible, with comfortable footwear for gravel and uneven stone. Stay on marked paths and do not climb restricted candi.'],
-      ['When is the best time to go?', 'Early morning gives cooler stone and softer light; midday heat on open stone is intense with little shade. Ramayana Ballet evenings, when scheduled, are a separate ticket.'],
+      ['When is the best time to go — and what about Mondays?', 'Early morning, any day except Monday: the Shiva, Brahma and Vishnu temples close every Monday for maintenance while the park, courtyard and Sewu stay open. Grounds run 07:00–17:30; Ramayana Ballet evenings, when scheduled, are a separate ticket.'],
     ],
     sources: [
       ['Prambanan — official park ticketing', 'https://ticket.borobudurpark.com/'],
