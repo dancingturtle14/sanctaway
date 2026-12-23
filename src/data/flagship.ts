@@ -1438,4 +1438,64 @@ export const flagship: Record<string, Flagship> = {
       ['EgyMonuments — official site information', 'https://egymonuments.gov.eg/'],
     ],
   },
+  tikal: {
+    lastChecked: '23 December 2026',
+    factBox: [
+      ['Founded', 'Classic-period Maya capital in Peten rainforest'],
+      ['UNESCO', 'Tikal National Park, cultural and natural World Heritage'],
+      ['Tickets', 'Foreign adult Q150; sunrise/sunset add-on +Q100, guide extra'],
+      ['Hours', 'Daily 06:00-18:00; sunrise 04:00-06:00, sunset 18:00-20:00 add-ons'],
+      ['Typical visit', '4-6 hours Great Plaza, Temples I-IV, Mundo Perdido'],
+      ['Dress', 'Closed shoes, insect repellent, water; jungle trails'],
+    ],
+    faqs: [
+      ['How much is a Tikal ticket?', '2026 listings citing the Ministry of Culture portal put foreign adult entry at Q150, with sunrise or sunset entry a further Q100 each and an authorised guide paid separately. Guatemalan citizens pay far less with national ID. Buy the nationality-correct category on the official portal or at BANTRAB.'],
+      ['Can I watch sunrise at Tikal?', 'Yes, as a paid add-on: sunrise entry runs 04:00-06:00 and needs the park ticket, the sunrise ticket and an authorised guide, arranged the day before from Flores or El Remate. It is not a walk-in before opening.'],
+      ['What are the opening hours?', 'The park opens daily 06:00 to 18:00. Sunrise (04:00-06:00) and sunset (18:00-20:00) are separate guided add-on windows outside those hours.'],
+      ['When is the best time to visit?', 'Early morning for cooler air, canopy mist and wildlife; dry season roughly November to April for firmer trails. Allow four to six hours and carry water and insect repellent.'],
+    ],
+    sources: [
+      ['Ministry of Culture — official ticket portal', 'https://boletos.culturaguate.gob.gt/'],
+    ],
+  },
+  delphi: {
+    lastChecked: '23 December 2026',
+    factBox: [
+      ['Founded', 'Pan-Hellenic sanctuary of Apollo, oracle of Delphi'],
+      ['UNESCO', 'Archaeological Site of Delphi, World Heritage'],
+      ['Tickets', 'EUR 20 full / EUR 10 reduced, site and museum combined'],
+      ['Hours', 'Winter 08:30-15:30; summer from 08:00, to 20:00 in August'],
+      ['Typical visit', '3-4 hours archaeological site plus museum'],
+      ['Dress', 'Hat, water, grippy shoes for steep uneven stone'],
+    ],
+    faqs: [
+      ['How much is a Delphi ticket?', 'Listings citing the Hellenic Ministry of Culture and Hellenic Heritage put the combined site-and-museum ticket at EUR 20 full and EUR 10 reduced, one price all year. Buy at the ticket office or through the official Hellenic Heritage e-ticket site.'],
+      ['What are the opening hours?', 'From 1 November to 31 March, 08:30 to 15:30 with last entry 15:10. From 1 April the site opens 08:00 and runs to 20:00 through August, closing earlier through September and October. Closed 1 January, 25 March, Orthodox Easter Sunday, 1 May and 25-26 December.'],
+      ['Is the museum included?', 'Yes: one ticket covers the archaeological site and the Archaeological Museum, where the Charioteer is displayed. Do not buy twice, and do not skip the museum.'],
+      ['When is the best time to visit?', 'Early morning or late afternoon in summer; in winter, arrive early because the 15:30 close punishes a late Athens day trip. Recent notices have listed the Stadium, Kastalia Spring and Athena Pronaia as closed, so check before going.'],
+    ],
+    sources: [
+      ['Hellenic Heritage — official e-tickets', 'https://tickets.hh.gr/'],
+    ],
+  },
+  'canterbury-cathedral': {
+    lastChecked: '23 December 2026',
+    factBox: [
+      ['Founded', 'Seat of the Archbishop of Canterbury; Becket martyrdom 1170'],
+      ['Status', 'Mother church of the Anglican Communion, working cathedral'],
+      ['Tickets', 'GBP 18 Oct-Mar / 19.50 Apr-Sep / 21 Jul-Aug weekends; annual pass'],
+      ['Hours', 'Mon-Sat 10:00-17:00, last 16:00; Sun church from 12:30'],
+      ['Typical visit', '1-3 hours cathedral, crypt, cloisters and precincts'],
+      ['Dress', 'Respectful dress; worship and chapel prayer free'],
+    ],
+    faqs: [
+      ['How much is Canterbury Cathedral entry?', 'The official plan-your-visit page lists seasonal sightseeing admission at GBP 18 from October to March, GBP 19.50 April to September and GBP 21 on July and August weekends. Every ticket is valid as an annual pass for a year from booking.'],
+      ['What are the opening times?', 'Monday to Saturday 10:00 to 17:00 with last admission 16:00. Sunday 11:30 to 17:00, but the church itself opens at 12:30, with grounds and shop only before that. Areas can close at short notice for services, so check the closures list on the day.'],
+      ['Is it free to attend a service?', 'Yes: it is always free to attend a service of worship or come into a chapel to pray. The ticket covers sightseeing entry to the cathedral, precincts and gardens.'],
+      ['When is the best time to visit?', 'A weekday morning for calm, allowing one to three hours. On Sunday plan for after 12:30, and consider free Evensong as worship to end the day, confirming service times officially.'],
+    ],
+    sources: [
+      ['Canterbury Cathedral — plan your visit', 'https://www.canterbury-cathedral.org/plan-your-visit'],
+    ],
+  },
 }
