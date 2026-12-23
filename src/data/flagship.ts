@@ -246,19 +246,20 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   'wat-pho': {
-    lastChecked: '13 December 2026',
+    lastChecked: '23 December 2026',
     factBox: [
-      ['Known for', 'The giant Reclining Buddha, next to the Grand Palace axis'],
+      ['Known for', 'The giant Reclining Buddha, just south of the Grand Palace walls'],
+      ['Hours', 'Daily 08:00–19:30 on the official visit-plan page; older pages differ'],
+      ['Tickets', '300 baht; children under 120 cm free; pay at the gate'],
       ['Typical visit', '1.5–3 hours; massage school separate'],
-      ['Tickets', 'Paid gate admission via official watpho channels'],
       ['Dress', 'Cover shoulders and knees; shoes off in halls'],
       ['Good to know', 'Early morning beats tour-group peaks in the main hall'],
     ],
     faqs: [
       ['How long do I need at Wat Pho?', 'Allow 1.5–3 hours for the Reclining Buddha and a respectful grounds circuit. The massage school has separate queues and fees.'],
-      ['Where do I check hours and tickets?', 'On the official watpho.com Plan Your Visit page on the day you go. Online booking can be intermittent, so do not rely on it alone.'],
+      ['What are the hours and ticket price?', 'The temple visit-plan page lists daily 08:00–19:30 and 300 baht admission, with children under 120 cm free. Older pages showing 200 baht or an 18:00 close are out of date; pay at the gate and confirm on watpho.com on the day.'],
       ['What should I wear?', 'Cover shoulders and knees, remove shoes in ordination halls, and skip beachwear.'],
-      ['How do I get there?', 'River boat to Tha Tien pier then walk, or MRT/bus plus walk. Heat between halls is intense — carry water and take shade breaks.'],
+      ['How do I get there?', 'MRT Blue Line to Sanam Chai Exit 1, or Chao Phraya boat to Tha Tien pier, then walk. Order the riverside day by closing time: Grand Palace tickets stop 15:30, Wat Arun closes around 18:00, Wat Pho stays open to 19:30.'],
     ],
     sources: [
       ['Wat Pho — official site', 'https://www.watpho.com/'],
@@ -582,19 +583,19 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   'wat-phra-kaew': {
-    lastChecked: '14 December 2026',
+    lastChecked: '23 December 2026',
     factBox: [
       ['Founded', '1782, under King Rama I'],
       ['Setting', 'Inside Bangkok’s Grand Palace compound'],
       ['Hours', 'Commonly 08:30–16:30; ticket sales stop about 15:30'],
-      ['Tickets', 'One compound ticket for palace courts and Wat Phra Kaew'],
+      ['Tickets', 'Foreign 500 baht: palace courts, Wat Phra Kaew and textile museum; under-120 cm and Thai ID free'],
       ['Dress', 'Long trousers or skirt and covered shoulders, strictly enforced'],
     ],
     faqs: [
       ['Is Wat Phra Kaew a separate ticket from the Grand Palace?', 'No. Foreign visitors buy a single compound ticket, commonly ฿500, covering the palace outer courts, Wat Phra Kaew and the Queen Sirikit Museum of Textiles; Thai citizens typically enter free with ID. Confirm the current price on official Bureau of the Royal Household channels.'],
       ['What time should I arrive?', 'At opening if you can. The compound commonly opens at 08:30 and ticket sales stop about 15:30, after which there is no entry even if visitors remain inside. Royal ceremony days can close all or part of the compound, so check the official schedule that morning.'],
       ['What should I wear?', 'Long trousers or a long skirt with covered shoulders and no see-through fabrics; the dress code is strictly enforced. Keep voices low in the temple and never point your feet at the Emerald Buddha.'],
-      ['How do I get there, and what about “closed today” claims?', 'Take the MRT to Sanam Chai or a Chao Phraya boat to Tha Chang or Tha Tien, then walk to the signed official gate. Ignore pavement claims that the palace is closed and trust the official schedule instead.'],
+      ['How do I get there, and what about “closed today” claims?', 'MRT Blue Line to Sanam Chai Exit 1, then walk or bus 3, 9, 44, 47, 53 or 82; or Chao Phraya boat to Tha Chang (N9). Enter via the Mani Noppharat gate on Na Phra Lan Road. Ignore pavement claims that the palace is closed and trust the official schedule page instead.'],
     ],
     sources: [
       ['Grand Palace and Wat Phra Kaew — official site', 'https://www.royalgrandpalace.th/en/buy-ticket'],

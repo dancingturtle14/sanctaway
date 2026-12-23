@@ -624,20 +624,20 @@
       ]
     },
     "visit": {
-      "intro": "Buy the official compound ticket; ignore “closed today” tuk-tuk pitches.",
-      "hours": "Typically 08:30–16:30 daily; ticket sales to ~15:30. Ceremony closures vary — verify https://www.royalgrandpalace.th/en/buy-ticket and phone notices.",
-      "tickets": "Foreign tickets commonly ฿500 via official counters or official online booking when available; Thais free with ID. Audio guides may be extra. Confirm current details on Bureau of the Royal Household channels.",
+      "intro": "Wat Phra Kaew, the Temple of the Emerald Buddha, stands inside the Grand Palace walls on Na Phra Lan Road and shares one compound ticket with the palace outer courts and the Queen Sirikit Museum of Textiles. It is the earliest-closing of Bangkok's riverside temples - ticket sales stop at 15:30 - so it anchors the start of a riverside day, with Wat Arun and Wat Pho after it. SanctaWay does not sell tickets.",
+      "hours": "Daily 08:30-16:30 on the official Grand Palace site, with tickets sold 08:30-15:30; treat 15:30 as last entry even though the grounds stay open an hour longer (one official FAQ page phrases closing as 15:30, which is the ticket cutoff). Royal ceremonies can close all or part of the compound - the official schedule page lists the palace, the temple and the chapel separately by day and warns dates can change at short notice, so check it the morning you go, not the night before.",
+      "tickets": "500 baht for foreign visitors, covering the Grand Palace outer courts, Wat Phra Kaew and the Queen Sirikit Museum of Textiles inside the walls; children under 120 cm and Thai nationals with ID enter free. Buy at the ticket office or kiosks inside the walls, or through the official website in advance - not from anyone on the pavement, and ignore 'closed today' claims outside the gate: real closures are on the official schedule page.",
       "dress": "Long pants/skirt, covered shoulders; respectful footwear you can remove if required in halls. Rental wraps available nearby if underdressed.",
       "duration": "2–3 hours for palace courts and Wat Phra Kaew without rushing.",
-      "access": "Large outdoor compound with polished stone and some steps; heat is the main barrier. Interior shrine thresholds may require shoe removal.",
+      "access": "Enter through the Mani Noppharat gate on Na Phra Lan Road, facing Sanam Luang. The compound is large, mostly flat polished stone with some steps, and heat is the main barrier - there is little shade on the outer courts. Shoe removal may be required at shrine thresholds, so wear respectful footwear you can slip off.",
       "tips": [
-        "Arrive at opening; never after the ticket cutoff.",
-        "Check the official open/closed schedule the same morning.",
-        "Dress before you join the queue — refusals waste time.",
-        "Enter only via the signed official gate.",
-        "Sanam Chai MRT Exit 1 or Tha Chang / Tha Tien river piers.",
-        "Do not point feet at the Emerald Buddha.",
-        "Combine Wat Arun later, not in the hottest hour."
+        "Arrive at the 08:30 opening; never plan around the 15:30 ticket cutoff.",
+        "Check the official schedule page that morning - ceremony closures are real and announced there.",
+        "Dress before you join the queue: long trousers or skirt, covered shoulders, strictly enforced.",
+        "Enter only via the signed Mani Noppharat gate; ignore pavement 'closed today' pitches.",
+        "Keep the ticket stub - it also covers the Queen Sirikit Museum of Textiles.",
+        "Sequence onwards by closing time: Wat Arun next, Wat Pho last (open to 19:30).",
+        "Do not point feet at the Emerald Buddha."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.royalgrandpalace.th/en/buy-ticket",
@@ -653,17 +653,18 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Wat Phra Kaew / Grand Palace.",
+      "intro": "How to reach Wat Phra Kaew and the Grand Palace by MRT and river boat, and which gate to use.",
       "paragraphs": [
-        "MRT Blue Line to Sanam Chai, Exit 1, then walk to the official palace gate. Chao Phraya boats to Tha Chang (N9) or Tha Tien (N8) are classic river approaches.",
-        "Tuk-tuks from Khao San are fine if they take you to the gate — not to a tailor shop “because the palace is closed.”",
-        "Inside, follow signed routes through outer courts toward Wat Phra Kaew; the Emerald Buddha hall is the spiritual centre of the visit."
+        "By MRT: take the Blue Line to Sanam Chai, Exit 1 - the route the palace's own directions give - then either walk north through the old lanes to the Mani Noppharat gate on Na Phra Lan Road (about 10-15 minutes) or take bus 3, 9, 44, 47, 53 or 82 for the last stretch, as the palace suggests. There is no BTS station near the palace, whatever some maps imply.",
+        "By river: Chao Phraya boats to Tha Chang pier (N9) put you a few minutes from the gate, and Tha Tien (N8), beside Wat Pho, is the alternative if you are chaining the riverside temples. The boat avoids old-town road traffic and lands you on the palace side of the walls.",
+        "However you arrive, go to the signed Mani Noppharat gate and buy inside the walls or on the official website. Tuk-tuks from Khao San are fine if they take you to that gate - not to a tailor shop because 'the palace is closed'. If the palace really is closed for a ceremony, the official schedule page says so that morning; a stranger on the pavement is not a source."
       ],
       "bullets": [
-        "Best: MRT Sanam Chai or river pier Tha Chang",
-        "Arrive by 08:30–09:00",
-        "Ticket cutoff ~15:30",
-        "Official schedule > street rumours"
+        "MRT Blue Line to Sanam Chai, Exit 1, then walk or bus 3/9/44/47/53/82",
+        "Chao Phraya boat to Tha Chang (N9); Tha Tien (N8) for chaining Wat Pho",
+        "Enter via Mani Noppharat gate, Na Phra Lan Road",
+        "Tickets 08:30-15:30 only; grounds to 16:30",
+        "Check the official schedule page that morning for ceremony closures"
       ]
     },
     "bestTime": {
@@ -5186,7 +5187,7 @@
     "religionSlugs": [
       "buddhist"
     ],
-    "summary": "Bangkok’s Wat Pho — home of the giant Reclining Buddha and a classic Thai temple–massage school pairing next to the Grand Palace axis, with admission via official watpho channels.",
+    "summary": "Bangkok's Wat Pho, home of the giant Reclining Buddha, sits just south of the Grand Palace walls and stays open later than its neighbours: the temple's visit-plan page lists daily 08:00-19:30 and 300 baht admission, with the massage school as a separate service inside the grounds.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Wat_Phra_Chettuphon_Wimon_Mangkhalaram_Ratchaworamahawihan_%28Wat_Pho%29.jpg/1920px-Wat_Phra_Chettuphon_Wimon_Mangkhalaram_Ratchaworamahawihan_%28Wat_Pho%29.jpg",
     "heroCredit": "Manoonp / Wikimedia Commons",
     "featured": true,
@@ -5218,19 +5219,19 @@
       ]
     },
     "visit": {
-      "intro": "Paid gate admission; modest dress; shoes off in halls; massage school separate.",
-      "hours": "Long daily hours listed on watpho.com Plan Your Visit (commonly morning to evening — verify). Early morning is best for the Reclining Buddha hall before tour groups peak.",
-      "tickets": "Temple admission at gates; official site watpho.com. Online booking at watphobooking.com may exist but can be intermittent — check current. Thai / foreign tiers historically differ.",
+      "intro": "Wat Pho (Wat Phra Chetuphon) is a working royal monastery on Sanam Chai Road, directly south of the Grand Palace. It is the latest-closing of the three great riverside temples - palace ticket sales stop at 15:30 and Wat Arun closes around 18:00, while Wat Pho's own visit-plan page lists 08:00-19:30 - so it is the natural last stop of a riverside day, not the first. SanctaWay does not sell tickets.",
+      "hours": "Daily 08:00-19:30 on the temple's official visit-plan page (watpho.com), with no weekly closing day listed. Listings checked in late 2026 note an older temple page still showing 08:00-18:00 and a government visitor page showing 08:00-18:30, so if you are arriving in the last hour, trust the earlier closing and confirm at the gate; temporary ceremony closures are announced on the temple's Thai news page.",
+      "tickets": "300 baht per visitor on the official visit-plan page; children under 120 cm enter free. The page does not publish a separate Thai price - some listings report Thai nationals entering free with ID, so ask at the window rather than assuming. Older pages showing 200 baht predate the rise to 300 baht. Pay at the gate: the temple's online ticket service has been reported as not yet open, so do not plan around buying in advance.",
       "dress": "Cover shoulders and knees. Shoes off in ordination halls. No beachwear. Rentals sometimes available nearby if you arrive underdressed — do not rely on that as a plan.",
       "duration": "1.5–3 hours for Reclining Buddha and a respectful grounds circuit; massage school time is extra with its own queue.",
-      "access": "River boat to Tha Tien + walk, or MRT/bus + walk. Peak traffic makes door-side drop-off unreliable. Heat and sun between halls are intense — water and shade breaks help.",
+      "access": "Sanam Chai MRT (Blue Line) Exit 1 and Tha Tien pier are both a short walk away; the cross-river ferry from Tha Tien serves Wat Arun opposite. The grounds are flat but spread out, with intense sun between halls - carry water and use the shaded cloisters for breaks. Parking on Chetuphon Road is listed by the temple at 20 baht per hour, but old-town traffic makes the MRT or boat the calmer arrival.",
       "tips": [
-        "Check watpho.com hours the day you go.",
-        "Arrive early for the Reclining Buddha hall.",
-        "Cover shoulders and knees; shoes off in halls.",
-        "Massage school has separate queues and fees — ask staff.",
-        "Same-day Grand Palace / Wat Phra Kaew: budget security + heat.",
-        "Chao Phraya boat to Tha Tien is often kinder than fighting road traffic."
+        "Sequence the day by closing time: Grand Palace first (tickets to 15:30), Wat Arun next, Wat Pho last (to 19:30).",
+        "Arrive early if the Reclining Buddha hall is your priority; it fills with tour groups by mid-morning.",
+        "Cover shoulders and knees - the visit plan says no shorts; shoes off in ordination halls.",
+        "Massage school has separate queues and fees inside the grounds; ask staff, and do not confuse its queue with temple admission.",
+        "Children under 120 cm enter free; bring the 300 baht gate fee in cash-ready form.",
+        "Check watpho.com on the day for ceremony closures before crossing the river."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.watpho.com/",
@@ -5247,17 +5248,18 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Wat Pho in Bangkok.",
+      "intro": "How to reach Wat Pho by MRT, river boat and cross-river ferry, and how to order it against the Grand Palace and Wat Arun.",
       "paragraphs": [
-        "Wat Pho sits beside the Grand Palace / Sanam Luang axis. A classic approach is the Chao Phraya river boat to Tha Tien pier, then a short walk to the temple gates.",
-        "MRT, bus, taxi, or Grab plus a final walk also work — but do not expect easy temple-door drop-off in peak Bangkok traffic. Build walking time and heat breaks.",
-        "If you combine with Wat Phra Kaew / Grand Palace, treat dress code, security screening, and midday heat as first-class constraints, not afterthoughts."
+        "By MRT: take the Blue Line to Sanam Chai and leave by Exit 1, the exit the temple's own directions name. From there it is a short walk north along Sanam Chai Road to the gates, passing Museum Siam. This is the most predictable arrival in old-town traffic and the easiest to time.",
+        "By river: Chao Phraya boats serve Tha Tien pier beside the temple. Tha Tien is also where the cross-river ferry leaves for Wat Arun on the Thon Buri bank, which makes the pair a single riverside movement: cross to Wat Arun while it is still open (official listings put its closing at 17:30-18:00), then return and finish at Wat Pho, open to 19:30.",
+        "By road: bus, taxi or Grab plus a final walk all work, but do not expect temple-door drop-off at peak hours - Sanam Luang and the palace walls funnel traffic and ceremonies close streets without much notice. If you combine Wat Pho with the Grand Palace and Wat Phra Kaew, the palace comes first: its ticket sales stop at 15:30 and its dress code is the strictest of the three, so dress for the palace and Wat Pho's covered-shoulders-and-knees rule is already met."
       ],
       "bullets": [
-        "Chao Phraya boat → Tha Tien → short walk",
-        "MRT/bus/taxi + walk; avoid assuming door drop-off",
-        "Same-day Grand Palace: security + dress + heat buffer",
-        "Carry water between outdoor courtyards"
+        "MRT Blue Line to Sanam Chai, Exit 1, then walk",
+        "Chao Phraya boat to Tha Tien pier, beside the gates",
+        "Cross-river ferry at Tha Tien for Wat Arun - do Arun before Pho, it closes earlier",
+        "Order by closing time: palace tickets 15:30, Wat Arun ~18:00, Wat Pho 19:30",
+        "Carry water; sun between halls is intense"
       ]
     },
     "bestTime": {

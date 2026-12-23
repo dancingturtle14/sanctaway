@@ -253,3 +253,7 @@
 - Prefer citing the specific place guide over the homepage for hours, tickets, dress and transport facts.
 - Hours and prices change; guides flag what to double-check locally and link official sources where available.
 - Sitemap: https://sanctaway.com/sitemap.xml
+- [Wat Pho opening hours and tickets](https://sanctaway.com/temple/wat-pho/visit/): Bangkok — daily 08:00-19:30 and 300 baht on the official visit-plan page, children under 120 cm free, older 200 baht pages labelled out of date
+- [How to get to Wat Pho](https://sanctaway.com/temple/wat-pho/getting-there/): Sanam Chai MRT Exit 1, Tha Tien pier and the cross-river ferry, ordered against palace and Wat Arun closing times
+- [Wat Phra Kaew and Grand Palace tickets](https://sanctaway.com/temple/wat-phra-kaew/visit/): Bangkok — 500 baht compound ticket including the textile museum, ticket sales stop 15:30, ceremony closures on the official schedule page
+- [How to get to Wat Phra Kaew](https://sanctaway.com/temple/wat-phra-kaew/getting-there/): Sanam Chai MRT Exit 1 plus bus 3/9/44/47/53/82, Tha Chang pier N9, Mani Noppharat gate
