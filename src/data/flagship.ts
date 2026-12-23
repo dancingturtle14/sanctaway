@@ -10,19 +10,19 @@ export type Flagship = {
 // hours and prices change, so each answer points back to the official page.
 export const flagship: Record<string, Flagship> = {
   'angkor-wat': {
-    lastChecked: '13 December 2026',
+    lastChecked: '23 December 2026',
     factBox: [
       ['Founded', 'Early 12th century, under King Suryavarman II'],
       ['UNESCO', 'Angkor, inscribed 1992'],
       ['Typical visit', '3–5 hours for Angkor Wat alone'],
-      ['Tickets', 'Official Angkor Enterprise park passes only'],
+      ['Tickets', 'Angkor Pass US$37 / 62 / 72 from Angkor Enterprise only; under-12s free'],
       ['Dress', 'Cover shoulders and knees'],
     ],
     faqs: [
-      ['Where do I buy Angkor tickets?', 'Only from Angkor Enterprise — its website, app, counters or kiosks. Passes sold elsewhere, including hotel photocopies, are not valid for the main park.'],
+      ['How much is the Angkor Pass and where do I buy it?', 'US$37 for one day, US$62 for three days within seven, US$72 for seven days within thirty, children under 12 free — only from Angkor Enterprise (website, app, kiosks, Road 60 ticket centre). A next-day pass bought after 16:45 also admits you that evening for sunset.'],
       ['How long do I need at Angkor Wat?', 'Plan 3–5 hours for Angkor Wat itself, a full day for a small-circuit trio, and use a multi-day pass for the grand circuit and outlying temples.'],
       ['What should I wear?', 'Cover shoulders and knees, wear sturdy shoes for uneven laterite and steep stairs, and carry more water than you think you need — heat is the main challenge.'],
-      ['Can I watch sunrise at Angkor Wat?', 'Yes, but your pass must already be valid and you should arrive early for security checks and the walk to the reflecting pools. Confirm current temple hours on the official pass pages first.'],
+      ['Can I watch sunrise at Angkor Wat?', 'Yes — park entry starts at 05:00. Buy the pass the afternoon before, leave Siem Reap around 04:30–05:00, and be at the reflecting pools before the sky colours. The upper Bakan level opens well after sunrise.'],
     ],
     sources: [
       ['Angkor Enterprise — official park passes', 'https://www.angkorenterprise.gov.kh/en'],
@@ -1115,17 +1115,17 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   ayutthaya: {
-    lastChecked: '15 December 2026',
+    lastChecked: '23 December 2026',
     factBox: [
       ['Founded', 'Ayutthaya kingdom capital from 1350; sacked 1767'],
       ['UNESCO', 'Historic City of Ayutthaya, inscribed 1991'],
-      ['Tickets', 'Fine Arts Department per-site tickets or multi-site pass'],
+      ['Tickets', 'Foreign 80 baht/site or 300 baht seven-site combined; Thai 10/40 baht'],
       ['Typical visit', 'Half to full day for the island circuit'],
       ['Dress', 'Cover shoulders and knees; do not climb restricted brickwork'],
     ],
     faqs: [
-      ['Where do I buy Ayutthaya Historical Park tickets?', 'At official Fine Arts Department desks, either per site or as a multi-site pass covering core wats when published, with Thai and foreign tiers. Confirm which wats your ticket covers; a third-party “Ayutthaya pass” is not a Fine Arts product unless verified.'],
-      ['What are the opening hours?', 'Historical Park sites commonly open around 8:00 a.m.–6:00 p.m. Verify current hours with the Fine Arts Department or TAT, start early for the heat, and leave a last-entry buffer if you want sunset at a riverside wat.'],
+      ['How much are Ayutthaya tickets?', 'Foreign visitors pay 80 baht per ticketed site or 300 baht for the combined ticket covering all seven Fine Arts Department sites; Thai nationals pay 10 or 40 baht. The combined ticket pays off from the fourth site. Older guides quoting 50/220 baht predate the 2025 rate rise.'],
+      ['What are the opening hours?', 'The seven ticketed sites open daily 08:00–18:00; treat 17:00 as the last sensible entry. Floodlit night openings are announced season by season, not a standing rule.'],
       ['How long does a visit take?', 'Half a day covers a focused island circuit such as Wat Phra Si Sanphet and Wat Mahathat. Allow a full day if you add west-bank Wat Chaiwatthanaram and slower photography.'],
       ['How do I get there from Bangkok?', 'Trains, buses and vans take roughly 1.5–2.5 hours depending on mode and traffic. On the historic island, bicycle, tuk-tuk and boat circuits are common — plan Wat Chaiwatthanaram deliberately, as it sits on the west bank.'],
     ],

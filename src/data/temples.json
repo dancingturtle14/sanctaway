@@ -47,20 +47,20 @@
       ]
     },
     "visit": {
-      "intro": "Buy only official Angkor Enterprise passes. The park is vast — ticket choice and heat management matter more than rushing every tower.",
-      "hours": "Park entry commonly listed about 5:00am–6:30pm on Angkor Enterprise pass pages; Angkor Wat temple hours are often shown around 5:00am–5:30pm on official temple cards — verify both before sunrise plans. Individual temples (Bayon, Banteay Srei, etc.) keep their own opening windows.",
-      "tickets": "Purchase from https://www.angkorenterprise.gov.kh/ (site, app, counters, kiosks). Published park pass prices commonly US$37 (1 day), US$62 (3 days within 7), US$72 (7 days within 30) — confirm current. 3- and 7-day passes usually require a photo. Separate tickets exist for sites like Koh Ker or Beng Mealea outside the main pass.",
+      "intro": "Angkor Wat is one temple inside a vast archaeological park, and every visitor enters on the same instrument: the official Angkor Pass, sold only by Angkor Enterprise. Ticket choice, sunrise timing and heat management decide the day far more than rushing every tower. SanctaWay does not sell tickets.",
+      "hours": "Park entry runs from 05:00, built around sunrise at Angkor Wat. Listings citing Angkor Enterprise temple pages put Angkor Wat itself at 05:00-17:30, while other official-announcement reporting gives an extended 05:00-18:00 close - plan to be leaving the main temple by 17:30 and treat any later time as a bonus. Most other temples open later in the morning (07:30 on the temple pages, 06:00 in some listings) and sunset spots such as Phnom Bakheng stay open latest, to about 19:00. The upper level, the Bakan, opens well after sunrise, so a dawn arrival cannot go straight up.",
+      "tickets": "Angkor Enterprise sells three passes: US$37 for one day, US$62 for three days used within seven, and US$72 for seven days used within thirty; children under 12 enter free. The 3- and 7-day passes carry your photo. Buy only from Angkor Enterprise - its website, app, official kiosks or the ticket centre on Road 60 - because passes from anyone else are not valid. One rule is worth knowing: a pass bought after 16:45 for the next day lets you enter that same evening for sunset without using up the day, which is also how you avoid the pre-dawn ticket queue. Sites outside the main park such as Koh Ker and Beng Mealea carry separate tickets.",
       "dress": "Cover shoulders and knees; remove hats in active shrine spaces when asked. Light, breathable fabric and sturdy shoes for uneven laterite and stairs. Scarves help for sun and dress-code checks.",
       "duration": "Half day focused on Angkor Wat alone; full day for a small-circuit trio; multi-day passes for grand circuit and outlying temples.",
       "access": "Causeway, galleries, and steep wooden/stone stairs to upper levels when open. Some upper towers close periodically for conservation — obey barriers. Heat and humidity are the main accessibility challenge; wheelchair users should plan flatter gallery routes and ask guides about current step-free options.",
       "tips": [
-        "Buy passes only via Angkor Enterprise — not from hotel lobby photocopies.",
-        "For sunrise, arrive early enough for security and the walk to the pools; the pass must already be valid.",
-        "Carry more water than you think; refill where available and rest in shade.",
-        "Tuk-tuk drivers: agree a circuit price and waiting time before departure.",
-        "Climb only where open; do not touch bas-reliefs or lean on balustrades.",
-        "Monsoon afternoons bring slick stone — slow down on galleries.",
-        "Keep the pass on you all day; checks occur at multiple temples."
+        "For sunrise, buy the pass the afternoon before (after 16:45 it also covers that evening) and leave Siem Reap around 04:30-05:00.",
+        "One day covers the small circuit - Angkor Wat, Bayon, Ta Prohm - but it is a long hot day; the US$62 three-day pass is the comfortable default.",
+        "After sunrise the crowd pours into the galleries; breakfast first and returning around 08:00 is calmer.",
+        "Keep the pass on you all day; checks happen at multiple temples.",
+        "Agree tuk-tuk circuit price and waiting time before departure.",
+        "Carry more water than you think; rest in shade, and slow down on slick monsoon stone.",
+        "Climb only where open; do not touch bas-reliefs or lean on balustrades."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.angkorenterprise.gov.kh/en",
@@ -78,17 +78,18 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Angkor Wat from Siem Reap.",
+      "intro": "How to reach Angkor Wat from Siem Reap, where the ticket centre sits, and how sunrise departures actually work.",
       "paragraphs": [
-        "Most visitors base in Siem Reap and ride a tuk-tuk, private car, or bicycle north to the Angkor park. Angkor Wat sits on the small circuit a short drive from town; allow buffer for ticket checks at the park gates.",
-        "Buy or collect your Angkor Enterprise pass before or en route — the main ticket office is on Road 60 outside the temples, with additional counters/kiosks including near Angkor Wat approaches. Online purchase via the official site/app is encouraged.",
-        "From Siem Reap–Angkor International Airport, transfer to town first unless your driver already holds a plan for tickets and a dawn start. Scooter self-drive is possible for confident riders; traffic, dust, and heat argue for a driver on day one."
+        "Almost everyone bases in Siem Reap and rides north to the park by tuk-tuk, private car or bicycle. Angkor Wat is on the small circuit, a short drive from town, but allow buffer for pass checks at the park gates - and for sunrise, the buffer is the whole plan: leave town around 04:30-05:00 with a pass already in hand, because queuing at the ticket office in the dark is how people miss the light.",
+        "The Angkor Enterprise ticket centre is on Road 60, on the way from town to the park, with official kiosks and online/app purchase as alternatives. Buy the afternoon before if you can: a next-day pass bought after 16:45 admits you that evening for sunset and still runs the full next day. Your driver will suggest departure times for each circuit - they do this daily, and their timing is usually right.",
+        "From Siem Reap-Angkor International Airport, transfer into town first unless your driver already holds a ticket-and-dawn plan. Self-drive scooters are possible for confident riders, but traffic, dust and heat argue for a driver on day one, especially with a 05:00 start."
       ],
       "bullets": [
-        "Base: Siem Reap → tuk-tuk/car to Angkor Wat",
-        "Tickets: Angkor Enterprise only (web/app/counter/kiosk)",
-        "Agree driver circuits and waiting fees up front",
-        "Sunrise runs need an earlier hotel departure than you expect"
+        "Base in Siem Reap; tuk-tuk or car north to the park",
+        "Passes only from Angkor Enterprise: web, app, kiosks, Road 60 ticket centre",
+        "Buy after 16:45 for next day: that evening's sunset entry included",
+        "Sunrise: leave town ~04:30-05:00, pass already valid",
+        "Agree driver circuit and waiting fees up front"
       ]
     },
     "bestTime": {
@@ -14037,7 +14038,7 @@
     "religionSlugs": [
       "buddhist"
     ],
-    "summary": "UNESCO Historic City of Ayutthaya — Siamese Buddhist royal-temple ruins (Wat Phra Si Sanphet / Wat Mahathat / Wat Chaiwatthanaram…). Fine Arts Department Historical Park tickets: per-site or multi-site pass products (Thai vs foreign tiers) — check current details with the Fine Arts Department, TAT (tourismthailand.org) or on-site desks; a third-party “Ayutthaya pass” is not a Fine Arts product unless verified.",
+    "summary": "The ruined Siamese capital north of Bangkok: seven Fine Arts Department ticketed wats - Wat Mahathat's Buddha head in tree roots, Wat Phra Si Sanphet's three chedis, west-bank Wat Chaiwatthanaram - open daily 08:00-18:00, foreign 80 baht a site or 300 baht for all seven.",
     "heroImage": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1600&q=80",
     "heroCredit": "Unsplash",
     "featured": true,
@@ -14068,20 +14069,19 @@
       ]
     },
     "visit": {
-      "intro": "Fine Arts Historical Park tickets — per-site or pass; verify which wats.",
-      "hours": "Park sites commonly ~08:00–18:00 class — verify Fine Arts / TAT. Early for heat; sunset riverside needs last-entry buffer.",
-      "tickets": "Fine Arts Department — per-site or multi-site pass (Thai vs foreign tiers) for core wats when published. check current Fine Arts desks / tourismthailand.org. do not treat random third-party resellers “Ayutthaya pass” as Fine Arts without verify.",
+      "intro": "Ayutthaya is not one temple but a scattered historic city, and that is the planning problem: seven ticketed ruins run by Thailand's Fine Arts Department, plus working monasteries with their own small fees, spread across a river island and its banks. Done in the right order it is an easy Bangkok day trip; done at random it is a hot afternoon of backtracking. SanctaWay does not sell tickets.",
+      "hours": "The seven ticketed Fine Arts Department sites open daily 08:00-18:00. Ticket windows effectively wind down before closing, so treat 17:00 as the last sensible entry for a major wat, and do not plan a sunset inside a ticketed ruin unless a special night opening is announced - the department has run floodlit evenings in past cool seasons, but they are announced season by season, not a standing rule.",
+      "tickets": "Foreign visitors pay 80 baht per ticketed site, or 300 baht for a combined ticket covering all seven: Wat Phra Si Sanphet with the old palace grounds, Wat Mahathat, Wat Ratchaburana, Wat Phra Ram, Wat Chaiwatthanaram, Wat Maheyong and Wat Kudi Dao. Thai nationals pay 10 baht per site or 40 baht combined. The maths is simple: the combined ticket pays off from the fourth site. These rates date from a 2025 Royal Gazette regulation; an older Fine Arts page still shows 50 and 220 baht, so if a guide quotes those, it predates the rise - the price board at the booth is the final word. Working temples such as Wat Yai Chai Mongkhon charge their own small fee separately and are not on the combined ticket.",
       "dress": "Sacred Siamese Buddhist royal-temple ruins — shoulders/knees covered; no climbing buddha heads / restricted bricks; do not touch the Wat Mahathat tree-root head.",
       "duration": "Half day for a focused island circuit; full day if adding west-bank Wat Chaiwatthanaram and slower photography.",
-      "access": "Bangkok → Ayutthaya by train / bus / van (~1.5–2.5 h); island temples by bicycle / tuk-tuk / boat. Wat Chaiwatthanaram is west-bank — plan the circuit.",
+      "access": "The island sites are flat but exposed: broken brick, little shade, and midday heat that punishes a bicycle circuit. Wat Chaiwatthanaram sits on the west bank, Wat Maheyong and Wat Kudi Dao are outliers - all three need deliberate transport, not a stroll from the island core.",
       "tips": [
-        "Buy Fine Arts tickets at official desks — verify which wats are covered.",
-        "Thai vs foreign tiers differ — check current.",
-        "Do not trust random third-party resellers “Ayutthaya pass” without Fine Arts confirmation.",
-        "Bicycle + heat: water, hat, midday shade.",
-        "No climbing buddha heads or restricted bricks.",
-        "West-bank Chaiwatthanaram needs circuit time.",
-        "Pair with Bangkok wats as a separate day — do not copy Bangkok prose."
+        "Buy the 300 baht combined ticket only if you will enter four or more of the seven sites; three sites at 80 baht is cheaper.",
+        "Start at Wat Mahathat before the tour coaches arrive; the tree-root Buddha head draws a queue by mid-morning, and staff will ask you to crouch so your head is not above it in photos.",
+        "Order the day island-first, west bank last: Mahathat and Ratchaburana face each other across the road, Phra Si Sanphet is nearby, Chaiwatthanaram closes the day across the river.",
+        "Cover shoulders and knees; do not climb Buddha heads, chedis or restricted brickwork.",
+        "Carry cash for booths and water for the gaps between sites; shade is scarce at midday.",
+        "Free-entry days happen (department anniversary, New Year) and are announced by the Historical Park - a bonus if your date lands on one, not something to plan around."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.tourismthailand.org/",
@@ -14099,17 +14099,18 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Ayutthaya from Bangkok.",
+      "intro": "How to reach Ayutthaya from Bangkok by train, and how to move between the island wats and the west bank.",
       "paragraphs": [
-        "Take a train, bus, or van from Bangkok (~1.5–2.5 hours depending on mode and traffic). The historic island is compact but hot — bicycle, tuk-tuk, or boat circuits are common.",
-        "Buy Fine Arts tickets at the relevant site desks or for the published multi-site pass. Confirm which wats your ticket covers before you assume island-wide access.",
-        "Wat Chaiwatthanaram sits on the west bank — include it deliberately in the circuit rather than discovering it after last entry."
+        "By train: Ayutthaya station sits east of the island on the northern line from Bangkok, roughly 1.5-2 hours depending on the service and which Bangkok terminal it uses - check the State Railway of Thailand timetable for your date rather than trusting a blog's departure times. Ordinary trains are cheap and slow, express and special-express services faster; either way you arrive across the river from the old city, and a short ferry or tuk-tuk ride puts you on the island.",
+        "By road: buses and minivans run from Bangkok's northern terminals in about 1.5-2.5 hours depending on traffic, and a hired car with driver is the comfortable option if your group wants Chaiwatthanaram at the end of the day without negotiating each leg. However you arrive, agree tuk-tuk circuit prices and waiting time before you set off, not at each wat.",
+        "On the ground: the island core - Mahathat, Ratchaburana, Phra Ram, Phra Si Sanphet - suits a bicycle or short tuk-tuk hops in the morning cool. Wat Chaiwatthanaram on the west bank and the outliers Maheyong and Kudi Dao are separate legs; a boat circuit is the pleasant way to string the riverside sites together. If you only have half a day, do Mahathat, Phra Si Sanphet and one more, and skip the combined ticket."
       ],
       "bullets": [
-        "Bangkok train / bus / van → Ayutthaya",
-        "Bicycle / tuk-tuk / boat on the island",
-        "Fine Arts desk tickets — verify coverage",
-        "West-bank Chaiwatthanaram = circuit plan"
+        "Train from Bangkok, ~1.5-2 hours; check SRT timetable for your date",
+        "Station is east of the island - ferry or tuk-tuk across the river",
+        "Island core by bicycle or tuk-tuk in the morning; west bank is a separate leg",
+        "Combined 300 baht ticket only pays off from four sites",
+        "Agree tuk-tuk circuit price and waiting time up front"
       ]
     },
     "bestTime": {
