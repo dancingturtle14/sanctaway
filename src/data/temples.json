@@ -128,7 +128,7 @@
     "religionSlugs": [
       "buddhist"
     ],
-    "summary": "Borobudur Temple Compounds, a UNESCO World Heritage site on Java inscribed in 1991, is an 8th- and 9th-century Buddhist stupa-temple. Official tickets at ticket.borobudurpark.com distinguish structure and ground access; structure hours are 08:30–17:00 WIB daily, and the structure ticket includes the courtyard, upanat sandals, and a guide.",
+    "summary": "Borobudur Temple Compounds, a UNESCO World Heritage site on Java inscribed in 1991, is an 8th- and 9th-century Buddhist stupa-temple. Foreign visitors climb on a timed Temple Structure ticket (IDR 455,000 in December 2026 listings) with hourly slots from 08:30, a licensed guide and provided upanat sandals included.",
     "heroImage": "https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=1600&q=80",
     "heroCredit": "Unsplash",
     "featured": true,
@@ -160,25 +160,25 @@
       ]
     },
     "visit": {
-      "intro": "Book official structure tickets early. Grounds-only products exist for some categories — read what your ticket includes.",
-      "hours": "Structure access commonly ~08:30–17:00 WIB on official pages; grounds hours can differ. check ticket.borobudurpark.com for your date.",
-      "tickets": "Buy via https://ticket.borobudurpark.com/en/borobudur-temple/ or authorised park channels. Published foreign structure tickets are often in the mid–high hundreds of thousands IDR; domestic rates lower — confirm current. Sunrise packages are separate limited products.",
+      "intro": "Borobudur is two visits wearing one name: the park grounds, open from early morning, and the monument itself, which you may only climb in a timed, quota-limited group with a guide. Most disappointment here comes from buying the wrong one, or arriving at the gate expecting to climb when the day's slots are gone. SanctaWay does not sell tickets.",
+      "hours": "The park grounds and ticket counters open from 06:30 WIB, but climbing the structure runs in hourly sessions from 08:30 to 15:30, and the park closes around 17:00-17:30 depending on the listing - plan on 17:00. Arrive 30-45 minutes before your slot for validation, sandal fitting and grouping; a late arrival can forfeit the climb even with a valid ticket. Festival days change everything: at Waisak the park is given over to ceremony and climbing stops, so check the official site for your date.",
+      "tickets": "The ticket foreign visitors want is the Temple Structure (climb-up) ticket: IDR 455,000 for adults in December 2026 listings citing the operator, InJourney Destination, including park entry, the guided climb and upanat sandals. Child prices conflict between listings (IDR 305,000 versus 350,000 for under-10s) - the official booking page for your date is the only reliable figure. The cheaper grounds-only ticket is marked for domestic visitors in current listings, so do not plan a foreign visit around it. Daily climbing caps are also reported inconsistently (1,200 versus 4,000 a day); either way morning slots sell out first, so book days ahead on ticket.borobudurpark.com or ticket.injourneydestination.id with passport names. Sunrise on the monument is a separate limited product (listed around IDR 1,000,000 with breakfast), not an early use of the standard ticket.",
       "dress": "Modest clothing; cover knees/shoulders as required. Use provided upanat on the structure. Sun hat and water essential.",
       "duration": "2–4 hours on site including queues; half day with transfers from Yogyakarta.",
       "access": "Many stone stairs; not suitable for all mobility levels. Follow one-way flows on terraces.",
       "tips": [
-        "Book official tickets days ahead — quotas sell out.",
-        "Arrive 30–45 minutes before your timed slot.",
-        "Wear the provided sandals; do not climb barefoot on restricted stone.",
-        "Carry water; shade is limited on upper terraces.",
-        "Hire only licensed guides inside park rules.",
-        "Combine Prambanan on a separate ticket/day if possible.",
-        "Check volcanic/ash advisories if Merapi is active."
+        "Book the earliest structure slot you can; the 08:30 and 09:30 sessions are cooler and sell out first.",
+        "Arrive 30-45 minutes before your slot - validation, wristband, sandals and grouping all happen before the climb.",
+        "Wear the provided upanat sandals on the structure; do not climb barefoot or in your own shoes on restricted stone.",
+        "Cover knees and shoulders, or expect to be handed a cloth cover; carry water, shade on the terraces is scarce.",
+        "Do not stack a timed slot against a same-day flight into Yogyakarta (YIA); road time is 1-1.5 hours on a good run.",
+        "Pair Prambanan on a separate day if you can; combined foreign tickets are no longer a standing product in current listings.",
+        "Recheck Merapi volcanic advisories and festival closures (especially Waisak) before you travel."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://ticket.borobudurpark.com/en/borobudur-temple/",
       "ticketsLabel": "Borobudur — official temple tickets",
-      "ticketsNote": "Timed structure tickets via official park site. confirm current IDR prices and what grounds vs structure includes."
+      "ticketsNote": "Timed Temple Structure ticket, foreign adult IDR 455,000 in Dec 2026 listings; confirm child price and slot on the official page."
     },
     "etiquette": {
       "intro": "Borobudur is living heritage stone, visited in layers — temple grounds versus climbing the structure — so the etiquette is conservation first: timed, quota-limited structure tickets, provided upanat sandals, and dress covers all protect the monument.",
@@ -190,17 +190,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Borobudur.",
+      "intro": "Borobudur is about 40 km northwest of Yogyakarta, 1-1.5 hours by road - close enough for a day trip, far enough that transport decides which climbing slot you can honestly make.",
       "paragraphs": [
-        "Most travellers base in Yogyakarta (about 1–1.5 hours by car depending on traffic) or closer Magelang/Borobudur village hotels. Private car, tour transfer, or bus+local hop are common.",
-        "From YIA airport, allow generous road time. Do not cut a timed structure slot tight against landing.",
-        "Local ojek/taxis serve the park gates; agree fares before boarding. Enter via signed visitor approaches matching your ticket product."
+        "The budget route is DAMRI's tourist bus from Malioboro (in front of Bank Indonesia, calling at Tugu station and Terminal Jombor): listed at IDR 20,000 one way, about 90 minutes, with departures through the morning and returns from Borobudur into the late afternoon. Timetables shift, so confirm the day's departures before building a timed slot around the bus - the first bus does not get you there for sunrise.",
+        "A private car with driver or a hotel shared van is what most timed-slot visitors use: door to door in about an hour, and the driver waits, which matters because ride-hailing cars are easy to find in Yogyakarta and much scarcer for the return from the temple village. Agree the waiting and return arrangement before you set off.",
+        "From Yogyakarta International Airport (YIA), take the airport train to Tugu station (about 35-40 minutes) and continue by DAMRI bus or car; do not cut a morning climbing slot tight against a landing. Staying overnight in Borobudur village removes the road from the equation entirely and is the only comfortable way to do the sunrise product."
       ],
       "bullets": [
-        "Base: Yogyakarta or Magelang",
-        "Private transfer simplest for timed slots",
-        "Arrive early for validation",
-        "Separate plan for Prambanan"
+        "DAMRI tourist bus Malioboro/Tugu/Jombor: ~IDR 20,000, ~90 minutes, confirm departures",
+        "Private car/driver: ~1 hour each way, driver waits for the return",
+        "YIA airport: train to Tugu first, never slot-tight against a landing",
+        "Sunrise product: sleep in Borobudur village or book a pre-dawn driver"
       ]
     },
     "bestTime": {
@@ -4511,7 +4511,7 @@
     "religionSlugs": [
       "hindu"
     ],
-    "summary": "Prambanan Temple Compounds, a UNESCO World Heritage site on the Yogyakarta–Central Java border, is Indonesia’s largest Hindu temple complex and the classic Java pair with Borobudur. Official tickets at ticket.borobudurpark.com cover Prambanan, Lumbung, Bubrah, Sewu and the museum; the official ticket page lists opening every day from 06:30 WIB.",
+    "summary": "Prambanan Temple Compounds, a UNESCO World Heritage site on the Yogyakarta-Central Java border, is Indonesia's largest Hindu temple complex and the classic Java pair with Borobudur. One operator ticket (foreign adult IDR 400,000 in December 2026 listings) covers Prambanan, Lumbung, Bubrah, Sewu and the museum - but the three main temples close every Monday.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Yogyakarta_Indonesia_Prambanan-temple-complex-02.jpg/1920px-Yogyakarta_Indonesia_Prambanan-temple-complex-02.jpg",
     "heroCredit": "CEphoto, Uwe Aranas / Wikimedia Commons",
     "featured": true,
@@ -4543,25 +4543,25 @@
       ]
     },
     "visit": {
-      "intro": "Paid compound ticket via official park portals; modest dress; hot open stone.",
-      "hours": "Courtyard commonly opens from early morning (often cited around 06:30 WIB) — check on official park notices the week you go. Last entry is earlier than close. Ramayana Ballet evenings are separate when scheduled.",
-      "tickets": "Buy through Taman Wisata Candi / InJourney Destination official portals: ticket.borobudurpark.com and ticket.injourneydestination.id (Prambanan Temple product). Confirm what the ticket includes (typically Prambanan + Lumbung + Bubrah + Sewu + museum). Domestic vs foreign tiers. do not buy from street resellers.",
+      "intro": "Prambanan is the easy half of the Java pair - 17 km from Yogyakarta, one ticket, no timed climb - with one trap: on Mondays the three main Trimurti temples close for maintenance while the park stays open, so a Monday visit is real but incomplete. SanctaWay does not sell tickets.",
+      "hours": "The ticket counter runs 06:30-17:00 WIB and the temple grounds 07:00-17:30 daily in operator listings; arrive well before 17:00, because last entry follows the counter, not the grounds closing. Every Monday, Zone 1 - the Shiva, Brahma and Vishnu temples - closes for routine maintenance and cleaning, while the Zone 2 courtyard and the Sewu, Lumbung and Bubrah temples remain open. The whole site closes for Nyepi, and state or festival events can shift access, so check the operator channels for your date.",
+      "tickets": "Foreign visitors pay IDR 400,000 per adult and IDR 250,000 per child (ages 3-10), the same on weekdays and weekends in December 2026 listings citing the operator, InJourney Destination. Indonesian visitors pay IDR 50,000 on weekdays and IDR 65,000 at weekends (children 25,000/35,000). One ticket covers the main Prambanan temples plus Lumbung, Bubrah, Sewu and the Prambanan museum. Buy on ticket.injourneydestination.id or at the counter; street resellers and any 'combined Borobudur-Prambanan' offer should be treated as unofficial unless the operator page itself shows it. The Ramayana Ballet, when scheduled, is a separate evening ticket.",
       "dress": "Modest clothing for temple compounds. Comfortable footwear for gravel and uneven stone. No climbing restricted candi. Respect worship or offerings when present.",
       "duration": "2–4 hours for a respectful circuit of the main Prambanan courts and Sewu; add Yogyakarta traffic both ways. Same-day Borobudur only if you have energy and separate tickets.",
       "access": "Hot sun and limited shade on open stone. Earthquake restoration means some interiors may be closed — follow signs and staff. Paths between compounds involve walking; plan water and sun protection.",
       "tips": [
-        "Book only on official park / InJourney portals — keep confirmation.",
-        "Confirm ticket inclusions (Sewu / museum) before you assume a combined.",
-        "Arrive for cooler dawn light; midday stone radiates heat.",
-        "Stay on marked paths; do not climb restricted structures.",
-        "Carry water and sun protection — shade is scarce.",
-        "Ramayana Ballet is a separate evening product when scheduled.",
-        "Pair with Borobudur only if road time and energy allow."
+        "Never make Monday your only Prambanan day: Shiva, Brahma and Vishnu temples are closed, even though the park is open.",
+        "Start at opening (counter 06:30) and walk the main courtyard first, then continue north to quieter Sewu as heat builds.",
+        "One ticket already includes Sewu, Lumbung, Bubrah and the museum - do not pay anyone again at those gates.",
+        "Carry water and sun protection; the open stone radiates heat by midday and shade is scarce.",
+        "Stay on marked paths and never climb restricted candi; some interiors stay closed for restoration.",
+        "Ramayana Ballet evenings are a separate ticket and schedule - confirm show dates on official channels.",
+        "Pair with Borobudur on a separate day if possible; same-day both needs separate tickets and real stamina."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://ticket.borobudurpark.com/",
       "ticketsLabel": "Official Borobudur Park / Prambanan ticketing",
-      "ticketsNote": "Also check ticket.injourneydestination.id for Prambanan Temple. confirm current IDR rates and inclusions."
+      "ticketsNote": "Foreign adult IDR 400,000 / child IDR 250,000 in Dec 2026 operator listings; main temples closed Mondays."
     },
     "etiquette": {
       "intro": "Prambanan is Indonesia's largest Hindu temple compound, a UNESCO World Heritage landscape of tall candi towers near Yogyakarta — treat it as a living heritage site, not a climb-anything photo park.",
@@ -4574,17 +4574,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Prambanan from Yogyakarta.",
+      "intro": "Prambanan is about 17 km east of Yogyakarta on the Solo road and rail line - the rare major temple with genuinely good public transport, provided you keep the three similarly named arrival points straight: Terminal Prambanan (bus), Brambanan station (train) and the temple gate are three different places.",
       "paragraphs": [
-        "From Yogyakarta, common options are TransJogja / Prambanan bus services, train to Brambanan / Prambanan station, taxi, Grab, or a tour van. Road time is often about 30–45 minutes depending on traffic.",
-        "On site, expect walking between Prambanan, Lumbung, Bubrah, and Sewu. Same-day Ratu Boko combos are popular but add heat and ticket complexity — plan deliberately.",
-        "If you also visit Borobudur, treat them as two major days or a carefully paced long day with separate tickets and recovery time. Do not rely on informal roadside ticket sellers."
+        "Trans Jogja route 1A runs from Malioboro stops (Malioboro 1, 2 and 3) to Terminal Prambanan, about 55-60 minutes, listed at IDR 2,700 cashless or IDR 3,500 cash per ride with a 05:30-20:30 operating window; the terminal is roughly 800 m from the temple park. Confirm the last return departure with staff rather than trusting the window's end.",
+        "The KRL commuter train (Yogyakarta-Palur line) from Tugu or Lempuyangan stops at Brambanan station - note the B - in about 20-30 minutes for a flat fare listed around IDR 8,000, then roughly 1-1.3 km on foot or a short ojek ride to the gate. Trains are fast but not constant; check departures in the C-Access app or at the station, and keep an e-money card ready for tapping in and out.",
+        "A car or ride-hailing car takes 30-60 minutes depending on traffic and drops you at the gate - the sensible choice for groups, luggage, or a Ramayana Ballet evening. From Yogyakarta International Airport (YIA) there is no direct public link: airport train to Tugu, then KRL or car east, about 2-2.5 hours in total. Coming from Solo, the same KRL stops at Brambanan on the way, so you need not ride into Yogyakarta first."
       ],
       "bullets": [
-        "Yogyakarta base → bus, train, taxi, or tour van (~30–45 min)",
-        "Walk between Prambanan and Sewu cluster on marked paths",
-        "Official park tickets only — no street resellers",
-        "Budget heat, water, and Yogyakarta traffic both ways"
+        "Trans Jogja 1A Malioboro to Terminal Prambanan: ~55-60 min, IDR 2,700 cashless / 3,500 cash",
+        "KRL to Brambanan (BBN) station: ~20-30 min, ~IDR 8,000, then walk/ojek to the gate",
+        "Car/ride-hail: 30-60 min to the gate, best for groups and ballet evenings",
+        "Monday warning applies however you arrive: main temples closed"
       ]
     },
     "bestTime": {
