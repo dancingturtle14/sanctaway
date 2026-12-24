@@ -7445,7 +7445,7 @@
     "religionSlugs": [
       "buddhist"
     ],
-    "summary": "UNESCO temple plain (~thousands of stupas/temples) — SE Asia’s other Angkor-scale sacred landscape. Zone fee collected at airport / checkpoints (Department of Archaeology); keep receipt. No climbing temples — use designated viewpoints. tourism.gov.mm context. re-check travel advisories.",
+    "summary": "Bagan is Myanmar's UNESCO temple plain of some 2,000 surviving Buddhist monuments near Nyaung-U. Foreign visitors pay a 30,000-kyat archaeological zone fee valid for three days; temple climbing is banned, so sunrise is watched from designated viewing mounds.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Old_Bagan%2C_Myanmar%2C_Landscape_of_ancient_Bagan_city.jpg/1920px-Old_Bagan%2C_Myanmar%2C_Landscape_of_ancient_Bagan_city.jpg",
     "heroCredit": "Vyacheslav Argenberg / Wikimedia Commons",
     "featured": true,
@@ -7477,25 +7477,24 @@
       ]
     },
     "visit": {
-      "intro": "Archaeological zone fee on arrival; daylight temple circuits; no climbing.",
-      "hours": "Temples generally daylight access; specific monuments may fence or close earlier — follow caretaker signs. Dawn/dusk photography from designated viewing mounds only.",
-      "tickets": "Bagan Archaeological Zone fee collected by Department of Archaeology at Nyaung-U Airport / road checkpoints / designated counters — keep receipt for temple checks. Context: tourism.gov.mm. Third-party “Bagan tickets” are usually tours/hotels, not the zone fee; confirm the current fee on arrival. A balloon ride is not the zone ticket.",
+      "intro": "Bagan is not one temple with a gate but a whole archaeological zone: you buy the zone ticket on arrival, then roam the plain by e-bike, cart or car between Nyaung-U, Old Bagan and New Bagan. Check your government's Myanmar travel advisory before planning - as of late 2026 several governments advise against travel. SanctaWay does not sell tickets.",
+      "hours": "There is no single opening hour for the plain: temples are generally accessible in daylight, with individual monuments fenced, locked or staffed on their own schedules, so follow caretaker signs. Plan around dawn and dusk - sunrise and sunset from the free designated viewing mounds, a midday break out of the heat, and two to three days total, which matches the zone ticket's validity.",
+      "tickets": "Foreign visitors pay a Bagan Archaeological Zone fee of 30,000 kyat, valid for three consecutive days, since 1 October 2023 according to the Department of Archaeology and National Museum's Bagan branch as reported in state media - it was previously 25,000 kyat for five days, so guides quoting that are out of date. It is cash only, collected at Nyaung-U airport, road checkpoints and some hotels, with no official advance online ticket; staying beyond three days means paying again. Keep the ticket on you - it is checked at major temples and viewpoints - and pay only at official counters, as fake-ticket and overcharging reports circulate.",
       "dress": "Living Buddhist sacred landscape — shoulders and knees covered; shoes + socks off inside temples; no touching murals or climbing structures.",
       "duration": "Two to three days for Old Bagan / Nyaung-U / New Bagan circuits by e-bike or car. One rushed day only samples a fraction.",
       "access": "E-bike / e-scooter / horse cart / car+driver inside the zone. Dust, heat, and battery range matter. Some temples fenced after quake damage — obey signs.",
       "tips": [
-        "Buy/keep the official zone receipt at airport or checkpoint — checked at major temples.",
-        "Ignore third-party “zone tickets” that are actually tours.",
-        "Never climb stupas/temples — use designated viewing mounds only.",
-        "Re-check Myanmar travel advisories, visa, and insurance before booking.",
-        "Nov–Feb cooler; Mar–May extreme heat — water, hat, early starts.",
-        "E-bike battery + dust: carry water and a dust mask/scarf.",
-        "Balloon rides are separate commercial products when operating."
+        "Zone fee: 30,000 kyat cash per foreign visitor, valid 3 days since Oct 2023 - the old 25,000 kyat / 5-day figure is out of date.",
+        "Keep the zone ticket with you; it is checked at major temples, and pay only at official airport/checkpoint counters.",
+        "Temple climbing is banned (including Shwesandaw) - sunrise and sunset are from free designated viewing mounds.",
+        "Shoes and socks off inside temples; shoulders and knees covered; carry a torch for dark interiors.",
+        "E-bikes rent for roughly 6,000-12,000 kyat a day in 2026 listings - agree the return time and charge level first.",
+        "Check your government's Myanmar advisory before booking; late-2026 advisories from several governments are restrictive."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://tourism.gov.mm/",
       "ticketsLabel": "Tourism.gov.mm — Myanmar tourism context (zone fee on arrival)",
-      "ticketsNote": "Zone fee collected at airport/checkpoints by Department of Archaeology — keep receipt. Third-party “tickets” usually tours. Balloon is not zone fee. Re-check advisories."
+      "ticketsNote": "Foreign zone fee 30,000 kyat cash, valid 3 days (since Oct 2023); keep the ticket for checks."
     },
     "etiquette": {
       "intro": "Bagan is a living Theravada Buddhist pilgrimage plain of thousands of stupas and temples along the Ayeyarwady, not a rooftop temple safari — monument-protection rules and worship etiquette govern every stop.",
@@ -7508,17 +7507,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Bagan.",
+      "intro": "Nobody flies to Bagan from outside Myanmar: you connect domestically to Nyaung-U airport (NYU), or come overland or by river, then explore the plain under your own power.",
       "paragraphs": [
-        "Fly into Nyaung-U (NYU) when services run, then continue into the archaeological zone. Old Bagan, Nyaung-U, and New Bagan are the usual bases.",
-        "Inside the zone, e-bike / e-scooter, horse cart, or car with driver are the standard ways to link temple clusters. Distances look short on a map but add up in heat and dust.",
-        "Present your zone-fee receipt when asked at major temples. Balloon operators, if flying, are separate commercial bookings."
+        "From Yangon the domestic flight to Nyaung-U takes about 1 hour 20 minutes; Mandalay is a shorter hop but schedules can thin to a few flights a week, so do not build a tight itinerary around it without checking. The zone fee is collected on arrival at the airport. Overland, the Mandalay-Bagan road is roughly 180 km and 4-5 hours by shared taxi or minibus, and Ayeyarwady river boats take most of a day.",
+        "Inside the zone the e-bike - a small electric scooter, not a pedal bike - is the default: 2026 listings put rental at roughly 6,000-12,000 kyat a day from shops in Nyaung-U and New Bagan or through guesthouses, usually returned by evening for charging. A horse cart (roughly 15,000-25,000 kyat) is slower and kinder in the heat, and a car with driver suits groups and the midday hours.",
+        "Base choice shapes the trip: Nyaung-U, nearest the airport, has the market, budget guesthouses and most restaurants; Old Bagan has the temple-view hotels; New Bagan is the relocated town. Distances look short on a map but add up in heat and dust, so cluster temples by area each day rather than zig-zagging the plain."
       ],
       "bullets": [
-        "Fly NYU when available → zone bases",
-        "E-bike / cart / car inside the plain",
-        "Keep zone-fee receipt for checks",
-        "Balloon = separate commercial product"
+        "Domestic flights only: Yangon about 1h20 to Nyaung-U (NYU); Mandalay shorter but thinner schedules",
+        "Zone fee 30,000 kyat cash on arrival, valid 3 days - keep the ticket",
+        "E-bike roughly 6,000-12,000 kyat/day; horse cart or car with driver for heat/groups",
+        "Nyaung-U for budget and food, Old Bagan for temple-view hotels"
       ]
     },
     "bestTime": {
@@ -10090,7 +10089,7 @@
     "religionSlugs": [
       "buddhist"
     ],
-    "summary": "Kathmandu’s great Tibetan Buddhist stupa + clockwise kora — UNESCO valley sacred. On-site plaza gate tickets; cash NPR common; foreign / SAARC / Nepali tiers via NTB. No reliable official advance e-ticket. Pair with Pashupatinath with traffic buffer.",
+    "summary": "Boudhanath is Kathmandu's great Tibetan Buddhist stupa and the centre of the city's Tibetan community, circled clockwise on the kora. Foreign visitors pay NPR 400 at the plaza gates; the precinct is listed as open 24 hours, busiest at dawn and dusk.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Boudhanath_Stupa-IMG_7048.jpg/1920px-Boudhanath_Stupa-IMG_7048.jpg",
     "heroCredit": "Bijay Chaurasia / Wikimedia Commons",
     "featured": true,
@@ -10122,24 +10121,23 @@
       ]
     },
     "visit": {
-      "intro": "Living Tibetan Buddhist stupa plaza — buy on-site, walk clockwise kora, respect monastery courtyards.",
-      "hours": "Plaza / counters commonly early morning–evening — check on-site / boudhanath.gov.np. Dawn and dusk kora densest. Festival peaks change flow.",
-      "tickets": "Buy at on-site plaza entry booths. Tiers via ntb.gov.np + boudhanath.gov.np contact. Foreign / SAARC / Nepali tiers; cash NPR common; keep stub. No reliable official advance e-ticket.",
+      "intro": "Boudhanath is a living pilgrimage precinct, not a museum: foreign visitors buy a ticket at the plaza entrance booths, then join the clockwise kora around the stupa with pilgrims, monks and residents. SanctaWay does not sell tickets.",
+      "hours": "Kathmandu Metropolitan City lists the Boudhanath precinct as open 24 hours, and local people walk the kora from before sunrise until after dark. Ticket counters keep their own daytime hours - 2026 listings put them at roughly 05:00-19:00, with some variation - and the monasteries around the plaza open on their own schedules. Dawn and the hour before dusk are when the kora is most alive; festival days such as Lhosar and Buddha Jayanti are far busier.",
+      "tickets": "The Nepal Tourism Board fee table lists NPR 400 for foreign and Chinese nationals, NPR 100 for SAARC nationals, and free entry for Nepali citizens; children under 10 are also reported free. Payment is cash in Nepali rupees at the booths on the main entrance roads - card payment is not reliably available, and there is no official advance e-ticket. Keep the stub while you are in the precinct.",
       "dress": "Living Tibetan Buddhist stupa — modest dress in monastery courtyards; walk clockwise; respectful photography (ask before monks).",
       "duration": "1–3 hours for kora + courtyards; longer if rooftop cafés and monastery visits.",
       "access": "Taxi / bus to Boudha (east of center, near Pashupatinath corridor); enter via ticketed plaza gates. Activity core = clockwise kora.",
       "tips": [
-        "Buy at plaza gate booths — cash NPR common; keep your stub.",
-        "Walk the kora clockwise with practitioners; do not cut against the flow.",
-        "Verify nationality tiers via ntb.gov.np / gate.",
-        "No reliable official advance e-ticket — plan gate purchase.",
-        "Ask before photographing monks; modest dress in monastery courtyards.",
-        "Same-day Pashupatinath needs traffic + aarti buffer."
+        "Foreign entry NPR 400 cash, SAARC NPR 100, Nepali citizens and children under 10 free - carry small rupee notes.",
+        "Walk the kora clockwise, keeping the stupa on your right; do not walk against the flow for photos.",
+        "Come at dawn or before dusk for the practitioner kora; midday is quieter but hotter and flatter.",
+        "Ask before photographing monks and people at prayer; permission is needed inside gompas.",
+        "Pair with Pashupatinath only with a traffic buffer - they are close on the map, slow by road."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
       "ticketsLabel": "NTB heritage fees + on-site Boudhanath gate booths (boudhanath.gov.np)",
-      "ticketsNote": "Cash NPR common; no reliable advance e-ticket"
+      "ticketsNote": "Foreign NPR 400 cash at plaza booths, SAARC NPR 100, Nepali free; precinct listed open 24 hours."
     },
     "etiquette": {
       "intro": "Boudhanath is Kathmandu’s great Tibetan Buddhist stupa, and its etiquette centres on the clockwise kora: you are joining a continuous ring of practitioners around the white dome, not simply circling a backdrop for photographs.",
@@ -10150,17 +10148,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Boudhanath from Kathmandu.",
+      "intro": "Boudhanath sits about 6-7 km northeast of Thamel in eastern Kathmandu, past Chabahil - a short ride that traffic can stretch.",
       "paragraphs": [
-        "Taxi or local bus to Boudha, east of the city center and near the Pashupatinath corridor. Enter the plaza through ticketed gates.",
-        "Once inside, the experience is the clockwise kora, monastery courtyards, and optional rooftop café views — not a single interior shrine queue.",
-        "If combining with Pashupatinath, build traffic buffer and do not rush aarti timing."
+        "A taxi from Thamel takes about 25-40 minutes depending on traffic; 2026 listings put the fare at roughly NPR 400-700, agreed before you get in. Ride-hailing apps Pathao and inDrive usually undercut street taxis for the same trip. Ask for the Boudhanath main gate on Boudha Road, where the ticket booths are.",
+        "Local buses and microbuses from Ratna Park (Jamal/Kantipath side) run toward Chabahil and Boudha for about NPR 30; listen for the conductor calling 'Chabahil, Boudha' and get off just past the main gate. They are crowded and have no English signs, but the route is direct.",
+        "Combining Boudhanath with Pashupatinath is common - they are a short drive apart - but build in a traffic buffer and do not rush either site's ritual timing. Walking from Thamel takes around 90 minutes through heavy traffic and is rarely the pleasant option."
       ],
       "bullets": [
-        "Taxi/bus to Boudha plaza gates",
-        "On-site ticket booths before entry",
-        "Clockwise kora is the core activity",
-        "Buffer if pairing with Pashupatinath"
+        "Thamel taxi about 25-40 min, roughly NPR 400-700 agreed in advance; Pathao/inDrive usually cheaper",
+        "Ratna Park microbus toward Chabahil/Boudha about NPR 30",
+        "Ticket booths at the main Boudha Road gate - NPR 400 foreign, cash",
+        "Buffer traffic if pairing with Pashupatinath"
       ]
     },
     "bestTime": {
