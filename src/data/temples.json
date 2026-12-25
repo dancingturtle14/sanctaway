@@ -4092,20 +4092,20 @@
       ]
     },
     "visit": {
-      "intro": "Day gate admission on site; early open beats Higashiyama crowds.",
-      "hours": "Typically opens 06:00; closing seasonal (often ~18:00; summer later). Special night-viewing periods are announced yearly — check on kiyomizudera.jp Visit / Location pages. Last entry is before closing.",
-      "tickets": "Gate admission purchased on the day. Official information: kiyomizudera.jp (Visit / Location / FAQ). Standard entry generally no advance booking; cash often expected at the window. Night viewing and Tainai-meguri are extras — check on the official site.",
+      "intro": "Kiyomizu-dera opens at 06:00 every day and admission is 500 yen for adults, paid at the gate with nothing to book - arrive at opening and Higashiyama is still quiet. SanctaWay does not sell tickets.",
+      "hours": "Open daily from 06:00, closing 18:00 for most of the year and 18:30 in July and August. Three special night-viewing periods (spring cherry blossom, mid-August, late-November autumn colour) extend closing to 21:30 with last entry 21:00; 2026 dates were 27 March-5 April, 14-16 August and 21-30 November, and 2027 dates were not yet published in December 2026 - check the temple calendar. No weekly closing day.",
+      "tickets": "Admission 500 yen for adults and 200 yen for elementary and junior high school students (December 2026, up from the old 400 yen still quoted on outdated blogs), bought at the gate on the day; no advance booking and no reservation even for night viewing. Seasonal extras such as the Jojuin garden opening are charged separately on top of admission. Jishu Shrine behind the main hall is closed for restoration with no reopening date announced.",
       "dress": "Comfortable shoes for slopes and temple steps. Modest, respectful clothing. Weather layers — hillside wind and rain are common.",
       "duration": "1.5–2.5 hours on temple grounds; add approach time through Higashiyama streets.",
       "access": "Uphill pedestrian approaches; stairs and wooden stage. Wheelchair users: check the official map for emergency-road / Chawan-zaka notes — not every terrace is step-free.",
       "tips": [
-        "Arrive near opening (06:00) to beat tour-bus waves.",
-        "Take city bus to Kiyomizu-michi or Gojo-zaka, then walk up.",
-        "Follow Nio-mon / Chawan-zaka — ignore wrong mapping shortcuts.",
-        "Cash ready for the day gate; confirm any night-viewing ticket rules on the official site.",
-        "Quiet on the stage; do not block Otowa waterfall queues for poses.",
-        "Combine with Sannenzaka only if you accept dense souvenir streets.",
-        "Verify seasonal night viewing before promising evening photos."
+        "Arrive near the 06:00 opening - by mid-morning the slopes and stage are dense.",
+        "500 yen adults / 200 yen school students at the gate; nothing to book, even for night viewing.",
+        "Closing 18:00 most of the year, 18:30 in July-August, 21:30 only on night-viewing dates.",
+        "City bus 206 or 100 from Kyoto Station to Gojozaka, then about 10 minutes uphill.",
+        "Keihan Kiyomizu-Gojo station is about a 25-minute walk - steadier than buses in peak traffic.",
+        "Jishu Shrine is closed for restoration; do not plan the love-stone walk.",
+        "Combine with Sannenzaka/Ninenzaka downhill toward Gion after an early visit."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.kiyomizudera.or.jp/",
@@ -4121,17 +4121,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Kiyomizu-dera.",
+      "intro": "Kiyomizu-dera has no station of its own: bus to the foot of the slope plus a 10-minute uphill walk, or a 25-minute walk from Keihan Kiyomizu-Gojo.",
       "paragraphs": [
-        "From Kyoto Station, take a city bus toward Higashiyama and alight at Kiyomizu-michi or Gojo-zaka, then walk uphill via Kiyomizu-zaka or Chawan-zaka. Buses are crowded in peak seasons — build slack.",
-        "There is no practical private-car plan for first-time visitors; parking near the slopes is limited and congested. Taxis can drop near the lower approaches, but you still walk up.",
-        "Wheelchair or limited-mobility visitors should consult the official access map (emergency road / Chawan-zaka notes) before assuming stage access equals full precinct access."
+        "From Kyoto Station, city bus 206 (toward Kitaoji via Higashiyama) or 100 stops at Gojozaka and Kiyomizu-michi, both about 10 minutes' uphill walk from the Niomon gate; the flat city-bus fare was 230 yen in December 2026. In cherry-blossom and autumn peaks Higashiyama-dori traffic can stretch the ride badly, and weekend tourist express buses (EX100/EX101) also serve Gojozaka.",
+        "The rail-and-walk alternative is Keihan Kiyomizu-Gojo station, about 25 minutes on foot east along Gojo-dori and up the slopes - predictable when buses crawl, and handy coming from Fushimi Inari or Osaka. From Gion-Shijo or Kyoto-Kawaramachi, bus 207 stops at Kiyomizu-michi.",
+        "There is no visitor parking at the temple and taxis can only drop you at the lower approaches; the last stretch is always on foot. Wheelchair users should check the official access map - not every terrace is step-free."
       ],
       "bullets": [
-        "Kyoto Station → city bus → Kiyomizu-michi / Gojo-zaka",
-        "Uphill walk on Kiyomizu-zaka or Chawan-zaka",
-        "No reliance on on-site parking",
-        "Early start avoids the worst Higashiyama queues"
+        "Kyoto Station bus 206/100 to Gojozaka, 10 min uphill",
+        "Keihan Kiyomizu-Gojo about 25 min on foot",
+        "Bus 207 from Gion/Kawaramachi to Kiyomizu-michi",
+        "No temple parking; last stretch always on foot"
       ]
     },
     "bestTime": {
@@ -6916,20 +6916,20 @@
       ]
     },
     "visit": {
-      "intro": "ASI / Agra Circle monument; closed Fridays — official tickets only.",
-      "hours": "Open days: ~30 minutes before sunrise to ~30 minutes before sunset. Closed Fridays for general viewing. Night viewing is a separate limited product — check tajmahal.gov.in visiting-hours and ticketing pages.",
-      "tickets": "Official info tajmahal.gov.in; e-tickets asi.paygov.org.in / asiagracircle.in (ASI-linked payumoney fronts when live). Nationality tiers; optional mausoleum-interior add-on — check current arrangements. Beware of fake Taj ticket websites — use ASI / government domains only.",
+      "intro": "The Taj Mahal is closed every Friday. On open days a foreign adult pays Rs 1,100 at the counter (Rs 1,050 online) plus Rs 200 to enter the main mausoleum, bought only through official ASI channels - fake Taj ticket sites are a documented trap. SanctaWay does not sell tickets.",
+      "hours": "Open Saturday to Thursday from 30 minutes before sunrise to 30 minutes before sunset; ticket counters at the East and West gates open one hour before sunrise and stop selling 45 minutes before sunset. Closed every Friday for general viewing while the mosque is used for prayers, and night viewing does not run on Fridays either. Sunrise is the calmest, coolest slot; winter fog can soften it.",
+      "tickets": "Official December 2026 fees: foreign visitors Rs 1,100 at the counter or Rs 1,050 online, SAARC/BIMSTEC citizens Rs 540, Indian citizens Rs 50, children under 15 free - plus Rs 200 for anyone entering the main mausoleum interior (Rs 1,300/Rs 1,250 total for a foreign adult). Without the mausoleum add-on you still get the gardens, gateway, mosque and exterior, but not the cenotaph chamber. Buy only via the ASI portal linked from tajmahal.gov.in (asi.paygov.org.in); a proposed fee rise was reported in 2026 but was not in force in December 2026 listings. Night viewing is a separate ticket on the full-moon night and two nights either side, except Fridays and Ramzan: 20:00-23:59 in half-hour batches, Rs 750 foreign adult / Rs 510 Indian adult / Rs 500 child 3-15, phones not allowed.",
       "dress": "Modest clothing for an active Mughal Islamic mausoleum and mosque precinct. Shoe covers near the mausoleum as directed. No drones; quiet near cenotaph halls.",
       "duration": "2–4 hours including security and gardens. Combining Agra Fort the same day needs time budget.",
       "access": "East/West gate entry; South exit-only. Security screening; large bags to cloak. Battery bus segments common for foreign tickets. Marble can be blinding and hot at midday.",
       "tips": [
-        "Never buy from random \"Taj ticket\" websites — ASI fake-ticket warnings are real.",
-        "Skip Fridays for general viewing; plan sunrise on an open day.",
-        "Carry ID matching nationality tier on the e-ticket.",
-        "Water OK; large bags go to cloak — travel light.",
-        "Mausoleum interior may be an optional extra — check current.",
-        "Mehtab Bagh reverse view = separate ASI ticket.",
-        "May–June heat is extreme; sunrise is kinder."
+        "Closed every Friday - the classic Agra day-trip trap; night viewing also skips Fridays and Ramzan.",
+        "Foreign adult Rs 1,100 counter / Rs 1,050 online, plus Rs 200 for the mausoleum interior; under-15s free.",
+        "Buy only through ASI channels linked from tajmahal.gov.in; ignore lookalike ticket sites.",
+        "East Gate (Shilpgram) is usually the calmer queue; South Gate is exit-only.",
+        "Counters stop selling 45 minutes before sunset - do not plan a last-minute entry.",
+        "Travel light: security screening, large bags to cloakroom, no drones, water allowed.",
+        "Foreign ticket includes battery bus/golf cart from the car parks, shoe covers and water."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.tajmahal.gov.in/ticketing.aspx",
@@ -6947,17 +6947,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach the Taj Mahal.",
+      "intro": "Agra is about 230 km south-east of Delhi: roughly 1 hour 40 minutes by the fastest train or 3-4 hours by road, then a battery-bus last stretch because polluting vehicles are banned within 500 m of the monument.",
       "paragraphs": [
-        "Agra is linked by train and flight from Delhi and other Indian cities. From hotels or the station, use prepaid taxis or ride-hail to the East or West gate — confirm which gate your ticket flow expects.",
-        "Foreign-ticket holders often use battery bus / golf-cart segments inside the approach — follow staff directions. South gate is exit-only.",
-        "Agra Fort is nearby but is a separate ASI ticket and security line. Mehtab Bagh for the river reverse view is across the Yamuna with its own ticket."
+        "By train, the Gatimaan Express runs Delhi Hazrat Nizamuddin to Agra Cantt in about 100 minutes (morning departure, no Friday service - matching the Taj closure). Agra Cantt is about 6 km from the gates, 20-30 minutes by prepaid taxi or auto; agree the fare first and expect drop-off at a car park, not the gate itself.",
+        "By road, the Yamuna Expressway links Greater Noida to Agra; central Delhi to the East Gate is about 3-3.5 hours in clear traffic and longer leaving Delhi. A sunrise visit from Delhi means a pre-dawn departure - most people sleep in Agra the night before instead.",
+        "Enter via the East Gate (Shilpgram parking, battery buses and golf carts, usually shorter foreign/online queues) or the West Gate (busiest, near the old city); the South Gate is exit-only. Agra Fort is about 2.5 km away with its own ASI ticket, and Mehtab Bagh across the Yamuna is a separate ticket again - the Friday fallback for a dome view when the Taj itself is closed."
       ],
       "bullets": [
-        "Train / flight into Agra",
-        "East or West gate entry (South exit-only)",
-        "Battery bus segments common on foreign tickets",
-        "Agra Fort / Mehtab Bagh = separate tickets"
+        "Gatimaan Express Delhi-Agra Cantt about 100 min, no Fridays",
+        "Agra Cantt about 6 km / 20-30 min to the gates",
+        "Yamuna Expressway drive 3-4 hours from Delhi",
+        "East Gate via Shilpgram battery bus; South Gate exit-only"
       ]
     },
     "bestTime": {
