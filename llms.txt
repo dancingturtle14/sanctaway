@@ -93,10 +93,10 @@
 - [Sheikh Zayed Grand Mosque opening hours and visitor pass](https://sanctaway.com/temple/sheikh-zayed-grand-mosque/visit/): Abu Dhabi — visitor windows, Friday midday prayer pause, online access pass
 - [Sheikh Zayed Grand Mosque dress code](https://sanctaway.com/temple/sheikh-zayed-grand-mosque/etiquette/): modest dress, abaya checks, visitor routes versus worshipper gates
 - [Best time to visit Sheikh Zayed Grand Mosque](https://sanctaway.com/temple/sheikh-zayed-grand-mosque/best-time/): Saturday–Thursday versus split Friday windows, cooler hours, Sura night tours
-- [Notre-Dame opening hours and free reservations](https://sanctaway.com/temple/notre-dame/visit/): Paris — free nave entry, official free timed reservations, separate Towers and Treasury
+- [Notre-Dame opening hours, free entry and towers price](https://sanctaway.com/temple/notre-dame/visit/): Paris - nave free, optional free slot released about two days ahead, Mon-Fri 07:50-19:00 Thu to 22:00, towers 16 euros Dec 2026 online only, Treasury 12 euros
 - [Notre-Dame dress code and etiquette](https://sanctaway.com/temple/notre-dame/etiquette/): modest dress, quiet during services, security screening
 - [Best time to visit Notre-Dame](https://sanctaway.com/temple/notre-dame/best-time/): weekday mornings, late Thursday opening, last entry 30 minutes before closing
-- [Sagrada Família opening hours and tickets](https://sanctaway.com/temple/sagrada-familia/visit/): Barcelona — seasonal hours, timed nominative tickets from official channels only
+- [Sagrada Familia ticket price, hours and towers](https://sanctaway.com/temple/sagrada-familia/visit/): Barcelona - 26 euros basic / 36 with tower Dec 2026, under-11s free, Nov-Feb 09:00-18:00 Sun from 10:30, named timed online-only tickets
 - [Sagrada Família dress code](https://sanctaway.com/temple/sagrada-familia/etiquette/): covered shoulders, no beachwear, behaviour in an active basilica under construction
 - [Best time to visit the Sagrada Família](https://sanctaway.com/temple/sagrada-familia/best-time/): weekday morning light, seasonal hours, tower closures in high winds
 - [Taj Mahal dress code and etiquette](https://sanctaway.com/temple/taj-mahal/etiquette/): Agra — modest dress, shoe covers near the mausoleum, quiet near the cenotaph halls, official ASI tickets only
@@ -289,3 +289,5 @@
 - [How to get to Fushimi Inari from Kyoto Station](https://sanctaway.com/temple/fushimi-inari/getting-there/): JR Nara Line local 2 stops / about 5 min / 150 yen to Inari Station opposite the entrance, Keihan Fushimi-Inari 5 min walk, car parks close 30 Dec-6 Jan
 - [Hagia Sophia ticket price, hours and Friday closure](https://sanctaway.com/temple/hagia-sophia/visit/): Istanbul - foreign visitors 25 euros upper gallery only, under-8s free with ID, daily to 19:30 tickets to 19:00, Friday closed about 12:00-14:00/14:30, Museum Pass not valid
 - [How to get to Hagia Sophia](https://sanctaway.com/temple/hagia-sophia/getting-there/): T1 tram to Sultanahmet, ticket booth opposite Fountain of Ahmed III by Topkapi Imperial Gate, visitor entrance separate from worshipper doors
+- [How to get to Notre-Dame](https://sanctaway.com/temple/notre-dame/getting-there/): Metro 4 Cite closest, RER B/C Saint-Michel-Notre-Dame across the river, separate towers entrance with online timed ticket only
+- [How to get to the Sagrada Familia](https://sanctaway.com/temple/sagrada-familia/getting-there/): Metro L2/L5 Sagrada Familia station, 20-30 min from Ramblas/Gothic Quarter, arrive before your slot for security
