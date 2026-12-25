@@ -702,7 +702,7 @@
     "religionSlugs": [
       "sikh"
     ],
-    "summary": "Sikhism’s holiest gurdwara in Amritsar — gold-clad Harmandir Sahib in the Amrit Sarovar, free to all who cover their heads and remove shoes.",
+    "summary": "Sri Harmandir Sahib, the Golden Temple, is Sikhism's holiest gurdwara in Amritsar, open 24 hours and free to every faith. Cover your head, leave shoes and socks at the counter, and eat free at the langar that feeds tens of thousands daily.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Golden_Temple%2C_Amritsar_01.jpg/1920px-Golden_Temple%2C_Amritsar_01.jpg",
     "heroCredit": "Bernard Gagnon / Wikimedia Commons",
     "featured": true,
@@ -734,25 +734,24 @@
       ]
     },
     "visit": {
-      "intro": "Free, open, and busy. Bring a head cover and leave intoxicants behind.",
-      "hours": "Complex access is effectively from early morning into late night (commonly cited windows such as roughly 4:00am–10:00pm for general visiting patterns) with religious life continuing around the clock — verify locally. Langar operates 24 hours.",
-      "tickets": "No admission ticket. Donations are voluntary. Ignore anyone selling “VIP Golden Temple entry.”",
+      "intro": "There is no ticket, no booking and no VIP queue: everyone enters free through the same gates, at any hour. The sequence is shoes and socks off, feet washed, head covered, then the marble parikrama around the sarovar. Anyone selling entry or queue-jumps is selling something that does not exist.",
+      "hours": "The complex is open 24 hours a day, every day, and the langar kitchen serves through the day and night. The inner sanctum follows a seasonal daily routine set by the SGPC: in the winter months (roughly mid-October to mid-February) doors open around 03:00, the Guru Granth Sahib is carried in during the morning Palki Sahib around 05:00, and the night Palki leaves around 21:45; summer times run about an hour earlier. Confirm the current month's routine with the SGPC before planning around a ceremony. Pre-dawn and after 21:00 are calmer and cooler than the midday queue.",
+      "tickets": "Entry is completely free for Indian and foreign visitors, with no ticket, camera fee or foreigner rate, and donations are voluntary. Head scarves at the entrances, the shoe counters (jora ghar) and the langar meal are also free. Book SGPC accommodation only through official SGPC channels - copycat booking sites have duped pilgrims.",
       "dress": "Modest clothing covering shoulders and knees. Head covering required for all genders inside the complex (scarves provided). Remove shoes; wash feet at the entrance pools/channels.",
       "duration": "2–3 hours for parikrama and sanctum queue; longer if you serve or eat in langar.",
       "access": "Marble parikrama can be slippery when wet; steps into the sanctum causeway. Wheelchairs: ask sevadars for assisted routes — crowds are the main obstacle. Shoe facility and head-cover stands at entrances.",
       "tips": [
-        "Carry your own light scarf; free covers exist but peak times run out of neat ones.",
-        "Use official shoe service; keep the token safe.",
-        "Early morning or evening light on the sarovar is calmer than midday heat.",
-        "Join langar with clean hands and follow seating directions — it is worshipful service, not a food court.",
-        "No cigarettes, e-cigs, alcohol, or intoxicants anywhere in the complex.",
-        "Store large luggage at your hotel; big bags complicate security.",
-        "From Amritsar Junction ~2 km by auto; airport ATQ ~13 km by prepaid taxi."
+        "Open 24 hours and free - no ticket, booking or VIP queue exists.",
+        "Head covering is mandatory for everyone; free scarves at entrances, caps and hats are not a substitute.",
+        "Shoes and socks off at the free jora ghar; wash feet in the entrance channel.",
+        "Eat at the Guru Ram Das Langar: free vegetarian meal, sit in rows on the floor, wash your plate after.",
+        "Sanctum routine is seasonal - winter doors about 03:00, morning Palki about 05:00, night Palki about 21:45.",
+        "No tobacco or alcohol anywhere in the complex; shoulders and knees covered."
       ],
       "entryType": "free",
       "ticketsUrl": "https://amritsar.nic.in/tourist-place/sri-harmandir-sahib/",
       "ticketsLabel": "District Amritsar — Sri Harmandir Sahib overview",
-      "ticketsNote": "Entry is free. Follow on-site sevadar guidance for queues, photography, and langar."
+      "ticketsNote": "Free entry 24 hours, no ticket or VIP queue; head cover mandatory, langar free."
     },
     "etiquette": {
       "intro": "Harmandir Sahib, the Golden Temple in Amritsar, is Sikhism's holiest gurdwara and open to people of every background — there is no entry fee and no religious test, but head covering, bare feet and humility are non-negotiable.",
@@ -765,17 +764,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach the Golden Temple.",
+      "intro": "The Golden Temple sits in Amritsar's old city at the end of the pedestrian Heritage Street; vehicles drop you short of the gates and you walk the last stretch.",
       "paragraphs": [
-        "Amritsar Junction railway station is about 2 km away — autos and cycle-rickshaws cover the short hop. The main bus stand is similarly close. Walk the last stretch if traffic clogs the old lanes.",
-        "Sri Guru Ram Dass Jee International Airport (ATQ) is roughly 13 km out; use prepaid taxis or app cabs to the temple perimeter, then walk in through security.",
-        "Once inside the pedestrianised approaches, follow signs to shoe desks and head-cover stands before you reach the marble parikrama. At night the illuminated sanctum is a different visit — still free, still disciplined."
+        "Amritsar Junction railway station is about 2 km away, a 10-15 minute auto or e-rickshaw ride or a 20-30 minute walk; the SGPC has run a free shuttle between the station and the temple, so ask at the station before paying. The inter-state bus stand is about 1.7 km away by district administration figures.",
+        "Sri Guru Ram Dass Jee International Airport (ATQ) at Raja Sansi is roughly 11-13 km away depending on route and source, 25-40 minutes by prepaid taxi or app cab in normal traffic, longer on festival evenings. There is no airport train. Cars cannot reach the main entrance through the pedestrian heritage zone, so expect a drop near Heritage Street or Saragarhi parking and a short walk.",
+        "Staying within walking distance of Heritage Street makes the pre-dawn visit easy and avoids negotiating autos at 4 a.m. The Wagah border ceremony is a separate half-day trip west of the city and its timing shifts, so confirm it the week you travel rather than bolting it onto a temple morning."
       ],
       "bullets": [
-        "Rail: Amritsar Junction → auto (~2 km)",
-        "Air: ATQ → taxi (~13 km)",
-        "Last metres on foot through security",
-        "Keep evenings free if you want langar + illuminated sarovar"
+        "Amritsar Junction about 2 km: auto/e-rickshaw 10-15 min, ask about the free SGPC shuttle",
+        "Airport (ATQ) roughly 11-13 km, taxi/app cab 25-40 min, no airport train",
+        "Pedestrian last stretch via Heritage Street - cars stop short of the gates",
+        "Open 24 hours, free; head cover mandatory, free scarves at entrances"
       ]
     },
     "bestTime": {
@@ -3390,7 +3389,7 @@
     "religionSlugs": [
       "bahai"
     ],
-    "summary": "Delhi’s Baháʼí House of Worship — lotus-form marble, free entry, silent prayer hall open to all, closed Mondays.",
+    "summary": "Delhi's Lotus Temple is the Bahai House of Worship in Kalkaji, 27 white marble petals open to every faith for silent prayer. Entry is free, it is closed on Mondays, and published closing times conflict, so arrive by 5 p.m.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Bahai_Lotus_Temple_in_Delhi.jpg/1920px-Bahai_Lotus_Temple_in_Delhi.jpg",
     "heroCredit": "Jorge Láscar / Wikimedia Commons (CC BY 2.0)",
     "featured": true,
@@ -3422,25 +3421,24 @@
       ]
     },
     "visit": {
-      "intro": "No ticket. Bring modest clothing, small bags only, and patience on Sundays.",
-      "hours": "Tuesday–Sunday 8:30am–5:00pm; closed Mondays (official). Prayer services commonly at 10:00, 12:00, 15:00, 17:00 — check on https://bahaihouseofworship.in/plan-a-visit/. Hall may close when overcrowded or in heavy rain.",
-      "tickets": "Free admission. No official ticket product. Ignore anyone selling Lotus Temple entry passes.",
+      "intro": "There is no ticket and no booking: you walk in free, leave shoes at the shoe room, and sit in silence in the prayer hall or wander the gardens and pools. Anyone selling Lotus Temple passes is selling something that does not exist. SanctaWay does not sell tickets.",
+      "hours": "Closed every Monday, without exception, for maintenance. Tuesday to Sunday, published hours conflict: the temple's own visitor page is listed in December 2026 sources as both 08:30-17:00 and 08:30-18:00, Delhi Tourism lists 09:00-17:30, and older seasonal listings give 09:00-19:00 in summer (April-September) and 09:00-17:30 in winter. The safe plan is to arrive by 17:00 at the latest, earlier on Sundays and public holidays when the hall can pause entry if full or in heavy rain. Short prayer services with readings from several faiths are typically held at 10:00, 12:00, 15:00 and 17:00, lasting about 10-15 minutes.",
+      "tickets": "Entry is free for everyone, Indian and foreign visitors alike, whatever their religion. There is no ticket, no reservation and no official pass, and the information centre in the gardens is also free. Donations are voluntary. Ignore touts outside offering entry passes, fast-track queues or compulsory guides.",
       "dress": "Clothing that covers shoulders and reaches the knees. Remove shoes before the prayer hall (shoe room provided). Avoid beachwear.",
       "duration": "1–2 hours including gardens and a prayer-service window if you time it.",
       "access": "Paths and pools around the temple; some steps. Wheelchairs available at the main gate on a first-come basis (official notice). Large baggage not allowed — travel light.",
       "tips": [
-        "Do not plan a Monday visit — the House of Worship is closed.",
-        "Metro: Kalkaji Mandir (Violet/Magenta interchange area) then ~500 m walk per official directions; or Okhla NSIC / related Magenta stops with a short walk — confirm the latest exit on a map app.",
-        "Arrive for a listed prayer service if you want the hall’s intended atmosphere.",
-        "Finish snacks before the gate — food/drinks are not allowed inside.",
-        "Photograph the exterior gardens; put the camera away in the prayer hall.",
-        "Sundays and holidays mean longer queues and possible temporary hall closures for capacity.",
-        "DDA parking opposite the main gate is noted on the official site when driving."
+        "Free entry, no ticket or booking - ignore anyone selling passes.",
+        "Closed every Monday; published closing times conflict (17:00-19:00 by source and season), so arrive by 17:00.",
+        "Prayer services typically 10:00, 12:00, 15:00 and 17:00; silence and no photography inside the hall.",
+        "Shoes off at the free shoe room; shoulders and knees covered.",
+        "Sundays and public holidays are busiest; weekday mornings are calmest.",
+        "Pair with Kalkaji Mandir next door or Nehru Place, not a rushed cross-city dash."
       ],
       "entryType": "free",
       "ticketsUrl": "https://bahaihouseofworship.in/plan-a-visit/",
       "ticketsLabel": "Baháʼí House of Worship Delhi — Plan a Visit",
-      "ticketsNote": "Free entry. Hours and prayer-service times per official site — verify before travel."
+      "ticketsNote": "Free entry for all, no ticket or booking; closed Mondays, arrive by 17:00 as closing listings conflict."
     },
     "etiquette": {
       "intro": "Delhi's Lotus Temple is the Baháʼí House of Worship, open to people of every background for silent prayer and meditation — silence inside the prayer hall is the rule, not a suggestion.",
@@ -3453,17 +3451,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach the Lotus Temple.",
+      "intro": "The Lotus Temple is in Bahapur, Kalkaji, in south Delhi, and the metro puts you a short flat walk from the gate.",
       "paragraphs": [
-        "From central New Delhi, the metro is the most predictable option. Official guidance describes riding to Kalkaji Mandir and walking about 500 m to the House of Worship in Bahapur, Kalkaji. Map apps also route via nearby Magenta Line stations with short walks — follow current exit signs because interchange patterns change with works.",
-        "From Indira Gandhi International Airport, expect roughly 45 minutes by prepaid taxi depending on traffic, or metro combinations toward South Delhi. From New Delhi Railway Station, taxis/autos take on the order of 40 minutes in moderate traffic for the ~15 km trip.",
-        "Autos and ride-hails can drop at the main gate area; confirm “Lotus Temple / Baháʼí House of Worship, Kalkaji” to avoid the wrong Kalkaji temple. Use the marked pedestrian entrance and security flow."
+        "Nearest metro is Kalkaji Mandir, the Violet Line and Magenta Line interchange, about 400-500 metres from the temple gate - a 5-10 minute walk. Listings disagree on whether Gate 1 or Gate 2 is the signed Lotus Temple exit, so follow the station signs on the day. Okhla NSIC (Magenta, about 0.6 km) and Nehru Place (Violet, about 0.7 km) are walkable backups.",
+        "By road, tell the driver 'Lotus Temple, Bahai House of Worship, Kalkaji' in full, because Kalkaji Mandir, the Hindu temple beside it, is a different destination with a similar name. App cabs and autos drop at the gate; there is no need to pre-book a tour just to enter a free temple.",
+        "Combine it with south Delhi rather than Old Delhi: Kalkaji Mandir is next door, Nehru Place is one metro stop away, and Humayun's Tomb and Nizamuddin are a short ride north. Allow 1-2 hours including the gardens, and do not schedule it on a Monday."
       ],
       "bullets": [
-        "Best: Metro to Kalkaji Mandir → short walk",
-        "Airport/station: prepaid taxi or metro+walk",
-        "Closed Mondays — do not waste a transfer",
-        "Carry a small bag only"
+        "Kalkaji Mandir metro (Violet + Magenta), about 400-500 m, 5-10 min walk",
+        "Follow station signs - listings disagree on Gate 1 vs Gate 2",
+        "Say 'Lotus Temple, Bahai House of Worship, Kalkaji' to drivers",
+        "Closed Mondays; free entry, arrive by 17:00"
       ]
     },
     "bestTime": {
