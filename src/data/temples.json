@@ -1183,20 +1183,21 @@
       ]
     },
     "visit": {
-      "intro": "Pay for the tourist gallery route; worship access is separate. Plan around prayer clocks.",
-      "hours": "Visitor hours commonly cluster from morning (often ~09:00; some summer listings earlier) into evening (often ~19:30), with ticket desks closing earlier — and Friday midday tourist closures. Always check on the day via official mosque/museum notices and Diyanet prayer times.",
-      "tickets": "Foreign visitor gallery tickets commonly €25 at official booths; under-8 free with adult + ID in published FAQs. Museum Pass İstanbul usually not accepted for this visitor area. Prefer official booths or clearly authorised channels — avoid random square hawkers. A separate History & Experience Museum nearby is a different ticket.",
+      "intro": "Foreign visitors do not walk the prayer floor: since 15 January 2024 you pay 25 euros for a separate upper-gallery route while worshippers use the ground floor free. The gallery opens daily to 19:30, ticket sales end 19:00, and it closes Friday lunchtime for congregational prayer. SanctaWay does not sell tickets.",
+      "hours": "Visitor gallery open daily with no weekly closing day: 09:00-19:30 in winter (1 October-1 April) and listed as 08:00-19:30 in summer (1 April-1 October) on the Istanbul museums portal (muze.gen.tr, updated November 2026), though the same portal text elsewhere gives 09:00 year-round - treat the 08:00 summer start as likely, not certain, and check on the day. Ticket office closes 19:00. On Fridays the visiting area closes about 12:00-14:00 for Friday prayer (some listings say reopening nearer 14:30), so finish before 11:30 or go after 14:30. Restoration scaffolding has been present inside and out since 2025 - expect screens around parts of the dome.",
+      "tickets": "Foreign visitors 25 euros for the upper-gallery route (December 2026, unchanged since January 2024), charged in Turkish lira at the booth rate - roughly 1,375-1,390 lira in early December 2026, so the lira figure moves with the exchange rate. Children under 8 enter free with an adult showing ID. The Museum Pass Istanbul is not valid here. Buy at the foreign-visitors booth opposite the Fountain of Ahmed III by Topkapi Imperial Gate, or online from the authorised DEM Museums seller; sites calling themselves official Hagia Sophia tickets are resellers. A roughly 50-euro combo adds the separate Hagia Sophia History and Experience Museum - ask clearly for the 25-euro gallery-only ticket if that is all you want. Entry to pray is free and separate; do not use the worshipper entrance as a tourist shortcut.",
       "dress": "Shoulders and knees covered; women: headscarf in mosque areas. Loan covers may be available (sometimes for a fee). Gallery visitors typically keep shoes on on that route — follow staff if prayer-carpet zones differ.",
       "duration": "45–90 minutes for the gallery visit, plus security queue time.",
       "access": "Ramps and stairs to upper galleries; official notices flag limited suitability for visitors with walking difficulties. No large bags; facilities on the visitor route can be minimal — use square amenities before entry.",
       "tips": [
-        "Take the T1 tram to Sultanahmet; walk to the signed tourist/ticket approach.",
-        "Avoid starting a gallery queue just before Friday noon prayer.",
-        "Bring your own scarf; dress-check delays are common.",
-        "Do not confuse gallery tickets with Blue Mosque entry (free) or the separate experience museum.",
-        "Check Diyanet Istanbul prayer times the morning of your visit.",
-        "If galleries pause, switch to the Hippodrome or Basilica Cistern plan B.",
-        "Confirm € price and card/cash rules at the booth — rates can be posted in EUR settled in TRY."
+        "Foreign visitors: 25 euros, upper gallery only - the ground floor is the prayer hall.",
+        "Under-8s free with an adult and ID; Museum Pass Istanbul not valid.",
+        "Daily to 19:30, tickets to 19:00; winter opening 09:00, summer listed 08:00 (conflicting listings).",
+        "Friday visiting area closes about 12:00-14:00/14:30 - plan around it, not through it.",
+        "Buy at the booth opposite the Fountain of Ahmed III or authorised DEM Museums; avoid lookalike official sites.",
+        "Ask for gallery-only if staff push the roughly 50-euro experience-museum combo.",
+        "Shoulders and knees covered, headscarf for women; bring your own scarf to skip dress-check delays.",
+        "T1 tram to Sultanahmet, then a few minutes walk to the signed visitor approach."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://muze.gen.tr/muze-detay/ayasofya",
@@ -1214,17 +1215,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Hagia Sophia.",
+      "intro": "T1 tram to Sultanahmet is the practical route: the visitor booth and gallery entrance sit by Ayasofya Square opposite the Fountain of Ahmed III, a few minutes from the stop - follow visitor signage, not the worshipper doors.",
       "paragraphs": [
-        "Ride the T1 Bağcılar–Kabataş tram to Sultanahmet. The mosque and ticket approaches sit on Ayasofya Meydanı a few minutes’ walk from the stop — follow signs and staff for the visitor entrance rather than worshipper doors.",
-        "From Eminönü ferries, walk uphill or continue one tram stop. From Taksim, use the funicular to Kabataş then T1. Taxis can drop on peripheral streets; tram+walk is usually faster in Old City traffic.",
-        "Combine with the Blue Mosque only with flexible timing — when one pauses for prayer, visit the other or the Hippodrome instead of standing still in a hardening queue."
+        "Ride the T1 Bagcilar-Kabatas tram to Sultanahmet. From the stop it is a short walk to Ayasofya Square; the foreign-visitor ticket booth is opposite the Fountain of Ahmed III, next to the Imperial Gate of Topkapi Palace, and the gallery entrance is signed separately from the prayer entrances. Arriving near opening (09:00 winter) beats the tour-group queues that build by mid-morning.",
+        "From Eminonu ferries, walk uphill through Gulhane or take the T1 two stops; from Taksim, take the funicular to Kabatas then the T1. Sultanahmet traffic makes taxis slow and drop-offs peripheral - tram plus walk is usually faster and predictable.",
+        "Pair Hagia Sophia flexibly with the Blue Mosque across the square (free, but also closed to visitors around prayers, especially Friday) and the Basilica Cistern or Hippodrome as a plan B if the gallery pauses. On a Friday, do the other sights over the 12:00-14:30 prayer closure instead of queueing through it."
       ],
       "bullets": [
-        "Best: T1 → Sultanahmet → short walk",
-        "Ticket booths near the tourist approach — confirm signage",
-        "Wear removable layers for dress code",
-        "Keep a Sultanahmet plan B for prayer pauses"
+        "T1 tram to Sultanahmet, few minutes walk to visitor booth",
+        "Booth opposite Fountain of Ahmed III by Topkapi Imperial Gate",
+        "From Taksim: funicular to Kabatas, then T1",
+        "Friday plan B over 12:00-14:30: Blue Mosque area, Cistern, Hippodrome"
       ]
     },
     "bestTime": {
@@ -2866,20 +2867,20 @@
       ]
     },
     "visit": {
-      "intro": "Working shrine first. Budget fitness, footwear, and crowd timing. Confirm prayer hours and conduct rules on official path pages.",
-      "hours": "Prayer (ご祈祷 / gokito): generally 08:30–16:30; reception until about 16:00; year-round for prayer (New Year / festival days may differ). Shrine office phone (奉賽課): 09:00–16:00. Paths can be dark after nightfall; carry a light if staying late. Verify inari.jp/grace/gokito/ and on-site signage.",
-      "tickets": "Official visitor pages do not state an entrance / 拝観料 fee and list no general admission ticket. Omamori, ema, goshuin, and private prayer (gokito) are paid separately per the shrine’s 初穂料 tariff. Do not attribute a free-entry line to those official pages; ignore anyone selling “entry tickets” outside the station. Prefer inari.jp/en/access/, /en/request/, and /grace/gokito/ over third-party resellers.",
+      "intro": "Fushimi Inari Taisha is free and the grounds and Mount Inari trails never close - there is no ticket to buy and no gate that shuts. The catch is crowds and steps: come before 07:00 for quiet torii tunnels, and allow 2-3 hours if you want the full 4 km loop to the 233 m summit. SanctaWay does not sell tickets.",
+      "hours": "Grounds, torii tunnels and mountain trails are open 24 hours every day with no closing day (Kyoto City tourism listing, checked December 2026); the lower paths are lit at night, but above the Yotsutsuji viewpoint the trail is unlit - carry a torch and do not start the summit loop after dark. Counters keep office hours: amulet/omamori counter about 08:00-18:00, formal prayer (gokito) 08:30-16:30 with reception until about 16:00, shrine office 09:00-16:00. From 1 November 2026 kagura offerings run 09:00-16:00 (08:00-16:00 on the 1st of each month, reception to 15:30) until further notice.",
+      "tickets": "No entrance fee and no admission ticket for the shrine, the Senbon torii or the trails - Kyoto Prefecture tourism lists the fee as free and the shrine lists no general admission charge. Ignore anyone selling entry tickets near the station. You pay only for what you choose: omamori amulets, ema plaques, goshuin stamps and private prayer (gokito), each at the shrine tariff. Shrine car parks prioritise worshippers, fill early and close 30 December-6 January - come by train.",
       "dress": "Modest, hike-ready clothing. Covered shoulders are respectful at prayer halls; train or trail shoes with grip beat sandals on rooty paths. Bring rain layers — Kyoto weather turns quickly.",
-      "duration": "45–90 minutes for lower gates; 2–3 hours including Yotsutsuji; half day for a full summit circuit with rests.",
+      "duration": "30-45 minutes for the main shrine and Senbon torii tunnels; about 1.5 hours return to the Yotsutsuji viewpoint (30-50 minutes up) for the Kyoto view; 2-3 hours for the full roughly 4 km summit loop to Ichinomine (233 m), mostly stone steps.",
       "access": "Stone steps and dirt mountain paths; handrails only in places. Not a flat shrine courtyard after the first torii tunnels. Limited accessibility for wheelchairs beyond the lowest precinct — ask staff about the flattest viewing options near the main shrine.",
       "tips": [
-        "JR Nara Line local: Kyoto → Inari Station (2 stations / ≈5 min); shrine is right next to the station (inari.jp/en/access/).",
-        "Keihan Main Line: Fushimi-Inari Station; about 5 minutes’ walk east to the shrine (inari.jp/en/access/).",
-        "Taxis from central Kyoto are often quoted about ¥2,000–3,000 in tertiary guides — not published on inari.jp; confirm on the day.",
-        "Start by 7:00am if you want quieter torii photos.",
-        "Carry water; vending exists at some junctions (e.g. near Yotsutsuji) but do not rely on it higher up.",
-        "Do not block narrow paths for long photo shoots — keep moving so worshippers can pass (prohibited act).",
-        "Read the full prohibited-acts list on inari.jp/en/request/ before you go."
+        "Free and open 24 hours - no ticket, no closing gate, no booking.",
+        "Before 07:00 or after about 16:00 for emptier torii tunnels; 10:00-15:00 is peak, worst at weekends.",
+        "Yotsutsuji viewpoint is the sweet spot: 30-50 min up, city view, crowds thin beyond it.",
+        "Full summit loop is about 4 km / 2-3 hours of steps - proper shoes and water, not sandals.",
+        "JR Nara Line local from Kyoto Station: 2 stops, about 5 minutes, 150 yen to Inari Station, shrine opposite the exit.",
+        "Rapid trains skip Inari Station - board a local and check the stopping pattern.",
+        "Amulet counter about 08:00-18:00 and gokito prayer 08:30-16:30, even though the grounds never close."
       ],
       "entryType": "verify",
       "ticketsUrl": "https://inari.jp/en/access/",
@@ -2897,17 +2898,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Fushimi Inari Taisha (official access: inari.jp/en/access/).",
+      "intro": "JR Inari Station is directly opposite the shrine entrance - two local stops and about 5 minutes from Kyoto Station. Keihan Fushimi-Inari is the alternative from Gion or Osaka, about 5 minutes on foot.",
       "paragraphs": [
-        "From Kyoto Station, take a JR Nara Line local train two stops (≈5 minutes) to Inari Station. The shrine is right next to the station — follow shrine signs. Rapid/express trains may skip Inari; confirm the local stopping pattern on the platform screens.",
-        "From central east-bank hotels, the Keihan Main Line to Fushimi-Inari Station is often convenient, then about 5 minutes’ walk east to the shrine. City buses also serve the area; expect a several-minute walk from the stop.",
-        "Car parks near the shrine prioritise worshippers and fill quickly on weekends. Public transport is the practical default for tourists. Tertiary visitor guides often quote about ¥2,000–3,000 by taxi from central Kyoto — that range is not published on inari.jp; treat it as approximate and confirm on the day."
+        "From Kyoto Station take a JR Nara Line local train two stops (about 5 minutes, 150 yen in December 2026) to Inari Station; the first torii stands across the road from the exit. Rapid and express services skip Inari, so check the platform board for a local stopping pattern before boarding.",
+        "From Gion, Kawaramachi or Osaka, the Keihan Main Line stops at Fushimi-Inari Station, about 5 minutes on foot east through the shopping street. City bus Minami 5 stops at Inari Taisha-mae, about 7 minutes on foot. Both rail options take IC cards such as ICOCA or Suica.",
+        "Do not drive if you can avoid it: the shrine asks visitors to use public transport, its car parks are kept mainly for worshippers and fill early at weekends, and they close from 30 December to 6 January for New Year crowds. Early-morning visits are easy by train - the grounds never close even before the amulet counter opens at about 08:00."
       ],
       "bullets": [
-        "JR Kyoto → Inari (local Nara Line), shrine next to station",
-        "Keihan Fushimi-Inari Station → ~5 min walk east",
-        "Avoid driving on peak weekends",
-        "Return trains toward Kyoto are frequent — still leave buffer after a long hike"
+        "JR Nara Line local Kyoto-Inari: 2 stops, about 5 min, 150 yen",
+        "Keihan Fushimi-Inari Station: about 5 min walk east",
+        "Bus Minami 5 to Inari Taisha-mae: about 7 min walk",
+        "Avoid driving; car parks close 30 Dec-6 Jan"
       ]
     },
     "bestTime": {
