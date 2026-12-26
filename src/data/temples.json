@@ -2979,19 +2979,20 @@
       ]
     },
     "visit": {
-      "intro": "Free to enter when open to visitors. Plan around prayer times, not a ticket slot.",
-      "hours": "Generally open to visitors daily from about 08:30, often until ~17:00 in cooler months and ~19:00 in warmer months, with last entry earlier — but visitor access suspends from roughly 30 minutes before congregational prayers until shortly after (commonly cited pattern). Fridays: tourist visits typically begin mid-afternoon after Friday prayer. Confirm the day’s Istanbul prayer times via Diyanet and on-site boards before you queue.",
-      "tickets": "Free. Donations for maintenance may be welcomed at exits but are voluntary. Do not pay street sellers for “mosque tickets.” Guided walking tours that include the mosque are optional and separate from entry.",
-      "dress": "Shoulders and knees covered for all. Women: headscarf required inside. Remove shoes before carpets. Avoid beachwear, shorts above the knee, and sleeveless tops. Loan clothing is usually offered if needed.",
-      "duration": "30–60 minutes including security/queue on ordinary days; longer in peak season lines.",
-      "access": "Security screening at visitor entrance. No pushchairs in many periods. Floors are carpeted after shoe removal — socks help. Steps at thresholds; ask staff for the most level visitor route if mobility is limited.",
+      "intro": "The Blue Mosque (Sultanahmet Camii) is a working mosque and visitor entry is free - there is no ticket to buy and no priority line to sell. What decides your visit is the prayer timetable: doors close to visitors around the noon and afternoon prayers, and on Fridays visitors are admitted only from 14:30. SanctaWay does not sell tickets.",
+      "hours": "Visitor hours (mosque association guide, checked December 2026): 08:30-19:00 from 1 April to 30 September and 08:30-17:00 from 1 October to 31 March, last entry 30 minutes before closing. Within those hours visits pause for the noon (ogle) and afternoon (ikindi) prayers - the visitor entrance shuts 30 minutes before the call to prayer and reopens about 15 minutes after the prayer ends, roughly an hour each time. On Fridays there is no visitor entry before 14:30, after the congregational prayer and cleaning; in winter that leaves a short afternoon window before the ikindi pause. Prayer times move daily, so check Istanbul times on the Diyanet calendar the morning you go - in December the entrance sign typically shows three windows, roughly 08:30-12:00, 13:45-15:00 and a final late-afternoon window.",
+      "tickets": "Free, with no ticket, booking or timed slot. Donations toward upkeep are voluntary. Anyone selling 'Blue Mosque tickets' is selling a guided tour or a bundle built around free entry - compare it against simply walking in between prayers. Hagia Sophia across the square is the paid neighbour (25 euros for the foreign-visitor gallery in December 2026); do not confuse the two entrances or queues.",
+      "dress": "Dress rules apply from the courtyard, not just at the carpet: shoulders and knees covered for everyone, hair covered for women, nothing tight or see-through, shoes removed before the carpet (carry them in the bag provided). If you arrive underdressed, the cabin at the visitor entrance lends coverings free - return them on the way out. Thick socks help on cold marble in winter. Strollers are not allowed inside; bring a baby carrier.",
+      "duration": "30-45 minutes inside on an ordinary day, about an hour including the courtyard and Hippodrome. Arrive at the 08:30 opening for the calmest visit; mid-morning tour groups build the longest queues.",
+      "access": "Security screening at the signed visitor entrance - use it, not the worshipper doors. Thresholds and steps at the entrances; ask staff for the most level visitor route if mobility is limited. No flash photography and no photographing people at prayer.",
       "tips": [
-        "Check Diyanet Istanbul prayer times the morning of your visit: https://namazvakitleri.diyanet.gov.tr/",
-        "Arrive right at opening or between prayer windows; avoid starting a queue 20 minutes before the next prayer.",
-        "Bring a light scarf and wear socks you do not mind showing.",
-        "No flash photography; do not photograph people at prayer.",
-        "Combine with Hagia Sophia flexibly — one may be mid-prayer when you finish the other.",
-        "Official visitor orientation: https://bluemosque.tr/visit/"
+        "Free entry, no ticket - never pay for mosque admission.",
+        "08:30-17:00 Oct-Mar, 08:30-19:00 Apr-Sep, last entry 30 min before close.",
+        "Closed to visitors around noon and afternoon prayers; entry stops 30 min before the call.",
+        "Fridays: visitors only from 14:30 - in winter the window is short.",
+        "Shoulders and knees covered, women cover hair, from the courtyard onwards; free loan coverings at the gate.",
+        "Calmest at 08:30 opening; pair with Hagia Sophia (paid, 25 euros) across the square.",
+        "T1 tram to Sultanahmet, then a few minutes walk."
       ],
       "entryType": "free",
       "ticketsUrl": "https://bluemosque.tr/visit/",
@@ -3007,17 +3008,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach the Blue Mosque in Sultanahmet.",
+      "intro": "The T1 tram to Sultanahmet stop is the simplest route - the Blue Mosque and Hagia Sophia face each other across the square, a few minutes walk from the platform.",
       "paragraphs": [
-        "Ride the T1 Bağcılar–Kabataş tram to Sultanahmet stop. From the tram, the Blue Mosque and Hagia Sophia are a few minutes’ walk across the historic square. This is the simplest approach for most visitors staying on the European side.",
-        "From the ferry terminals at Eminönü, it is an uphill walk of about 15–20 minutes or one tram stop onward. Taxis can drop on peripheral streets, but tram + walk avoids Old City congestion. If you are coming from Taksim, take the funicular to Kabataş then the T1 tram toward Sultanahmet.",
-        "Once in the square, look for signed visitor entrances on the mosque’s tourist side rather than following worshippers into prayer doors at the wrong time."
+        "Ride the T1 Bagcilar-Kabatas tram to Sultanahmet. From Taksim, take the funicular to Kabatas then the T1 toward Bagcilar; from Eminonu ferry terminal it is one tram stop or a 15-20 minute uphill walk. Taxis drop on peripheral streets and Old City traffic is slow, so tram plus walk usually wins.",
+        "In the square, follow signs to the visitor entrance on the tourist side and check the day's prayer-pause windows on the board before joining the queue - arriving 15 minutes before a call to prayer means being turned away, because entry stops 30 minutes ahead. If a pause is imminent, do Hagia Sophia or the Hippodrome first and come back for the next window.",
+        "Sequence the square smartly: Blue Mosque at the 08:30 opening, then Hagia Sophia's paid gallery, or the reverse on a Friday when the mosque admits visitors only from 14:30. Leave buffer before any timed Basilica Cistern or Hagia Sophia entry, as prayer pauses shift by minutes every day."
       ],
       "bullets": [
-        "Best: T1 tram → Sultanahmet → short walk",
-        "From Eminönü: walk uphill or one tram stop",
-        "Wear shoes easy to remove / slip back on",
-        "Leave buffer if you have a timed Cistern or Hagia Sophia entry afterward"
+        "T1 tram to Sultanahmet, few minutes walk to visitor entrance",
+        "Check prayer-pause windows on the board before queueing",
+        "Fridays visitors from 14:30 only",
+        "Free loan coverings at the gate; shoes off before carpets"
       ]
     },
     "bestTime": {
@@ -7029,20 +7030,20 @@
       ]
     },
     "visit": {
-      "intro": "Active Zen temple; gate ticket; pavilion is exterior viewing only.",
-      "hours": "Commonly 09:00–17:00 daily year-round — verify shokoku-ji.jp EN access page. Hours may change for special exhibitions.",
-      "tickets": "Paid admission at the gate. Official: shokoku-ji.jp (EN kinkakuji). Cash and Omairi Pay commonly accepted for admission — check current JPY amount. No official skip-line e-commerce as main booking link; third-party products are tours/transport.",
-      "dress": "Comfortable clothes for outdoor garden walking. Quiet demeanour on the Zen path; no entering the pavilion.",
-      "duration": "45–90 minutes for the one-way circuit. Photo stops at the pond create queues — budget patience.",
-      "access": "Path is manageable to the pavilion viewpoint; stairs beyond require turning back for wheelchairs/strollers per temple FAQ. Wheelchairs lent on site when available. No luggage lockers.",
+      "intro": "Kinkaku-ji, the Golden Pavilion, is an active Rinzai Zen temple (Rokuon-ji) viewed from the garden path only - you never go inside the pavilion. Admission is 500 yen for adults at the gate, 9:00-17:00 every day of the year, with no booking and no online ticket. SanctaWay does not sell tickets.",
+      "hours": "9:00-17:00 every day of the year, no regular closing day and no seasonal hours (Shokoku-ji official access page, checked December 2026). Hours and fees can change for special exhibitions, so check shokoku-ji.jp for your date. The pavilion faces south across the Mirror Pond, so morning light is the classic view - arrive for the 9:00 opening before coach waves fill the one-way path.",
+      "tickets": "500 yen for adults including high school students, 300 yen for elementary and junior high school students, children below elementary age free (fees since 1 April 2023, unchanged in December 2026). No group discount. Pay at the admission reception on the day - cash, or card through the temple's Omairi Pay cashless service added 28 September 2026; amulets and goshuin stamps remain cash only. There is no advance, timed or skip-line ticket: third-party listings are tours or transport, not temple admission. Note the sister temple Ginkaku-ji doubled to 1,000 yen in April 2026 - Kinkaku-ji did not.",
+      "dress": "Comfortable clothes for outdoor garden walking and quiet behaviour on the Zen path. The route is one-way with no re-entry, so take your pond photos as you pass the viewpoints.",
+      "duration": "45-90 minutes for the one-way garden circuit. Photo stops at the Mirror Pond create queues at peak times; the pavilion viewpoint itself is reached within minutes of the gate.",
+      "access": "The path is wheelchair-accessible up to the pavilion viewpoint; beyond it there are stairs, so wheelchairs and strollers typically turn back there. Wheelchairs are lent on site when available. There are no luggage lockers - leave big bags at Kyoto Station. Temple parking exists (about 8:40-17:10) but fills early.",
       "tips": [
-        "Use shokoku-ji.jp only for official hours and admission info.",
-        "Arrive at 09:00 opening to thin coach waves.",
-        "Pavilion is exterior viewing only — no interior entry.",
-        "One-way garden; no re-entry for \"another angle.\"",
-        "Rain = umbrella crowds on narrow paths.",
-        "No lockers — leave big bags at the station.",
-        "Ryōan-ji / Ninnaji combos need transit math."
+        "500 yen adults / 300 yen school students, gate only, no booking.",
+        "9:00-17:00 every day; arrive at opening for morning light and thinner crowds.",
+        "Pavilion is exterior viewing only - no interior entry.",
+        "Cash or Omairi Pay card at admission; amulets and goshuin cash only.",
+        "One-way garden path, no re-entry; no lockers on site.",
+        "Combine with Ryoan-ji (about 20 min walk/bus) and Ninna-ji in northwest Kyoto.",
+        "City bus to Kinkakuji-michi or Kinkakuji-mae stops."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.shokoku-ji.jp/en/kinkakuji/access/",
@@ -7062,17 +7063,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Kinkaku-ji.",
+      "intro": "Kinkaku-ji sits in northwest Kyoto with no station at the door - city bus to Kinkakuji-michi or Kinkakuji-mae is the standard route, then a short walk to the gate.",
       "paragraphs": [
-        "Kyoto City Bus to Kinkakuji-michi or Kinkakuji-mae (routes commonly include 12, 59, 205, M1 — check current maps). From Kitaoji subway area, continue by bus or taxi.",
-        "From the bus stop it is a short walk to the gate. Expect queues at peak seasons before the ticket window.",
-        "Parking exists but fills early; public transport is usually kinder for visitors without a car."
+        "From Kyoto Station, city buses toward Kinkakuji-michi (commonly routes 101 and 205, about 40-50 minutes in traffic) are direct but slow at peak times; the subway to Kitaoji then a bus or short taxi ride is often steadier. From central Kyoto, routes 12 and 59 also serve the Kinkakuji-mae stop - check current route maps, as Kyoto bus numbers are revised periodically. The flat city-bus fare was 230 yen for adults in 2026.",
+        "From either stop it is a few minutes walk to the admission reception. There is no timed entry, so the only queue is the gate itself - arriving at the 9:00 opening keeps it short, while late morning brings coach groups to the narrow pond path.",
+        "Pair it with Ryoan-ji, about 20 minutes on foot or a short bus ride, and Ninna-ji further west for a northwest Kyoto half-day; Arashiyama is a further bus or taxi leg, not a stroll. Leave luggage at Kyoto Station - the temple has no lockers."
       ],
       "bullets": [
-        "City bus → Kinkakuji-michi / Kinkakuji-mae",
-        "Short walk to gate",
-        "Arrive at opening for thinner queues",
-        "No on-site lockers"
+        "City bus to Kinkakuji-michi / Kinkakuji-mae, short walk to gate",
+        "From Kyoto Station about 40-50 min by direct bus; Kitaoji subway + bus/taxi steadier",
+        "No timed entry - arrive 9:00 opening to beat coach waves",
+        "No lockers; combine with Ryoan-ji and Ninna-ji"
       ]
     },
     "bestTime": {
