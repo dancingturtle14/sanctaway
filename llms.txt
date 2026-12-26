@@ -87,7 +87,7 @@
 
 ## Specific visitor questions
 
-- [Wat Arun opening hours and tickets](https://sanctaway.com/temple/wat-arun/visit/): Bangkok — published hours and gate fees differ between official listings, so the guide shows both and says what to confirm on the day
+- [Wat Arun opening hours and tickets](https://sanctaway.com/temple/wat-arun/visit/): Bangkok - daily 08:00-18:00 and 200 baht foreign visitors per TAT (checked Dec 2026), older listings print 17:30/100 baht, pay cash at gate, no advance booking
 - [Wat Arun dress code and etiquette](https://sanctaway.com/temple/wat-arun/etiquette/): what to wear and how to behave at a working royal monastery
 - [How to get to Wat Arun](https://sanctaway.com/temple/wat-arun/getting-there/): Chao Phraya boats to Tha Tien and the cross-river ferry
 - [Sheikh Zayed Grand Mosque opening hours and visitor pass](https://sanctaway.com/temple/sheikh-zayed-grand-mosque/visit/): Abu Dhabi — visitor windows, Friday midday prayer pause, online access pass
@@ -303,3 +303,5 @@
 - [How to get to Todai-ji](https://sanctaway.com/temple/todai-ji/getting-there/): Kintetsu Nara Station then 20-30 min through Nara Park or loop bus, JR Nara longer
 - [Ginkaku-ji admission and opening hours](https://sanctaway.com/temple/ginkaku-ji/visit/): Kyoto Silver Pavilion - 1,000 yen adults since Apr 2026 (doubled), 09:00-16:30 Dec-Feb, 08:30-17:00 Mar-Nov, gardens only, separate from Kinkaku-ji
 - [How to get to Ginkaku-ji](https://sanctaway.com/temple/ginkaku-ji/getting-there/): City Bus Ginkakuji-michi/Ginkakuji-mae, Philosopher Path north end, bus 102/204 from Kinkaku-ji
+- [Istiqlal Mosque visiting hours and entry](https://sanctaway.com/temple/istiqlal-mosque/visit/): Jakarta - free entry, non-Muslim visitors outside prayer times to upper hallways/terraces, no single official tourist timetable, avoid Friday midday
+- [How to get to Istiqlal Mosque](https://sanctaway.com/temple/istiqlal-mosque/getting-there/): KRL to Juanda Station or TransJakarta Halte Juanda/Istiqlal, opposite Jakarta Cathedral
