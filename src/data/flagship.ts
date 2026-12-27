@@ -755,13 +755,13 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   'chi-lin': {
-    lastChecked: '14 December 2026',
+    lastChecked: '27 December 2026',
     factBox: [
       ['Founded', 'Nunnery 1934; Tang-style halls rebuilt 1990s; Nan Lian Garden opened 2006'],
-      ['Hours', 'Nunnery typically 9:00am–4:30pm; Nan Lian Garden typically 7:00am–9:00pm'],
-      ['Entry', 'Free; meals, tea and galleries separate'],
+      ['Hours', 'Nunnery halls daily 09:00-16:30; Lotus Pond Garden 07:00-19:00; Nan Lian Garden daily 07:00-21:00'],
+      ['Entry', 'Free, no ticket or booking; vegetarian restaurant/tea house separate'],
       ['Typical visit', '2–3 hours for nunnery plus garden loop'],
-      ['Getting there', 'MTR Diamond Hill, then follow signs to Chi Lin Drive'],
+      ['Getting there', 'Diamond Hill MTR Exit C2, ~5 minutes on foot; footbridge links garden and nunnery'],
     ],
     faqs: [
       ['What are Chi Lin Nunnery and Nan Lian Garden opening hours?', 'They differ: the nunnery commonly opens about 9:00am–4:30pm, while Nan Lian Garden often opens 7:00am–9:00pm. Verify current hours on the official Chi Lin and LCSD pages before you go.'],
@@ -774,11 +774,11 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   'man-mo': {
-    lastChecked: '14 December 2026',
+    lastChecked: '27 December 2026',
     factBox: [
       ['Founded', '1847; managed by Tung Wah since 1908'],
-      ['Hours', 'Typically 8:00am–6:00pm; lunar 1st/15th and festivals often 7:00am–6:00pm'],
-      ['Entry', 'Free admission'],
+      ['Hours', 'Daily 08:00-18:00; from 07:00 on lunar 1st/15th and festival days'],
+      ['Entry', 'Free admission, no ticket or booking; incense/donations optional'],
       ['Typical visit', '30–60 minutes including Hollywood Road'],
       ['Location', '124–126 Hollywood Road, Sheung Wan'],
     ],
@@ -797,7 +797,7 @@ export const flagship: Record<string, Flagship> = {
     factBox: [
       ['Founded', 'Late-Ming origins; renovated 1890; present main temple built 1994'],
       ['Hours', 'Typically 8:00am–6:00pm daily (Chinese Temples Committee)'],
-      ['Entry', 'Free admission'],
+      ['Entry', 'Free admission, no ticket or booking; incense/donations optional'],
       ['Typical visit', '45–90 minutes outside peak festival'],
       ['Getting there', 'MTR Che Kung Temple Station (Tuen Ma Line)'],
     ],
