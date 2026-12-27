@@ -954,20 +954,20 @@
       ]
     },
     "visit": {
-      "intro": "Monastery grounds are usually free; budget for cable-car tickets and optional podium/museum fees.",
-      "hours": "Buddha viewing is a daytime visit; cable-car hours vary with weather and season — always verify NP360 and monastery notices the morning you go. Arrive early enough to descend before evening transport thins.",
-      "tickets": "Ngong Ping 360: buy via https://webstore.np360.com.hk/en/ or official counters. Monastery entry typically free; some exhibitions/Buddha areas may charge — confirm on site.",
+      "intro": "Po Lin Monastery is open daily 09:00-18:00 and the Tian Tan Big Buddha daily 10:00-17:30, both including public holidays, per the monastery's official visitors page checked in December 2026. The monastery publishes no admission price for the grounds or the Buddha; what you pay for is getting up the mountain - the Ngong Ping 360 cable car is HK$295 return for an adult in a Standard Cabin, or New Lantao Bus 23 from Tung Chung is about HK$20.40. SanctaWay does not sell tickets.",
+      "hours": "Three clocks, not one: Po Lin Monastery 09:00-18:00 daily including public holidays; Tian Tan Big Buddha 10:00-17:30 daily including public holidays; vegetarian kitchen 11:30-16:30 - all on the monastery's official visitors page (plm.org.hk), checked December 2026. The binding constraint is the Buddha's 17:30 close, half an hour before the monastery. Ngong Ping 360 normally runs 10:00-18:00 on weekdays and 09:00-18:30 on weekends and public holidays, with special hours in festive periods (the operator listed 09:00-18:00 for 28-31 December 2026) and a scheduled maintenance closure on 12-15 January 2027 when the village stays open but the cable car does not run. Check np360.com.hk notices the morning you go; thunderstorms and strong winds suspend the service.",
+      "tickets": "The monastery publishes no admission price for the grounds, the Big Buddha or the halls in its base platform - treat any 'monastery entry ticket' sold to you as unofficial. The paid item is transport: Ngong Ping 360 Standard Cabin HK$295 adult return / HK$150 child aged 3-11, HK$205 / HK$100 single; Crystal Cabin (glass floor) HK$365 / HK$220 return; Crystal up + Standard down HK$330 / HK$185 - operator fares checked December 2026, bookable up to 14 days ahead on the official site only. New Lantao Bus 23 from Tung Chung is about HK$20.40 and is the backup when the cable car suspends or closes for maintenance. Vegetarian kitchen meals are paid on site; carry some cash HKD.",
       "dress": "Modest clothing in temple halls; remove shoes where posted. Layers for wind at Ngong Ping; grippy shoes for stairs.",
       "duration": "Half day including cable car and Buddha climb; full day if adding Tai O.",
       "access": "Many stairs to the Buddha. Cable car is not step-free end-to-end for all cabin types — check NP360 accessibility notes. Buses from Tung Chung are the contingency when winds stop the cable car.",
       "tips": [
-        "MTR to Tung Chung, then NP360 or bus to Ngong Ping.",
-        "Book cable-car slots on clear weekdays when possible.",
-        "Carry a light jacket — Ngong Ping is cooler and windier.",
-        "If Signal No. 3+ or severe weather threatens, check NP360 suspensions before you leave.",
-        "Climb the Buddha stairs slowly; use handrails.",
-        "Eat vegetarian near the monastery; card acceptance varies — carry some cash HKD.",
-        "Return transport: confirm last cable car / bus times before sunset photos."
+        "Plan around the Buddha's 17:30 close, not the monastery's 18:00 - the statue window is the shorter one.",
+        "Weekday cable car starts 10:00, weekends 09:00; the first cars up are the quietest.",
+        "Cable car closed for maintenance 12-15 January 2027 - take Bus 23 from Tung Chung those days.",
+        "Buy cable-car tickets only via np360.com.hk or official counters; ignore touts between Tung Chung MTR and the terminal.",
+        "268 steps to the Buddha platform - grippy shoes, water, and a layer for Ngong Ping wind.",
+        "Vegetarian kitchen serves 11:30-16:30; arrive before 15:00 to avoid the closing rush.",
+        "If Signal No. 3+ or thunderstorms threaten, check NP360 suspensions before leaving Tung Chung."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://webstore.np360.com.hk/en/",
@@ -987,17 +987,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Po Lin / Ngong Ping.",
+      "intro": "MTR to Tung Chung, then Ngong Ping 360 cable car (HK$295 adult return, about 25 minutes) or New Lantao Bus 23 (about HK$20.40) up to Ngong Ping plateau.",
       "paragraphs": [
-        "Take the MTR Tung Chung Line to Tung Chung Station. From there, follow signs to the Ngong Ping 360 cable-car terminal or to the bus terminus for New Lantao Bus routes up to Ngong Ping.",
-        "The cable car offers the scenic approach but suspends in high winds and storms — keep Octopus card / bus cash readiness. Travel time varies with queues; build buffer if you have a dinner reservation back in town.",
-        "Taxis from Tung Chung exist but cost more; self-drive parking at Ngong Ping is limited. Once on the plateau, walk between monastery, Buddha stair, and village shops on signed paths."
+        "Take the MTR Tung Chung Line to Tung Chung Station, Exit B, then follow signs about five minutes to the Ngong Ping 360 terminal, or to the bus terminus for New Lantao Bus 23 to Ngong Ping.",
+        "The cable car is the scenic approach - Standard Cabin HK$295 adult return, Crystal glass-floor HK$365, bookable up to 14 days ahead on np360.com.hk - but it suspends in thunderstorms and strong winds and closes for scheduled maintenance (12-15 January 2027). Bus 23, about HK$20.40, is the all-weather backup and the only public route on maintenance days.",
+        "Once on the plateau everything is on foot on signed paths: Ngong Ping Village, the 268 steps to the Tian Tan Buddha (10:00-17:30), and Po Lin Monastery opposite (09:00-18:00). Confirm the last cable car or bus down before sunset photos; evening transport thins quickly."
       ],
       "bullets": [
-        "MTR → Tung Chung → NP360 or bus",
-        "Official cable-car tickets only",
-        "Bus backup mandatory in your mental plan",
-        "Half-day minimum from Central Hong Kong"
+        "MTR Tung Chung Exit B, then NP360 or Bus 23",
+        "Cable car HK$295 adult return; bus about HK$20.40",
+        "Buddha closes 17:30, monastery 18:00",
+        "Cable car maintenance closure 12-15 Jan 2027"
       ]
     },
     "bestTime": {
@@ -1973,20 +1973,19 @@
       ]
     },
     "visit": {
-      "intro": "Main grounds free. Optional halls charge separately — confirm current rates on the Sik Sik Yuen FAQ or at the temple.",
-      "hours": "Temple 7:30am–4:30pm daily per the Sik Sik Yuen FAQ; lunar 1st/15th often to 9:00pm. Taisui Yuenchen Hall and Good Wish Garden open 8:00am–4:30pm.",
-      "tickets": "Main temple free. Taisui Yuenchen Hall charges a separate fee (commonly HK$100; concessions exist) — confirm the current rate on the Sik Sik Yuen FAQ. Prayer/service fees may apply separately.",
+      "intro": "Sik Sik Yuen Wong Tai Sin Temple is free to enter and opens daily 07:30-16:30, extending to 21:00 on the 1st and 15th days of the lunar month, per the temple's official FAQ checked in December 2026. The only paid hall is the underground Taisui Yuenchen Hall at HK$100 (HK$50 for visitors aged 65+ and people with disabilities), open 08:00-16:30 like the free Good Wish Garden. SanctaWay does not sell tickets.",
+      "hours": "Main temple daily 07:30-16:30; on lunar 1st and 15th days the temple stays open to 21:00. Good Wish Garden, Taisui Yuenchen Hall and the General Office open 08:00-16:30. All figures from the Sik Sik Yuen official FAQ, checked December 2026. Lunar New Year and major festival arrangements override normal hours - check the official site before a festival visit, and note the garden and hall keep the 16:30 close even on late-opening lunar days unless the temple announces otherwise.",
+      "tickets": "Main temple and Good Wish Garden: free, no ticket and no booking - anyone selling general entry is not official. Taisui Yuenchen Hall: HK$100 per person, HK$50 for visitors aged 65 or over and people with disabilities, paid at the hall. A Taisui prayer-submission service is a separate HK$300 religious service, not admission. Fortune-teller interpretation in the arcade is a private paid service - agree the fee before you sit down. Donations are voluntary.",
       "dress": "Modest clothing in halls; comfortable courtyard shoes.",
       "duration": "1–2 hours for main grounds; longer with optional halls or queues.",
       "access": "Mostly level courtyards from MTR; some steps into halls. Contact temple for disability assistance needs.",
       "tips": [
-        "Exit B2 at Wong Tai Sin MTR — about a 3-minute walk.",
-        "Recheck hours before lunar new year and 1st/15th visits.",
-        "Follow posted kau chim and incense rules.",
-        "Optional hall tickets only via official channels/on-site.",
-        "Carry water; incense smoke can be strong.",
-        "Combine Chi Lin the same day if desired.",
-        "Confirm hours and any optional hall fee at the temple."
+        "Wong Tai Sin MTR Exit B2, about a 3-minute walk to the gate.",
+        "Weekday mid-morning is calmest; lunar 1st/15th and Lunar New Year are pilgrimage peaks.",
+        "Main grounds and Good Wish Garden are free - only Taisui Yuenchen Hall charges (HK$100).",
+        "Garden and hall close 16:30 even when the temple opens late on lunar days - do them first.",
+        "Follow kau chim and incense rules; carry water, incense smoke can be strong.",
+        "Chi Lin Nunnery is one MTR stop away at Diamond Hill - pair them the same morning."
       ],
       "entryType": "free",
       "ticketsUrl": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Wong+Tai+Sin+Temple",
@@ -2004,17 +2003,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Wong Tai Sin Temple.",
+      "intro": "MTR Kwun Tong Line to Wong Tai Sin Station, Exit B2, then about a three-minute walk to the temple gate - the simplest temple arrival in Hong Kong.",
       "paragraphs": [
-        "Take the MTR Kwun Tong Line to Wong Tai Sin Station, Exit B2, then walk about three minutes to the temple gate.",
-        "Buses and taxis also serve the district; rail is simplest for first-timers.",
-        "Inside, courtyards radiate from the main halls — Good Wish Garden and optional halls are signed."
+        "Take the MTR Kwun Tong Line to Wong Tai Sin Station and leave by Exit B2; the Sik Sik Yuen Wong Tai Sin Temple gate is about a three-minute walk. Buses and taxis serve the district, but rail is simplest and avoids festival traffic.",
+        "Inside, courtyards radiate from the main halls: Good Wish Garden and the underground Taisui Yuenchen Hall (HK$100, 08:00-16:30) are signed from the main court. The temple itself is open 07:30-16:30 daily, to 21:00 on lunar 1st and 15th days.",
+        "Pair it with Chi Lin Nunnery and Nan Lian Garden one stop away at Diamond Hill for a half-day Kowloon temple morning."
       ],
       "bullets": [
-        "MTR Wong Tai Sin Exit B2",
-        "Allow festival surge time",
-        "Optional halls = extra fee/time",
-        "Chi Lin as nearby pairing"
+        "MTR Wong Tai Sin Exit B2, 3-minute walk",
+        "Free entry 07:30-16:30; lunar 1st/15th to 21:00",
+        "Taisui Yuenchen Hall HK$100, 08:00-16:30",
+        "Chi Lin Nunnery one MTR stop away"
       ]
     },
     "bestTime": {
