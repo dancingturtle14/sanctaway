@@ -558,12 +558,13 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   'temple-of-heaven': {
-    lastChecked: '14 December 2026',
+    lastChecked: '27 December 2026',
     factBox: [
       ['Founded', 'Ming dynasty, early 15th century; Qing renovations'],
       ['UNESCO', 'Temple of Heaven: an Imperial Sacrificial Altar in Beijing, inscribed 1998'],
       ['Typical visit', '2–4 hours for the main ceremonial axis'],
-      ['Tickets', 'Official park platforms or on-site windows; combined ticket for inner sights'],
+      ['Hours', 'Park 06:00-22:00 Apr-Oct / 06:30-22:00 Nov-Mar; halls 08:00-18:00 / 08:00-17:00, closed Mondays'],
+      ['Tickets', 'Park CNY 15/10; combined with halls CNY 34/28 by season, official channels'],
       ['Good to know', 'Inner halls may close on Mondays except statutory holidays'],
     ],
     faqs: [
@@ -793,13 +794,13 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   'che-kung': {
-    lastChecked: '14 December 2026',
+    lastChecked: '27 December 2026',
     factBox: [
       ['Founded', 'Late-Ming origins; renovated 1890; present main temple built 1994'],
-      ['Hours', 'Typically 8:00am–6:00pm daily (Chinese Temples Committee)'],
+      ['Hours', 'Daily 08:00-18:00 (Chinese Temples Committee); festival days special arrangements'],
       ['Entry', 'Free admission, no ticket or booking; incense/donations optional'],
       ['Typical visit', '45–90 minutes outside peak festival'],
-      ['Getting there', 'MTR Che Kung Temple Station (Tuen Ma Line)'],
+      ['Getting there', 'Tuen Ma Line Che Kung Temple Station, short walk; or ~10 min from Tai Wai'],
     ],
     faqs: [
       ['What are Che Kung Temple opening hours?', 'Typically 8:00am–6:00pm daily per the Chinese Temples Committee listing — verify before festivals, when crowd arrangements change.'],
