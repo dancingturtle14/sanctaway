@@ -5326,20 +5326,19 @@
       ]
     },
     "visit": {
-      "intro": "Paid PDTRA tickets; long walk through Siq; marked trails only.",
-      "hours": "Seasonal site hours on visitpetra.jo (summer often earlier open). Last entry rules apply. Petra by Night and special trails are separate timed products when scheduled — verify.",
-      "tickets": "PDTRA PetraPass — petrapass.pdtra.gov.jo; info/fees on visitpetra.jo. Buy online or at Wadi Musa Visitor Center; passport/ID match; typically date-bound / non-transferable. Jordan Pass may include Petra — check inclusions.",
+      "intro": "Petra is open daily; from 2 October 2026 to 1 March 2027 the site and Wadi Musa Visitor Center open 06:30-17:00, per the Petra Development and Tourism Region Authority (PDTRA) hours checked December 2026. A one-day ticket is JOD 50 if you stay at least one night in Jordan, JOD 90 if you do not; children under 12 enter free in the daytime. SanctaWay does not sell tickets.",
+      "hours": "Daily. Winter 2 October 2026-1 March 2027: site and Visitor Center 06:30-17:00, Little Petra ticket desk 07:00-14:00. The last published summer season (2 March-1 October 2026) was 06:00-18:00 with Little Petra 07:00-16:00; summer 2027 hours were not yet dated when checked in December 2026. Ticket sales end 45 minutes before closing. Some older official pages still print undated hours (winter 06:00-16:00, Ramadan 06:30-17:30) - the dated PDTRA table above is the one to plan on, and weather, security or crowding can change access without notice.",
+      "tickets": "Foreign visitors staying at least one night in Jordan: JOD 50 one day, JOD 55 two consecutive days, JOD 60 three consecutive days. A visitor without a night in Jordan pays JOD 90 for one day. Children under 12 are free in the daytime; Arab nationals JOD 30, residents JOD 10 and Jordanian citizens JOD 1 (shuttle bus not included) are also listed. Buy at the Wadi Musa Visitor Center (cash in dinars or Visa, bring your passport) or online through the authority's Petra Pass portal, where processing fees can add to the base price. The Jordan Pass (JOD 70/75/80 for one/two/three Petra days) includes daytime Petra entry and may waive the visa fee if you stay at least two consecutive nights - check its rules before choosing. Petra by Night is a separate evening ticket (reported JOD 30, children under 10 free, Sunday-Thursday when scheduled), not included in a day ticket.",
       "dress": "Sun-protective, modest outdoor clothing and broken-in walking shoes. Layers for dawn cool and Basin heat. No climbing monuments in any outfit.",
       "duration": "Full day for Siq + Basin highlights; add hours for the Monastery climb. Multi-day tickets exist as official products when you need them — confirm on visitpetra.jo.",
       "access": "Walk from Visitor Center through Siq (horses/buggies optional and regulated — clarify at gate). Long distances, stairs, and sand/stone underfoot. Wet weather: flash-flood awareness. Mobility: read PDTRA guidance; this is a demanding landscape visit.",
       "tips": [
-        "Buy on PetraPass / visitpetra.jo or the official Visitor Center only.",
-        "Start at dawn for cooler Siq walking and softer Khazneh light.",
-        "Carry more water than you think; sun on the Basin is intense.",
-        "Stay on marked trails; never climb façades.",
-        "Horse/donkey/buggy: use regulated offers and agree terms clearly.",
-        "Petra by Night is a separate ticket when scheduled.",
-        "Jordan Pass: check whether your pass actually includes your Petra day count."
+        "Stay at least one night in Jordan or the one-day price jumps from JOD 50 to JOD 90.",
+        "Start at opening (06:30 in winter) for cooler Siq walking and softer Al-Khazneh light; ticket sales stop 45 minutes before closing.",
+        "Two or three consecutive days cost only JOD 5-10 more than one - worth it if you want the Monastery without rushing.",
+        "Carry more water than you think; sun on the Basin is intense and distances are long.",
+        "Stay on marked trails; never climb facades. Horse, donkey and buggy offers are regulated - agree terms clearly at the gate.",
+        "Check whether a Jordan Pass actually covers your Petra day count before skipping a standalone ticket."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://petrapass.pdtra.gov.jo/",
@@ -5357,17 +5356,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Petra.",
+      "intro": "Most visitors base in Wadi Musa, the town at Petra's entrance, and walk in through the Siq.",
       "paragraphs": [
-        "Fly into Amman or Aqaba, then continue by road to Wadi Musa, the modern town at Petra’s door. Most visitors overnight in Wadi Musa to start early.",
-        "From the Visitor Center, walk (or use regulated horse/buggy segments) through the Siq to Al-Khazneh. Clarify animal transport rules and prices at the gate.",
-        "Jordan Pass is an optional government bundle that may include Petra entry — confirm date rules and day-count inclusions before you skip buying a standalone PetraPass."
+        "Fly into Amman or Aqaba, then continue by road to Wadi Musa. Overnighting there is not just convenient: staying at least one night in Jordan is what qualifies you for the JOD 50 one-day ticket instead of the JOD 90 day-visit price, and it lets you enter at the 06:30 winter opening before day-trip crowds.",
+        "From the Visitor Center the route runs on foot through the Siq to Al-Khazneh and on into the Basin; regulated horse and buggy segments are optional and their terms should be clarified at the gate. Little Petra has its own ticket desk (07:00-14:00 in winter) and is a separate stop, not a shortcut into the main site for most visitors.",
+        "The Jordan Pass is an optional government bundle (JOD 70/75/80) that includes one to three Petra days; confirm its visa-waiver and day-count rules before relying on it instead of a Petra Pass ticket."
       ],
       "bullets": [
-        "Amman or Aqaba → road to Wadi Musa",
-        "Visitor Center → Siq walk (optional regulated horse/buggy)",
-        "Overnight Wadi Musa common for dawn starts",
-        "Jordan Pass optional — verify Petra inclusions"
+        "Amman or Aqaba, then road to Wadi Musa; overnight there for the JOD 50 rate and a dawn start",
+        "Visitor Center, then walk the Siq to Al-Khazneh (regulated horse/buggy optional)",
+        "Little Petra ticket desk 07:00-14:00 in winter, a separate stop",
+        "Jordan Pass JOD 70/75/80 includes Petra days - check inclusions"
       ]
     },
     "bestTime": {
@@ -5792,20 +5791,19 @@
       ]
     },
     "visit": {
-      "intro": "Paid timed TAP site ticket; museum separate; barriers only.",
-      "hours": "Seasonal archaeological-site hours from the Hellenic Ministry of Culture / TAP listings — check current on hhticket.gr. Timed entry slots required; last entry rules apply. Summer heat on marble is intense.",
-      "tickets": "Official Acropolis & Slopes e-tickets: hhticket.gr (Hellenic Heritage / TAP). Unified multi-site tickets exist — check inclusions. Acropolis Museum is separate: theacropolismuseum.gr / museum e-ticket channels. Ignore \"skip the line\" scalper ads — Ministry/TAP state no such official product.",
+      "intro": "The Acropolis opens at 08:00 daily and closes seasonally - 17:00 from 1 November to 31 March, 20:00 from 1 April to 31 August, stepping earlier through September and October. A standard adult ticket is EUR 30 all year (EUR 15 reduced) with a fixed date and one-hour entry slot, sold on Hellenic Heritage, the Greek Ministry of Culture's official store (tickets.hh.gr, formerly hhticket.gr), checked December 2026. The Acropolis Museum is a separate ticket. SanctaWay does not sell tickets.",
+      "hours": "Opens 08:00 every open day; only closing moves: 1 April-31 August 20:00, 1-15 September 19:30, 16-30 September 19:00, 1-15 October 18:30, 16-31 October 18:00, 1 November-31 March 17:00. Closed 1 January, 25 March, 1 May, Orthodox Easter Sunday, and 25-26 December. Sources checked in December 2026 disagree on last entry - 20 minutes before closing on some official summaries, 30 minutes on others - so treat 30 minutes as your deadline. In summer heat waves the ministry can close the hill through the middle of the day at short notice.",
+      "tickets": "EUR 30 standard, EUR 15 reduced, the same price all year, for a dated one-hour entry slot on tickets.hh.gr (Hellenic Heritage, run by ODAP for the Ministry of Culture; the older hhticket.gr address belongs to the same system). Children under 18 of any nationality and EU citizens aged 18-25 enter free with ID; EU citizens over 65 pay the EUR 15 reduced rate - check current eligibility on the platform when booking. No multi-site combined ticket was on sale on the official store when checked in December 2026, so older guides quoting a combined ticket or EUR 10/20 prices are out of date. The Acropolis Museum at the foot of the south slope sells its own separate timed ticket and is not included.",
       "dress": "Comfortable closed shoes with grip (marble is slippery when worn or wet). Sun hat and water in summer. Modest, practical clothing for an outdoor archaeological sanctuary.",
       "duration": "2–3 hours on the rock for highlights inside your timed window. Adding the Acropolis Museum usually needs a separate half-block of time — same-day both is ambitious.",
       "access": "Athens Metro (Acropoli / Monastiraki) plus uphill pedestrian approaches; allow security and slot buffer. Steep, uneven surfaces. Elevator access exists for eligible visitors on published terms — check current arrangements. Wet marble is hazardous.",
       "tips": [
-        "Book timed slots on hhticket.gr only — not third-party \"skip line\" sellers.",
-        "Arrive ~30 minutes before your slot for security.",
-        "Museum ticket is separate — do not assume site entry includes it.",
-        "Early morning slots beat summer heat on the marble.",
-        "Stay behind barriers; no climbing or entering restricted Parthenon zones.",
-        "Wear shoes with grip; marble is slippery when wet.",
-        "Same-day site + museum: plan time, not a sprint."
+        "Book the one-hour slot on tickets.hh.gr as soon as dates are fixed; do not rely on gate availability in summer.",
+        "Ignore 'skip the line' reseller ads - the official EUR 30 ticket already is the timed entry.",
+        "Bring ID or passport if anyone in your group claims free or reduced entry.",
+        "Earliest or latest slots are coolest; midday summer marble heat is intense and heat closures happen.",
+        "Wear closed shoes with grip - worn or wet marble is slippery - and stay behind barriers.",
+        "Budget the Acropolis Museum as its own half-block; it is not on the site ticket."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://hhticket.gr/",
@@ -5823,17 +5821,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach the Acropolis.",
+      "intro": "The Acropolis is reached on foot from central Athens metro stations; there is no vehicle access to the rock.",
       "paragraphs": [
-        "Ride Athens Metro to Acropoli or Monastiraki, then walk the signed pedestrian approaches uphill to the site entrances. Build time for security screening and your timed-slot window.",
-        "The Acropolis Museum sits on the southern slope as a separate ticketed building — you can visit it before or after the rock, but it is not included in the site ticket.",
-        "In peak season, book hhticket.gr slots ahead. Day-of walk-up availability is not something to rely on for a short Athens stay."
+        "Ride Athens Metro to Acropoli (south slope, by the Acropolis Museum) or Monastiraki, then walk the signed pedestrian approaches uphill to the entrances - the main entrance is on the west side, with a second entrance on the south slope at Dionysiou Areopagitou and Thrasyllou streets, often the calmer approach. Build in time for security screening inside your one-hour entry slot.",
+        "The Acropolis Museum sits on the southern slope as a separate ticketed building; visit it before or after the rock, but it is not included in the EUR 30 site ticket and needs its own timed booking.",
+        "In peak season book tickets.hh.gr slots well ahead; walk-up availability on the day is not something to rely on for a short Athens stay."
       ],
       "bullets": [
-        "Metro Acropoli / Monastiraki + uphill walk",
-        "Timed slot + security buffer required",
-        "Museum = separate southern-slope visit",
-        "Book hhticket.gr ahead in peak season"
+        "Metro Acropoli or Monastiraki, then uphill pedestrian approach",
+        "Main entrance west side; south-slope entrance at Dionysiou Areopagitou/Thrasyllou",
+        "Dated one-hour slot plus security buffer; last entry about 30 minutes before closing",
+        "Acropolis Museum is a separate ticket on the south slope"
       ]
     },
     "bestTime": {
