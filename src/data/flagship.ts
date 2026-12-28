@@ -174,13 +174,14 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   uluwatu: {
-    lastChecked: '13 December 2026',
+    lastChecked: '27 December 2026',
     factBox: [
       ['Setting', 'Limestone cliff about 70 metres above the Indian Ocean'],
       ['Hours', 'Daily 07:00–19:00 WITA on the temple visitor page'],
       ['Typical visit', 'About 1–2 hours; more with sunset or Kecak'],
       ['Dress', 'Sarong and sash provided with the temple ticket'],
-      ['Kecak', 'Separate ticket; performance 18:00–19:00 daily'],
+      ['Tickets', 'International IDR 60,000 adult / 40,000 child incl. sarong; older official tables differ'],
+      ['Kecak', 'Separate IDR 150,000 adult / 75,000 child 2-9; gate 16:00, show 18:00-19:00 daily'],
     ],
     faqs: [
       ['What are Uluwatu Temple opening hours?', 'The temple visitor page gives daily 07:00–19:00 WITA. A conflicting official tourism list prints 09:00–19:00, so confirm on the day.'],
@@ -438,12 +439,13 @@ export const flagship: Record<string, Flagship> = {
     ],
   },
   itsukushima: {
-    lastChecked: '13 December 2026',
+    lastChecked: '27 December 2026',
     factBox: [
       ['Role', 'Active seaside Shinto shrine on Miyajima'],
       ['UNESCO', 'Itsukushima Shinto Shrine, inscribed 1996'],
       ['Typical visit', '2–4 hours on Miyajima; longer with Mt Misen'],
-      ['Tickets', 'Shrine admission at the entrance; ferry separate'],
+      ['Hours', 'Daily from 06:30; closes 17:00 Dec, 17:30 Jan-Feb/Oct-Nov, 18:00 Mar-Oct 14'],
+      ['Tickets', 'Adults 300 yen at entrance; ferry 200 yen each way + 100 yen visitor tax separate'],
       ['Tides', 'High tide for the floating torii; low tide for the mudflat'],
     ],
     faqs: [
