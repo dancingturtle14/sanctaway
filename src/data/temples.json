@@ -4427,20 +4427,19 @@
       ]
     },
     "visit": {
-      "intro": "Ticketed shrine visit on Miyajima; ferry and Mt Misen are separate.",
-      "hours": "Shrine hours seasonal — verify itsukushimajinja.jp. Treasure Hall / Senjōkaku often shorter. Last entry follows on-site rules. Boardwalks may close in typhoon / high-wave conditions.",
-      "tickets": "Shrine admission (+ optional Treasure Hall combined) sold at the entrance. Official admission page: itsukushimajinja.jp. Ferry is separate (JR West / private operators). Mt Misen ropeway is a separate ticketed experience. check on the official admission page.",
+      "intro": "Itsukushima Shrine on Miyajima opens at 06:30 every day of the year and closes seasonally - 17:00 in December, 17:30 from 4 January to end-February and 15 October to 30 November, 18:00 from 1 March to 14 October, with longer New Year hours (1 January midnight-18:30, 2-3 January 06:30-18:30), per the shrine's admission page checked December 2026. Adult admission is 300 yen at the entrance; the ferry and the 100-yen Miyajima visitor tax are separate. SanctaWay does not sell tickets.",
+      "hours": "Daily from 06:30, no closure days. Closing: 17:00 in December; 17:30 from 4 January to the end of February and from 15 October to 30 November; 18:00 from 1 March to 14 October. New Year is longer: 1 January midnight-18:30, 2-3 January 06:30-18:30. The Treasure Hall opens 08:00-17:00 and Senjokaku (Hokoku Shrine) 08:30-16:30, so both close before the shrine in summer. Boardwalks may close in typhoon or high-wave conditions - check official notices before sailing.",
+      "tickets": "Shrine admission at the entrance: adults 300 yen, high school students 200 yen, elementary and junior high students 100 yen. A combined shrine plus Treasure Hall ticket is 500 yen for adults (Treasure Hall alone 300 yen), sold at the shrine entrance; Senjokaku is a separate 100 yen for adults. None of this includes getting to the island: the Miyajimaguchi ferry is 200 yen per adult one way (100 yen for children aged 6-11) with either JR West Miyajima Ferry or Miyajima Matsudai Kisen, and Hatsukaichi City's Miyajima visitor tax adds 100 yen per person per visit on entry, collected with the inbound ferry fare - rail-pass holders ride the JR ferry free but still pay the tax. The Mt Misen ropeway is another separate ticket.",
       "dress": "Comfortable walking shoes for shore paths and shrine boards. Modest, respectful clothing for an active shrine. Rain layer for Seto weather swings.",
       "duration": "1–2 hours for shrine + torii shore; 3–5 hours if you add ropeway / Mt Misen; full day if you linger for tide change.",
       "access": "Boardwalks over water; some steps. Tide and wave conditions affect shore access near the torii. Check official notices for closures. Ropeway has its own access rules.",
       "tips": [
-        "Check tide tables if you care about the floating torii photo.",
-        "Buy shrine admission at the official entrance — verify yen on itsukushimajinja.jp.",
-        "Purify at the temizuya; keep quiet in halls.",
-        "Never climb the torii or sacred fences.",
-        "Do not feed Miyajima’s deer.",
-        "Ferry and ropeway tickets are separate products.",
-        "Watch typhoon / high-wave closure notices before you sail."
+        "Check tide tables: high tide for the floating torii, low tide to walk the mudflat toward it.",
+        "December closing is 17:00 - the earliest of the year; summer gives you until 18:00.",
+        "Budget the separate pieces: 300 yen shrine + 200 yen ferry each way + 100 yen visitor tax.",
+        "Purify at the temizuya, keep quiet in the halls, never climb the great torii.",
+        "Do not feed Miyajima's deer.",
+        "Confirm the last ferry back before planning a sunset stay."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.itsukushimajinja.jp/",
@@ -4458,17 +4457,18 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Itsukushima Shrine.",
+      "intro": "JR Sanyo Line from Hiroshima Station to Miyajimaguchi (about 30 minutes), a 10-minute ferry to Miyajima, then a 10-15 minute shore walk to the shrine.",
       "paragraphs": [
-        "From Hiroshima, take JR to Miyajimaguchi Station, then the ferry to Miyajima. Walk roughly 10–15 minutes along the shore to the shrine. Direct boat services from Hiroshima also exist seasonally — confirm operators.",
-        "JR West ferry often packages with rail passes for eligible travellers; private ferries run alongside. Either way, shrine admission is still separate at the entrance.",
-        "On the island, expect pedestrian crowds near the torii shore. For Mt Misen, continue to the ropeway base — that ticket is not included with shrine admission."
+        "From Hiroshima Station take the JR Sanyo Line about 30 minutes to Miyajimaguchi Station (Hiroden's Miyajimaguchi is the tram alternative), walk to Miyajimaguchi pier and cross by ferry in about 10 minutes. Two operators run the crossing, JR West Miyajima Ferry and Miyajima Matsudai Kisen, both 200 yen per adult one way; Japan Rail Pass and JR-West passes cover the JR ferry only.",
+        "The 100-yen Miyajima visitor tax is charged on entering the island, added to the inbound ticket or deducted with the fare at IC-card gates - it applies even when the ferry itself is pass-covered, and preschool children are exempt. On the island it is a 10-15 minute walk along the shore from the pier to the shrine entrance; the shrine has no parking lot, so driving to the island is not the plan.",
+        "For Mt Misen, continue on foot to the ropeway base - a separate ticket and timetable, with its own inspection closures, so check it before building the day around the summit. Day-tripping from Hiroshima is standard, but check the last ferry back if you stay for the illuminated torii after dark."
       ],
       "bullets": [
-        "JR → Miyajimaguchi → ferry → walk to shrine",
-        "Ferry is not shrine ticket",
-        "Tide check for floating-torii photos",
-        "Day-trip from Hiroshima is standard"
+        "JR Hiroshima -> Miyajimaguchi ~30 min",
+        "Ferry ~10 min, 200 yen adult one way",
+        "Plus 100 yen Miyajima visitor tax on entry",
+        "Pier to shrine 10-15 min on foot",
+        "Ropeway and shrine admission separate"
       ]
     },
     "bestTime": {
