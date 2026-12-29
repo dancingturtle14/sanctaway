@@ -4993,25 +4993,25 @@
       ]
     },
     "visit": {
-      "intro": "Free nave; separate CMN tickets for towers/treasury; active cathedral rules.",
-      "hours": "Nave commonly open long daily hours (often cited ~08:30–19:30) — check on cathedrale-chartres.org. No tourist circulation in nave/transepts during Mass. Treasury and towers have shorter day windows.",
-      "tickets": "Cathedral entry free. Treasury / guided visits / towers via Centre des monuments nationaux billetterie (tickets.monuments-nationaux.fr) and site info at chartres-cathedrale.fr. Videoguides for groups of 10+ often required — verify.",
+      "intro": "Answer first: the nave is free every day 08:30-19:30 (last entry 19:15); only the treasury and tower/roof guided tours are ticketed, EUR 7 through the Centre des monuments nationaux. No tourist circulation during Mass.",
+      "hours": "Cathedral nave daily 08:30-19:30, last entry 19:15, free (cathedral site, checked Dec 2026); some July-August evenings to 22:00. No tourist circulation in nave/transepts during Mass. Treasury (CMN): 5 Sep-30 Apr 10:00-12:45 and 14:00-17:00, 2 May-4 Sep to 18:00, last entry one hour before closing; closed Sunday mornings, 1 Jan, 1 May, 25 May and 25 Dec, early close 16:00 on 24 and 31 Dec 2026. Labyrinth uncovered Fridays 10:30-16:45 from Lent to 1 Nov, except Good Friday.",
+      "tickets": "Nave free - ignore anyone selling cathedral entry. Treasury / guided tower-and-roof tours EUR 7 full price (CMN official page, Dec 2026; EUR 5.50 group / Chateaudun-ticket rate; free categories for under-18s and EU 18-25 per CMN rules), via tickets.monuments-nationaux.fr or on site. Crypt only on guided visits arranged through the cathedral.",
       "dress": "Modest, respectful clothing for an active pilgrimage cathedral. No suitcase tourism in the nave. Quiet near the altar and during prayer.",
       "duration": "1.5–3 hours for nave, glass, and exterior; add time if towers or treasury are open and ticketed separately.",
       "access": "Pedestrian historic centre. Bag checks are not always available — travel light. Crypt / tower access can change with weather and ceremonies.",
       "tips": [
-        "Verify nave hours and Mass times the day you go.",
-        "Nave is free — ignore third-party “cathedral entry” scalpers.",
-        "Book towers/treasury only on CMN / official channels when you want them.",
-        "Midweek morning for kinder glass light and quieter nave.",
-        "Respect the labyrinth when it is in use for prayer.",
-        "Travel light — suitcase tourism does not belong in the nave.",
-        "Train from Paris Montparnasse; walk the last ~10 minutes."
+        "Nave free daily 08:30-19:30, last entry 19:15 - no entry ticket exists.",
+        "Treasury/towers EUR 7 via CMN only; closed Sunday mornings.",
+        "No tourist circulation during Mass - check Mass times first.",
+        "Labyrinth walkable Fridays 10:30-16:45, Lent to 1 Nov only.",
+        "Midweek morning for glass light and a quieter nave.",
+        "Train Paris Montparnasse to Chartres about 1 hour, then 10-minute walk.",
+        "Travel light - suitcase tourism does not belong in the nave."
       ],
       "entryType": "free",
       "ticketsUrl": "https://www.tickets.monuments-nationaux.fr/",
       "ticketsLabel": "Centre des monuments nationaux — towers / treasury billetterie",
-      "ticketsNote": "Nave free. Towers/treasury/guided visits are separate CMN products — check current EUR. Also check cathedrale-chartres.org / chartres-cathedrale.fr for hours."
+      "ticketsNote": "Nave free. Treasury/tower guided tours EUR 7 via CMN (Dec 2026). Check cathedrale-chartres.org for Mass pauses and chartres-cathedrale.fr for treasury hours."
     },
     "etiquette": {
       "intro": "Chartres Cathedral is an active Marian pilgrimage cathedral and UNESCO High Gothic landmark — silence, modest dress and yielding to worship come before any sightseeing circuit.",
@@ -5023,17 +5023,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Chartres Cathedral from Paris.",
+      "intro": "Answer first: direct train Paris Montparnasse to Chartres in about an hour, then a 10-minute walk through the pedestrian historic centre - the classic half-day from Paris.",
       "paragraphs": [
-        "Direct trains run from Paris Montparnasse to Chartres in about an hour. From the station, it is roughly a 10-minute walk through the historic centre to the cathedral.",
-        "If you drive, use public car parks such as Cathédrale or Cœur de Ville — the centre is pedestrian-oriented and not built for cathedral-door drop-offs.",
-        "Plan the visit as a half-day from Paris rather than a rushed one-hour tick. Glass and exterior sculpture reward slower looking; towers need separate timing when open."
+        "Direct trains run from Paris Montparnasse to Chartres in about an hour. From the station it is roughly a 10-minute walk through the historic centre to the cathedral at 16 Cloitre Notre-Dame.",
+        "If you drive, use public car parks such as Cathedrale or Coeur de Ville - the centre is pedestrianised and not built for cathedral-door drop-offs.",
+        "Plan a half-day, not a one-hour tick: nave and glass take 1.5-3 hours, and the CMN treasury/tower tours run on shorter windows (closed Sunday mornings), so a morning train protects both."
       ],
       "bullets": [
-        "Train: Paris Montparnasse → Chartres (~1 hr)",
-        "~10 min walk from station to cathedral",
-        "Public car parks — not door-side drop-off",
-        "Half-day pace from Paris is more than a sprint"
+        "Train: Paris Montparnasse to Chartres (~1 hr), then ~10 min walk",
+        "Nave free 08:30-19:30; treasury/towers EUR 7 via CMN",
+        "Public car parks - not door-side drop-off",
+        "Half-day pace; morning arrival for treasury window"
       ]
     },
     "bestTime": {
@@ -12528,25 +12528,25 @@
       ]
     },
     "visit": {
-      "intro": "Museum-cathedral ticket via State Historical Museum — not a Kremlin combined.",
-      "hours": "Seasonal museum hours commonly ~10:00–18:00 / 11:00–17:00 class — verify en.shm.ru/museum/hvb/. Ticket offices often close ~45 min before closing. Early weekday for thinner Red Square queues.",
-      "tickets": "State Historical Museum — shm.ru / en.shm.ru; e-tickets tickets.shm.ru. Foreign / domestic / child tiers differ — check current foreign cards may fail on Russian e-commerce — cash (RUB) at box office or authorized tour that includes entry may be needed. Worship / pilgrim free categories when published is not tourist museum ticket. Red Square access is not St Basil’s interior; Kremlin Armoury / Cathedral Square are separate products.",
+      "intro": "Answer first: museum-cathedral run by the State Historical Museum - winter hours daily 11:00-17:00, closed the first Wednesday of each month, foreign adult RUB 2,500 in Dec 2026 listings. Red Square and Kremlin tickets are separate.",
+      "hours": "Seasonal museum hours: winter (about 1 Nov-14 May) daily 11:00-17:00; longer in summer (from 10:00, some evenings later). Closed the first Wednesday of every month, plus occasional extra closures announced by the museum. Ticket office closes about an hour before closing (older listings say 45 minutes). Hours can shorten in extreme cold below about -15C. Verify on en.shm.ru/museum/hvb/ the day before.",
+      "tickets": "State Historical Museum only - tickets.shm.ru or the cathedral ticket office. Dec 2026 listings: foreign adult RUB 2,500, foreign children 7-17 RUB 1,250, under-7s free, Russian/EAEU citizens RUB 800 (Oct 2026 listings still showed RUB 2,000/700, so prices rose during 2026 - confirm current tier). Audio guide about RUB 600 extra. Online sales accept Russian Mir cards; foreign Visa/Mastercard generally do not work in Russia, so carry roubles in cash. Walking Red Square is not the interior ticket; Kremlin Armoury/Cathedral Square are separate.",
       "dress": "Museum-cathedral under SHM — quiet indoors; no flash/tripod; no touching fabric; modest respectful dress; uneven floors / high thresholds.",
       "duration": "45–90 minutes inside the cathedral museum; buffer separately if adding Kremlin museums.",
       "access": "Metro to Okhotny Ryad / Teatralnaya / Ploshchad Revolyutsii / Kitay-Gorod; walk onto Red Square. Pair with Kremlin museums only with separate ticket + time buffer.",
       "tips": [
-        "Buy via tickets.shm.ru or the cathedral ticket office — prefer SHM channels.",
-        "Foreign/domestic tiers differ — check current on en.shm.ru.",
-        "Red Square access is not the church-interior ticket.",
-        "Do not conflate with Kremlin Armoury / Cathedral Square tickets.",
-        "Ticket offices often close ~45 minutes before closing.",
-        "Expect stairs, high thresholds, and limited wheelchair access to upper chapels.",
-        "Museum visit is not liturgy-as-sightseeing."
+        "Winter 11:00-17:00 daily; closed first Wednesday of the month.",
+        "Foreign adult RUB 2,500 (Dec 2026 listings) - older RUB 2,000 guides are out of date.",
+        "Bring roubles cash; foreign cards generally fail online and at desks.",
+        "Ticket office closes about an hour before closing - arrive early.",
+        "Red Square walk and Kremlin tickets are separate products.",
+        "Expect stairs, high thresholds, no flash/tripod, quiet indoors.",
+        "Check en.shm.ru the day before for extra closures or cold-weather hours."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://tickets.shm.ru/",
       "ticketsLabel": "State Historical Museum — St Basil’s tickets",
-      "ticketsNote": "Check current tiers on tickets.shm.ru / en.shm.ru Red Square is not Kremlin ticket."
+      "ticketsNote": "SHM channels only. Foreign adult RUB 2,500 in Dec 2026 listings; confirm current tier on tickets.shm.ru / en.shm.ru. Red Square is not a Kremlin ticket."
     },
     "etiquette": {
       "intro": "St Basil's on Red Square is a museum-cathedral run by the State Historical Museum, holding Russian Orthodox memory under a museum regime — quiet looking, not liturgy as sightseeing and not a selfie maze.",
@@ -12559,17 +12559,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach St Basil’s on Red Square.",
+      "intro": "Answer first: Metro to Okhotny Ryad, Teatralnaya, Ploshchad Revolyutsii or Kitay-Gorod, then walk onto Red Square - cathedral at the south end, ticket from the State Historical Museum only.",
       "paragraphs": [
-        "Take the Moscow Metro to Okhotny Ryad, Teatralnaya, Ploshchad Revolyutsii, or Kitay-Gorod, then walk onto Red Square. The cathedral sits at the south end of the square.",
-        "Hold a valid SHM cathedral ticket (tickets.shm.ru or on-site) before entering the interior. Walking Red Square itself is a separate experience from the paid museum-cathedral.",
-        "If you also want Kremlin Cathedral Square or the Armoury, buy those State Kremlin Museum products separately and leave a real time buffer — they are not included in the St Basil’s ticket."
+        "Take the Moscow Metro to Okhotny Ryad, Teatralnaya, Ploshchad Revolyutsii or Kitay-Gorod, then walk onto Red Square; St Basil's stands at the south end at 7 Red Square.",
+        "Hold a valid State Historical Museum ticket (tickets.shm.ru with a Russian card, or roubles cash at the cathedral office) before entering - walking the square itself is free but is not the interior ticket, and the ticket office closes about an hour before the 17:00 winter closing.",
+        "Kremlin Cathedral Square and Armoury are separate State Kremlin Museum products with their own tickets and queues; leave a real buffer and do not expect one ticket to cover all three. Red Square event closures can restrict the approach."
       ],
       "bullets": [
-        "Metro → Red Square walk → cathedral entrance",
-        "SHM ticket for interior; Red Square walk separate",
-        "Kremlin products = separate tickets + buffer",
-        "Watch Red Square event closures"
+        "Metro to Red Square, cathedral at south end (7 Red Square)",
+        "SHM ticket only; cash roubles if no Russian card",
+        "Winter 11:00-17:00, closed first Wednesday monthly",
+        "Kremlin products = separate tickets + buffer"
       ]
     },
     "bestTime": {
