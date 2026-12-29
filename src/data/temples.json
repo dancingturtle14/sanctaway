@@ -845,20 +845,20 @@
       ]
     },
     "visit": {
-      "intro": "Treat Potala as a booked, permit-linked visit — not a spontaneous sightseeing stop.",
-      "hours": "Typically Tue–Sun; closed Mondays except national statutory holidays (2026 official notice). Summer often 09:00 with last entry ~15:40; winter 09:30 with earlier last entry ~15:20 — verify 布达拉宫官方 / tourism notices.",
-      "tickets": "Book via official WeChat mini-program / operator. Peak Route fees commonly cited around ¥200 / ¥100 bands; off-season lower — confirm current. Foreign visitors usually receive tickets through licensed Tibet agencies with the tour.",
-      "dress": "Modest layers; sturdy shoes for stairs; sun and wind protection. Respect chapel dress expectations.",
+      "intro": "Answer first: no walk-up tickets. Book a real-name timed slot in advance through the official WeChat mini-program (foreign visitors normally via their licensed Tibet agency, with a Tibet Travel Permit), arrive at the south gate about an hour before your slot for security, and do not plan a Monday.",
+      "hours": "Closed Mondays except national statutory holidays (restored 21 September 2026). 1 November-30 April opens 09:30, last entry 15:20; 1 May-31 October opens 09:00, last entry 15:40. Last entry is not closing time for the halls.",
+      "tickets": "Winter Tibet period 15 October 2026-15 March 2027: entry announced free, but real-name advance booking is still required and there are no same-day tickets. Outside that window Route 1 is CNY 200 (1 May-31 October) / CNY 100 (November-April), Route 2 half that, concessions half again; the separate Snow City (Shol) route is CNY 25 peak / CNY 10 off-season. Only official WeChat channels and the agency entrance are authorised - no third-party sellers. Booking window conflicts between sources (official ticket page 10 days ahead vs Tibet tourism 2026 summer guide up to 15 days), so book the first day your date appears.",
+      "dress": "Modest layers, sturdy shoes for many stairs, sun and wind protection. No photos, hats or sunglasses inside the halls.",
       "duration": "About 1–2 hours inside on the booked route (strict timing); allow acclimatisation days in Lhasa first.",
       "access": "Many stairs and high altitude. Not suitable if you are freshly arrived and breathless — acclimatise first.",
       "tips": [
-        "Acclimatise in Lhasa before the palace day.",
-        "Foreign travellers: book a licensed Tibet agency early for permit + ticket.",
-        "Do not plan Monday visits under current closure policy.",
+        "Acclimatise in Lhasa 1-2 nights before the palace day; do not climb on arrival day.",
+        "Foreign travellers: Tibet Travel Permit via licensed agency first - the agency normally books the ticket.",
+        "Never plan Monday (closed except statutory holidays).",
+        "Be at the south gate about 60 minutes before your slot for security (winter 2026-27 notice).",
         "Carry the same passport used for booking.",
-        "Drink water; ascend stairs slowly.",
-        "No indoor chapel photos where banned.",
-        "Keep buffer after the visit — timed exits are firm."
+        "Free in winter 2026-27 does not mean walk-in: booking still mandatory.",
+        "Drink water; ascend stairs slowly at about 3,650 m."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://wlt.xizang.gov.cn/",
@@ -876,9 +876,9 @@
     "gettingThere": {
       "intro": "How visitors usually reach the Potala.",
       "paragraphs": [
-        "Once in Lhasa on a permitted itinerary, hotels arrange transfers to the Potala ticket/security area matching your timed slot. Independent taxis exist but permit and ticket rules still apply.",
-        "The climb from the square to upper halls is the physical core of the visit — start hydrated.",
-        "Combine Jokhang / Barkhor only if altitude and schedule allow; do not stack aggressively on day one in Lhasa."
+        "Once in Lhasa on a permitted itinerary, your agency or hotel transfers you to the south-gate security area matched to your timed slot; independent taxis exist within Lhasa but permit and ticket rules still apply, and a taxi does not create a ticket.",
+        "The climb from the square to the upper halls is the physical core of the visit - start hydrated, go slow, and keep the hour-before-slot security buffer.",
+        "Combine Jokhang Temple / Barkhor only if altitude and schedule allow; do not stack them aggressively on day one in Lhasa."
       ],
       "bullets": [
         "Agency transfer to timed slot",
@@ -10735,7 +10735,7 @@
     "religionSlugs": [
       "islamic"
     ],
-    "summary": "UAE’s signature mosque and global tourist magnet. Visitors book an online access pass via Sheikh Zayed Grand Mosque Centre (szgmc.gov.ae); worshippers enter designated gates without a tourist pass. Friday visitor windows pause for midday prayer. Modest dress is enforced, with an abaya provided or required when needed.",
+    "summary": "Abu Dhabi's national mosque. Sightseeing is no longer free: AED 10 for visitors from outside the UAE, AED 5 for Emirates ID holders, AED 8 via tour operators (official SZGMC FAQ, checked 29 December 2026); worshippers enter free without a ticket. Open Sat-Thu 09:00-20:30, Friday 09:00-11:30 and 14:30-20:30. Long loose ankle-length dress for everyone, headscarf for women.",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815856602738%29.jpg/1920px-Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815856602738%29.jpg",
     "heroCredit": "Guilhem Vellut / Wikimedia Commons",
     "featured": true,
@@ -10767,25 +10767,26 @@
       ]
     },
     "visit": {
-      "intro": "Active grand mosque — book visitor access on szgmc.gov.ae; worshippers use separate free gates.",
-      "hours": "Visitor windows commonly run Saturday to Thursday around 09:00–20:30, with Friday split into morning and afternoon windows around the midday prayer pause. Sura night tours run after evening closing as a separate product. Prayer times and Eid schedules override tourist flow, so confirm the day's windows on szgmc.gov.ae.",
-      "tickets": "Book the visitor access pass through the Sheikh Zayed Grand Mosque Centre at szgmc.gov.ae. Worshippers enter designated gates without a tourist pass. Free walk-in cultural tours run when offered, while private and Sura products may need booking at least 24 hours ahead. Prefer official SZGMC channels over resellers, and check current fee categories on the official site.",
-      "dress": "Active grand mosque — abaya / modest dress often provided or required at visitor entry; shoes off where posted; quiet in prayer halls; no disruptive photography during worship.",
-      "duration": "Half day for Visitor Centre routes and halls; add time for guided cultural tour or Sura night product.",
+      "intro": "Answer first: sightseeing now costs AED 10 if you are visiting from outside the UAE (AED 5 with an Emirates ID, AED 8 through a tour operator); worshippers enter free with no ticket. Pre-book the online access pass on szgmc.gov.ae and arrive already dressed to code - do not rely on a loan abaya.",
+      "hours": "Saturday to Thursday 09:00-20:30. Friday 09:00-11:30 and 14:30-20:30, closed to visitors for Friday prayer in between. Sura Night Tours run daily 21:00-09:00 as a separate product. Ramadan and Eid timings are published separately by the Centre (official SZGMC FAQ).",
+      "tickets": "Official SZGMC FAQ fees: visitors from outside the UAE AED 10, Emirates ID holders AED 5, visitors through tour operators AED 8, official delegations per entity, worshippers free with no ticket. Book the online access pass in advance on szgmc.gov.ae (one booking up to 10 people per Centre terms); a visit is not confirmed without advance booking. Free guided walk-in cultural tours run daily in English and Arabic - the FAQ gives both 30-45 and 45-60 minutes for tour length, so allow an hour.",
+      "dress": "Long, loose-fitting, ankle-length clothes for women and men; women must wear a headscarf, sleeves to the wrists. Nothing tight, transparent, sleeveless or with slogans; avoid heavy make-up and excessive jewellery. Dress is checked at entry and the old free abaya loan no longer operates, so arrive dressed.",
+      "duration": "Allow 1.5-2.5 hours for the visitor route; the free guided tour itself is under an hour. Half a day only if combining with Souq Al Jami or a sunset return.",
       "access": "Fly into Abu Dhabi (AUH) or arrive by road, then take a taxi, ride-hail or city bus to the SZGMC Visitor Centre. Follow Visitor Centre wayfinding: visitor routes are separate from the worshipper gates.",
       "tips": [
-        "Book the visitor access pass only on szgmc.gov.ae — ignore non-SZGMC resellers as main booking link.",
-        "Worshippers enter designated gates without a tourist pass — do not conflate paths.",
-        "Friday has a midday prayer pause — plan morning or afternoon visitor windows.",
-        "Expect dress check; abayas may be provided or required.",
-        "Book private / Sura products ≥24h ahead when required.",
-        "Heat between plazas is real — water, shade, and pace.",
-        "Check current fee categories on szgmc.gov.ae."
+        "Entry is no longer free for sightseers - AED 10 from outside the UAE; older guides saying free are out of date.",
+        "Book the access pass on szgmc.gov.ae before you go; worshippers need no ticket and use separate gates.",
+        "Friday closes 11:30-14:30 for prayer - plan around the split.",
+        "Arrive dressed to code; no free abaya loan to fall back on.",
+        "Free daily guided tours in English/Arabic - arrive about 15 minutes early, east side start.",
+        "Photos for personal use only at allocated photo stops.",
+        "No food or drink, even water, inside; no smoking anywhere on the grounds.",
+        "Taxi, bus or car only - the Centre runs no transport service; southern parking lots for drivers."
       ],
       "entryType": "paid",
-      "ticketsUrl": "https://szgmc.gov.ae/",
+      "ticketsUrl": "https://www.szgmc.gov.ae/en/worshippers/en-v-faqs",
       "ticketsLabel": "SZGMC (szgmc.gov.ae) — visitor access pass / individual booking",
-      "ticketsNote": "Worshippers free via designated gates. Prefer official SZGMC"
+      "ticketsNote": "AED 10 outside UAE / AED 5 Emirates ID / AED 8 tour operator; worshippers free, no ticket. Official SZGMC FAQ checked 29 Dec 2026."
     },
     "etiquette": {
       "intro": "Sheikh Zayed Grand Mosque is a living national mosque first and a visitor attraction second, so dress, quiet and staying on the visitor route matter more than getting the perfect photo.",
