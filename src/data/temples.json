@@ -3531,25 +3531,25 @@
       ]
     },
     "visit": {
-      "intro": "Paid archaeological-zone visit. Budget heat, official ticket windows, and no-climb rules.",
-      "hours": "Typically daily about 8:00–17:00; last entry often 16:00 (confirm on-site / INAH notices — some pages list earlier last access). Special equinox operativos can change flows and close secondary complexes. Verify before travel via INAH Chichén Itzá pages.",
-      "tickets": "Purchase at official CATVI ticket offices for the zone. INAH general fee listings show a federal component (often cited around MXN 105) plus mandatory Yucatán state fees for many categories; combined foreign adult totals have been published around MXN 697 in 2026 notices — Mexicans, residents, seniors, students, and children may have reduced or free categories with ID. Sundays free for Mexican nationals/residents with proof in many INAH sites — confirm. No drones/professional rigs without INAH legal authorisation.",
+      "intro": "Chichen Itza is open daily 08:00-17:00 with last entry 16:00 and clearing from 16:30, per INAH listings checked December 2026. A foreign adult pays MXN 697 in total - MXN 105 federal INAH fee plus MXN 592 Yucatan state fee - at the official CATVI visitor centre; Mexican nationals and foreign residents pay MXN 310, and Sunday entry is free for Mexican nationals and foreign residents with proof. SanctaWay does not sell tickets.",
+      "hours": "Daily 08:00-17:00, last entry 16:00, clearing from 16:30 (INAH zone page, updated October 2026, checked December 2026). Patronato CULTUR lists visitor services 08:00-16:00 with last access 16:00, so the closing-time wording differs between official sources - plan to be inside well before 16:00, because a 16:00 entry buys very little time. Equinox operativos can change flows and close secondary complexes; check INAH notices before travelling.",
+      "tickets": "Buy at the official CATVI visitor centre for the zone, where the two fees are now paid together: foreign adult MXN 697 (INAH MXN 105 + Yucatan state MXN 592), Mexican national or foreign resident MXN 310 (105 + 205), Yucatan-domicile residents listed at MXN 105 in some 2026 tables. Sunday entry is free for Mexican nationals and foreign residents with documentary proof; foreign visitors without Mexican residence pay full price on Sundays too. Carry pesos in cash as backup - neither authority guarantees card terminals work. INAH adjusts its fee each January, so 2027 totals may differ. No drones or professional rigs without INAH authorisation.",
       "dress": "Light, sun-safe clothing; closed-toe shoes for gravel paths; hat and sunscreen essential. Modest respectful dress is appreciated at a sacred-historical site; swimwear is for cenotes elsewhere, not the main plazas.",
       "duration": "2–3 hours for the core; 4 hours if you hire a guide and walk wider groups. Add 2–3 hours road time each way from Cancún in traffic.",
       "access": "Mostly outdoor gravel and stone paths; some uneven sections. Wheelchair users: INAH notes main temple viewing areas are more accessible than deep secondary paths — large outdoor wheels help. No climbing monuments.",
       "tips": [
-        "Arrive at opening to beat heat and coach surges.",
-        "Buy only at official CATVI/INAH ticket windows — keep receipts.",
-        "Carry more water than you think; vendors exist but lines waste cool morning time.",
-        "Do not climb El Castillo or cross barriers — fines and damage apply.",
-        "Licensed guides: agree scope/price clearly; ignore aggressive parking-lot hustlers.",
-        "Equinox days: expect operativos, restricted zones, and heavy crowds.",
-        "Combine with a cenote only if you have energy and a trusted operator afterward — not barefoot from the ruins."
+        "Arrive at the 08:00 opening to beat heat and coach surges; last entry 16:00 leaves almost no visit.",
+        "Carry MXN 697 per foreign adult in pesos, plus a card as backup.",
+        "Buy only at the official CATVI/INAH windows - keep receipts, ignore unofficial resellers.",
+        "Carry more water than you think; shade is limited and midday heat is brutal.",
+        "Do not climb El Castillo or cross barriers - climbing is prohibited.",
+        "Licensed guides: agree scope and price clearly before starting.",
+        "Equinox days: expect operativos, restricted zones, and heavy crowds."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://www.inah.gob.mx/zonas/146-zona-arqueologica-de-chichen-itza",
       "ticketsLabel": "INAH — Zona Arqueológica de Chichén Itzá",
-      "ticketsNote": "Official tickets at CATVI windows. Federal + Yucatán state fees often both apply — confirm current total. Ignore unofficial online “instant” ticket resellers."
+      "ticketsNote": "Official CATVI windows: foreign adult MXN 697 total (INAH 105 + Yucatan 592), checked December 2026. Carry pesos; confirm the current total at the window."
     },
     "etiquette": {
       "intro": "Chichén Itzá is a sacred Maya city under INAH archaeological protection, not a climbable ruin — El Castillo, the ballcourt and the cenote rim are for looking and learning, with ropes and stewards setting the boundary.",
@@ -3562,11 +3562,11 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Chichén Itzá.",
+      "intro": "Mérida and Valladolid make the coolest early arrival; Cancún is a long day trip.",
       "paragraphs": [
-        "From Mérida (~1.5–2 hours by ADO bus or car on Highway 180 / cuota routes toward Pisté) or from Cancún / Riviera Maya (often 2.5–3+ hours depending on stops and traffic). Buses commonly drop near the zone; confirm return times before you enter.",
-        "Self-drive: follow Federal Highway 180 toward Pisté / Tinum and signed access to the archaeological zone parking. Use official parking; watch for unofficial lots. From the ticket complex, walk into the site on marked paths.",
-        "Organised day tours dominate Cancún hotel desks — compare whether guide, lunch, and cenote stops are included, and whether you still pay zone tickets separately. Independent travellers often prefer Mérida or Valladolid as a base for a cooler, less rushed morning arrival."
+        "From Merida it is about 1.5-2 hours by ADO bus or car toward Piste; from Cancun and the Riviera Maya often 2.5-3 hours or more depending on stops and traffic. Buses commonly drop near the zone - confirm return times before you enter, and remember Yucatan is an hour behind Cancun (Quintana Roo) time.",
+        "Self-drive: follow Federal Highway 180 toward Piste / Tinum and signed access to the archaeological zone and its CATVI visitor centre, through which all visitors now enter. Use official parking and watch for unofficial lots.",
+        "Organised day tours dominate Cancun hotel desks - compare whether guide, lunch and cenote stops are included, and whether zone tickets (MXN 697 for foreign adults) are still paid separately at CATVI. Independent travellers often prefer Merida or Valladolid as a base for a cooler, less rushed 08:00 arrival."
       ],
       "bullets": [
         "Bases: Mérida, Valladolid, or Cancún day trip",
@@ -8135,25 +8135,25 @@
       ]
     },
     "visit": {
-      "intro": "Patronato-only tickets; Nasrid Palaces at the exact time printed on your ticket.",
-      "hours": "Day visit commonly 08:30–18:00 (15 Oct–31 Mar) / 08:30–20:00 (1 Apr–14 Oct); ticket offices earlier — verify alhambra-patronato.es. Night / exclusive / gardens-only products follow separate published windows. Closed 25 Dec and 1 Jan when published.",
-      "tickets": "Official: tickets.alhambra-patronato.es (+ info alhambra-patronato.es). Nominative; original ID/passport; QR on phone or paper. General day ticket covers Nasrid (timed) + Alcazaba + Partal + Generalife when product says so. Beware third-party “guaranteed Nasrid” sellers.",
+      "intro": "The Alhambra day visit runs 08:30-18:00 from 15 October to 31 March and 08:30-20:00 from 1 April to 14 October, closed 25 December and 1 January. The General ticket - Nasrid Palaces at your exact slot, Alcazaba, Partal and Generalife - is listed at EUR 22.27 on the Patronato price list checked December 2026 (the official shop charged EUR 22.08 in December 2026 checks; the base public price is EUR 21 plus booking fee). Under-12s are free but still need their own ticket. Buy only from the Patronato; SanctaWay does not sell tickets.",
+      "hours": "Day visit daily 08:30-18:00 (15 Oct-31 Mar) and 08:30-20:00 (1 Apr-14 Oct); ticket office from 08:00; closed 25 December and 1 January. Nasrid Palaces at night is a separate ticket: Friday and Saturday 20:00-21:30 in winter, Tuesday to Saturday 22:00-23:30 in summer. Gardens night visits run only in spring/autumn windows. Verify on alhambra-patronato.es - conservation can alter the Alcazaba route.",
+      "tickets": "Official Patronato only: tickets.alhambra-patronato.es, phone, or machines at the entrance pavilion; online sales close 23:59 the day before and the ticket office sells same-day leftovers only. General day ticket EUR 22.27 on the Patronato price list (EUR 22.08 in the official shop in December 2026; EUR 21 base plus fee) covering Nasrid Palaces at your slot, Alcazaba, Partal and Generalife. Gardens, Generalife and Alcazaba without the Palaces: EUR 12.73 list (EUR 12.62 shop). Nasrid Palaces at night EUR 12.73 list. Under-12s free with their own ticket. Tickets are nominative - carry the original DNI or passport matching the QR code. Beware third-party guaranteed-Nasrid scalpers.",
       "dress": "Monumental Islamic palace-city — comfortable walking shoes; no climbing walls; quiet in Mexuar / Lions. No mosque dress code for the palace circuit, but respectful behaviour.",
       "duration": "3–5 hours for the full monumental circuit; plan Nasrid slot first and build Alcazaba / Generalife around it.",
       "access": "Access Pavilion / Cuesta de Gomérez minibuses, city buses, taxi, or walk up. Steep approaches and long walking circuits; conservation may alter Alcazaba itinerary — check live notices.",
       "tips": [
-        "Buy only on tickets.alhambra-patronato.es — ignore street Nasrid scalpers.",
-        "Arrive at Nasrid entrance at the exact ticket time; late = miss Palaces.",
-        "Carry original DNI/passport matching the nominative ticket.",
-        "Under-12s still need their own ticket when free tier applies — check current.",
-        "Alcazaba routes can change for conservation; recheck Patronato notices.",
-        "Shoulder seasons beat July heat and coach density.",
-        "Night and Gardens-only products are separate — do not assume General day covers night."
+        "Book the General ticket as soon as dates are fixed - Nasrid slots sell out weeks ahead in peak season.",
+        "Arrive at the Nasrid Palaces entrance at the exact ticket time; late can mean missing the Palaces.",
+        "Carry the original DNI/passport matching your nominative ticket and QR code.",
+        "Under-12s are free but still need their own ticket.",
+        "If Palaces are sold out, the Gardens ticket (EUR 12.73 list) still covers Alcazaba, Partal and Generalife.",
+        "Alcazaba routes can change for conservation; recheck Patronato notices before you go.",
+        "Shoulder seasons beat July heat and coach density; night products are separate tickets."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://tickets.alhambra-patronato.es/",
       "ticketsLabel": "Patronato de la Alhambra y Generalife — official tickets",
-      "ticketsNote": "Nominative + original ID. Nasrid timed. Avoid third-party scalpers."
+      "ticketsNote": "Patronato only. General EUR 22.27 list / EUR 22.08 shop Dec 2026; nominative, original ID, Nasrid slot exact. Avoid scalpers."
     },
     "etiquette": {
       "intro": "The Alhambra is a Nasrid palace-city and Andalusi court landscape, not a film set, so quiet rooms, clear corridors and respect for its one-pass routes shape a good visit.",
@@ -8166,11 +8166,11 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach the Alhambra.",
+      "intro": "Granada city transport to the Access Pavilion, with buffer before your Nasrid slot.",
       "paragraphs": [
-        "Fly or train into Granada, then city bus, Alhambra minibus, taxi, or walk up Cuesta de Gomérez to the Access Pavilion. Build buffer before your Nasrid slot.",
-        "On site, Alcazaba, Nasrid Palaces, Partal, and Generalife form one monumental circuit with a timed Nasrid gate. Follow Patronato maps for the recommended itinerary.",
-        "Return to the Albaicín / city centre for lodging and food — the hilltop is a day visit for most travellers."
+        "Fly or train into Granada, then city bus or Alhambra minibus, taxi, or walk up Cuesta de Gomerez to the Access Pavilion. Build in buffer: your Nasrid Palaces entry is at the exact time printed on the ticket, and the full General circuit takes about three hours by the Patronato's own estimate, 3-5 hours at a relaxed pace.",
+        "On site, Alcazaba, Nasrid Palaces, Partal and Generalife form one monumental circuit with a timed Nasrid gate and one-pass flow through delimited zones. Follow Patronato maps for the recommended itinerary and recheck notices in case conservation changes the Alcazaba route.",
+        "Return to the Albaicin or city centre for lodging and food - the hilltop is a day visit for most travellers. The Palace of Charles V and Alhambra Museum areas have separate, partly free access; do not confuse them with the ticketed Nasrid circuit."
       ],
       "bullets": [
         "Granada hub → bus / minibus / taxi / walk to Access Pavilion",
