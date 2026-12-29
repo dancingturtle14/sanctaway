@@ -1638,25 +1638,25 @@
       ]
     },
     "visit": {
-      "intro": "Free to enter; pay only for optional timed entry, dome, or guided products. Security and dress code are the real gates.",
-      "hours": "Often 07:00–20:00 in the warmer season (e.g. Jun–Oct listings) with last entry before closing; winter evenings commonly shorter (e.g. to 19:00). Dome hours differ. Major liturgies can limit tourist flow — verify https://www.basilicasanpietro.va/en/opening-hours/",
-      "tickets": "Basilica nave: free. Optional timed entry with digital audio guide is a paid online product if you want a reserved slot. Dome climb is separately ticketed. Ignore street sellers offering “Vatican skip” bundles that are not from official Fabric of St Peter / Vatican channels.",
+      "intro": "Answer first: the basilica itself is free every day 07:00-19:00 in winter (to 28 Mar 2027); you pay only for the optional EUR 7 timed slot with digital audioguide, or the dome - EUR 17 by the stairs, EUR 22 with the lift. Vatican Museums and Sistine Chapel are a separate ticket.",
+      "hours": "Basilica daily 07:00-19:00 from 26 Oct 2026 to 28 Mar 2027 (official hours page, checked Dec 2026); summer 2026 ran 07:00-20:00. Dome shorter: 07:30-17:00 in winter, 07:00-18:00 in summer. Papal ceremonies can restrict or close tourist entry at short notice, especially Wednesday audience mornings and major feasts - check the official news page the day before.",
+      "tickets": "Basilica and Vatican Grottoes free, no booking required - join the security line in St Peter's Square. Optional official timed slot EUR 7 on booking.basilicasanpietro.va includes a digital audioguide and a dedicated entrance route. Dome online EUR 17 by stairs (551 steps) or EUR 22 with lift to the terrace (then 320 steps), both including basilica entry with audioguide; named and non-refundable. Older on-site dome prices (EUR 10/15) still circulate in guides - treat the official booking page as current. Vatican Museums/Sistine Chapel need their own separate ticket.",
       "dress": "Shoulders covered; men long trousers; women below-knee skirts or trousers. No hats in the church when required. Carry a light cover-up — checks are real.",
       "duration": "1–2 hours for the basilica; add 1 hour+ for the dome queue and climb.",
       "access": "Security screening in the square before the façade. Steps and long standing; dome has elevator partial option then spiral stairs — not suitable for all mobility levels. No reliable cloakroom — travel light.",
       "tips": [
-        "Arrive early morning to shorten security lines.",
-        "Check dress before you join the square queue — refusals waste an hour.",
-        "Wednesdays/Sundays: expect denser square controls around papal events.",
-        "Dome: buy only official cupola tickets; allow extra time for stairs.",
-        "Vatican Museums are a separate visit — do not assume combined entry.",
-        "Worshippers may use dedicated access during celebrations — follow stewards.",
-        "Confirm last entry time; security lines can outlast your buffer."
+        "Basilica free daily 07:00-19:00 in winter; dome 07:30-17:00.",
+        "EUR 7 timed slot only if you want a fixed time plus audioguide.",
+        "Dome EUR 17 stairs / EUR 22 lift online; lift still leaves 320 steps.",
+        "Cover shoulders and knees - dress checks are real.",
+        "Wednesday mornings and papal feasts can restrict entry; check the day before.",
+        "Vatican Museums are a separate building, entrance and ticket.",
+        "Travel light; security screening before the facade."
       ],
       "entryType": "free",
       "ticketsUrl": "https://www.basilicasanpietro.va/en/visits",
       "ticketsLabel": "St Peter’s Basilica — official visits & hours",
-      "ticketsNote": "Nave entry is free. Optional timed slots and dome tickets are separate paid products — use official basilica channels only."
+      "ticketsNote": "Basilica free. Official booking only: EUR 7 timed slot, dome EUR 17/22 (Dec 2026). Ignore street sellers offering skip-the-line basilica entry."
     },
     "etiquette": {
       "intro": "St Peter’s is a papal basilica first and a sightseeing stop second, rising over the traditional tomb of Saint Peter in Vatican City, so dress, silence and worshippers’ space matter more than ticking off Michelangelo’s dome and Bernini’s baldachin.",
@@ -1667,17 +1667,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach St Peter’s Basilica.",
+      "intro": "Answer first: Metro Line A to Ottaviano or Cipro, then a 10-15 minute walk to St Peter's Square and the security line on the right as you face the basilica.",
       "paragraphs": [
-        "Metro Line A to Ottaviano or Cipro, then walk 10–15 minutes to St Peter’s Square. Buses and trams also serve the Vatican area; taxis can drop on the perimeter but cannot enter the secure square freely.",
-        "Security queues form in the right colonnade hemicycle as you face the basilica — join the correct line for tourist visits versus any marked worshipper path on celebration days.",
-        "If combining with the Vatican Museums, note the museums entrance is on Viale Vaticano — a different walk and ticket. Crossing between them on foot takes 15–20 minutes depending on crowds and closures."
+        "Take Metro Line A to Ottaviano or Cipro and walk 10-15 minutes to St Peter's Square; buses and trams also serve the Vatican area, and taxis drop on the perimeter, not inside the secure square.",
+        "Join the security queue in the right-hand colonnade as you face the facade. Free entry needs no ticket; a EUR 7 official timed slot uses a dedicated entrance route, and dome tickets (EUR 17 stairs / EUR 22 lift) include basilica entry.",
+        "Combining with the Vatican Museums means a second walk: the museums entrance is on Viale Vaticano, 15-20 minutes on foot depending on crowds, with its own timed ticket - do not assume one booking covers both."
       ],
       "bullets": [
-        "Metro A: Ottaviano / Cipro → walk to the square",
-        "Security on the right hemicycle facing the façade",
-        "Travel light — limited bag options",
-        "Separate plan for Museums vs Basilica"
+        "Metro A: Ottaviano / Cipro, then 10-15 min walk",
+        "Security line right side facing the facade; basilica free",
+        "Dome EUR 17/22 official online; 551 or 320 steps",
+        "Vatican Museums = separate entrance, walk and ticket"
       ]
     },
     "bestTime": {
@@ -3086,25 +3086,25 @@
       ]
     },
     "visit": {
-      "intro": "This is a paid, timed visit on most days. Book through the official Abbey webstore.",
-      "hours": "Common pattern: Mon–Fri about 9:30am–3:30pm last entry for general visiting; Saturday often shorter; Sunday open for services, not tourist visiting. Galleries and St Margaret’s Church keep their own hours. Special services can close the Abbey — verify https://www.westminster-abbey.org/visit-us/opening-times-and-prices the week you travel.",
-      "tickets": "Buy timed general admission on the official site / https://tickets.westminster-abbey.org/. Published adult prices are often around £30+ (concessions for 65+, students, children; under-5s free) — rates change (including seasonal VAT campaigns); confirm current at booking. Tickets are typically non-refundable; the Abbey may reschedule in some disruption cases. Worship services are free to attend without a tourist ticket.",
+      "intro": "Answer first: sightseeing is ticketed and timed - usually Mon-Fri entry 09:30-15:30, Sat 09:00-15:00, Sundays services only. Adults GBP 32 (official prices, Dec 2026), multimedia guide included; attending a service is free.",
+      "hours": "General admittance usually Mon-Fri 09:30-15:30 (Abbey closes about an hour after last entry) and Sat 09:00-15:00; no sightseeing on Sundays, when the Abbey is open for worship only. Hours are set per day in the official entry calendar and can shorten or close at short notice for services and state occasions - the Queen's Diamond Jubilee Galleries (usually 10:00-15:00) and St Margaret's Church keep shorter hours. Check your exact date on westminster-abbey.org before booking travel around it.",
+      "tickets": "Official timed tickets only for sightseeing: adults GBP 32, 65+ and students GBP 29, children 6-17 GBP 14, under-6s free, family (1 adult + 1 child) GBP 32 (official price list, checked Dec 2026). Multimedia guide included; Galleries add-on about GBP 5 for adults. Buying direct on the Abbey site lets you ask to upgrade to a free annual pass on the day. Verger tours cost extra and are booked on arrival. Attending Evensong or another daily service is free and needs no sightseeing ticket.",
       "dress": "No strict tourist uniform, but dress modestly for an active church. Smart dress is requested for services. Comfortable flat shoes strongly recommended.",
       "duration": "1.5–2 hours for main highlights; 2–3 hours with Galleries and cloisters at a relaxed pace.",
       "access": "Security checks at entry. Large bags may be restricted — travel light. Uneven floors and steps throughout; lifts/assistance: contact visitor experience in advance if needed. Pushchairs policies can be limited in crowded nave areas — ask staff.",
       "tips": [
-        "Book a morning weekday slot (Tue–Thu early) for calmer aisles.",
-        "Use only tickets.westminster-abbey.org or links from westminster-abbey.org.",
-        "Arrive a little before your timed slot; tell staff if you are late.",
-        "Download or collect the audio guide — tombs are dense without context.",
-        "If a service starts, pause sightseeing and keep silent.",
-        "Check whether your London Pass / city card is accepted that season before skipping the webstore.",
-        "Combine with nearby St Margaret’s Church hours if listed separately that day."
+        "Book the opening slot on the official site; entry usually ends 15:30 weekdays, 15:00 Saturdays.",
+        "Sundays are worship only - no sightseeing ticket exists.",
+        "Adults GBP 32 with multimedia guide included (Dec 2026).",
+        "Ask on the day about the free annual-pass upgrade for direct bookings.",
+        "Galleries keep shorter hours - do them before the cloisters.",
+        "Evensong is free via the Great West Door if you only want the building and music.",
+        "Check the per-day entry calendar; services can close the Abbey at short notice."
       ],
       "entryType": "paid",
       "ticketsUrl": "https://tickets.westminster-abbey.org/Home/index",
       "ticketsLabel": "Westminster Abbey — official ticketing webstore",
-      "ticketsNote": "Timed tourist tickets via official webstore. Live prices and hours on westminster-abbey.org — verify before travel. Services are free to attend."
+      "ticketsNote": "Official timed ticket GBP 32 adult (Dec 2026), guide included. Services free. Check the Abbey entry calendar for your date."
     },
     "etiquette": {
       "intro": "Westminster Abbey is a working Church of England church and the coronation church since 1066 — sightseeing yields to worship, and the tombs are not furniture.",
@@ -3117,17 +3117,17 @@
       ]
     },
     "gettingThere": {
-      "intro": "How visitors usually reach Westminster Abbey.",
+      "intro": "Answer first: Underground to Westminster station (Jubilee, District, Circle), cross Parliament Square to the North Entrance - that is the visitor door; services use the Great West Door.",
       "paragraphs": [
-        "Take the London Underground to Westminster station (Jubilee, District, and Circle lines). From the station exits it is a short walk past Parliament Square to the Abbey’s visitor approaches on Broad Sanctuary / Dean’s Yard side — follow brown tourist signs and staff for the correct entrance (not every door is for ticket holders).",
-        "Alternatives include St James’s Park station (District/Circle) with a slightly longer walk, or buses along Whitehall / Victoria Street. River boats to Westminster Pier leave a 5–10 minute walk. Taxis can drop on surrounding streets but traffic and security cordons are common around Parliament.",
-        "Build buffer for airport-style bag checks. If you have a timed Abbey slot then a Thames cruise or British Museum visit the same day, do not stack them back-to-back at peak hours."
+        "Take the Underground to Westminster (Jubilee, District and Circle lines) and walk across Parliament Square to the Abbey's North Entrance for timed sightseeing tickets; St Margaret's Church sits beside it.",
+        "St James's Park station (District/Circle) is a slightly longer walk, buses run along Whitehall and Victoria Street, and Westminster Pier river boats leave a 5-10 minute walk. Security cordons around Parliament can reroute approaches, so leave buffer before your slot.",
+        "For a free service such as Evensong, enter by the Great West Door instead and allow time for security checks; do not join the sightseeing queue with no ticket."
       ],
       "bullets": [
-        "Best: Tube to Westminster → short walk to Abbey visitor entrance",
-        "Address area: Dean’s Yard / Broad Sanctuary, London SW1P",
-        "Avoid driving — limited parking and frequent road closures",
-        "Allow extra time during state events and protests near Parliament"
+        "Tube: Westminster, then Parliament Square to North Entrance",
+        "Services: Great West Door, free, no ticket",
+        "Leave buffer for bag checks and Parliament cordons",
+        "Entry usually ends 15:30 weekdays / 15:00 Saturdays"
       ]
     },
     "bestTime": {
