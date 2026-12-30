@@ -214,29 +214,29 @@ pages.push(page('/', 'SanctaWay — Asia slow living, digital nomad & semi-retir
  'City guides for digital nomads and semi-retirement planners in Asia: monthly costs, neighbourhoods, coworking, gyms, saunas and sacred places.',
  hero('bali', 'Asia slow living · Digital nomad · Semi-retirement',
   'Live slower,<br><em>somewhere in Asia.</em>',
-  'Honest guides to the cities where a laptop, a morning swim and a slower life fit in the same day — monthly budgets, neighbourhoods, coworking, gyms &amp; saunas, and one sacred place per city to keep it grounded.',
+  'Honest guides to the cities where a laptop, a morning swim and a slower life fit in the same day — monthly budgets, neighbourhoods, coworking, gyms &amp; saunas, and the temples, mosques and shrines that keep a place feeling like itself.',
   '<a class="btn" href="/slow-living/">Browse the cities</a><a class="btn ghost" href="/calculator/">What would it cost?</a>') + `
 <div class="wrap"><div class="stats">
-<div class="stat"><b>6</b><span>City guides</span></div>
-<div class="stat"><b>${money(900)}+</b><span>Monthly budgets from</span></div>
-<div class="stat"><b>18</b><span>Neighbourhoods mapped</span></div>
-<div class="stat"><b>Editor</b><span>Reviewed &amp; honest</span></div>
+<div class="stat"><b>${money(900)}+</b><span>A month, comfortably</span></div>
+<div class="stat"><b>Rent &amp; wifi</b><span>And everything after</span></div>
+<div class="stat"><b>Street by street</b><span>Where you'd actually live</span></div>
+<div class="stat"><b>Downsides too</b><span>No place is perfect</span></div>
 </div>
-<section><div class="head"><div><p class="kicker">Editors' pick</p><h2>Start with Da Nang</h2></div>
-<a class="more" href="/slow-living/">All city guides →</a></div>
+<section><div class="head"><div><p class="kicker">Start here</p><h2>Start with Da Nang</h2></div>
+<a class="more" href="/slow-living/">Browse the cities →</a></div>
 <a class="feature" href="/slow-living/${featured.slug}/">
 <div class="ph"><img src="${img(featured.slug, 1400)}" alt="${esc(IMG[featured.slug].alt)}"></div>
-<div class="bd"><span class="tag">${esc(featured.country)} · Featured guide</span><h2>${esc(featured.name)}</h2>
+<div class="bd"><span class="tag">${esc(featured.country)} · Worth a look</span><h2>${esc(featured.name)}</h2>
 <p>${esc(featured.hook)} ${esc(featured.bestFor)} — with neighbourhoods from ${esc(featured.neighbourhoods[0])} to ${esc(featured.neighbourhoods[2])}, and ${esc(featured.sacredName)} an hour away when the city gets loud.</p>
 <div class="meta"><span class="price"><small>Monthly budget</small>${money(featured.monthlyUsd[0])}–${money(featured.monthlyUsd[1])}</span><span class="arrow">→</span></div>
 </div></a></section>
-<section><div class="head"><div><p class="kicker">The shortlist</p><h2>Slow-living cities</h2>
-<p>Chosen for the same bundle: affordable rent, fast internet, a gym-and-sauna routine, good food, and somewhere sacred within reach.</p></div></div>
+<section><div class="head"><div><p class="kicker">Places to land</p><h2>Cities for a slower life</h2>
+<p>Affordable rent, fast internet, a gym-and-sauna routine, good food — and somewhere quiet to reset when the week gets loud.</p></div></div>
 <div class="grid">${rest.map(cityCard).join('')}</div></section>
 </div>
 <div class="band"><div class="wrap">
 <div class="head"><div><p class="kicker">Neighbourhoods</p><h2>Where life actually happens</h2>
-<p>Every guide names the streets we'd live on — not just the city we'd land in.</p></div></div>
+<p>A city is too big to live in. A street isn't. These are the corners we'd start with.</p></div></div>
 <div class="hoods">${cities.slice(0,3).map(c=>`<div class="hood"><span class="tag">${esc(c.name)}</span>
 <h3 style="margin-top:8px">${esc(c.neighbourhoods[0])}</h3><p>${esc(c.bestFor)}. Also consider ${esc(c.neighbourhoods[1])} and ${esc(c.neighbourhoods[2])}.</p>
 <p><a href="/slow-living/${c.slug}/" style="color:var(--accent);font-weight:600;text-decoration:none">Read the ${esc(c.name)} guide →</a></p></div>`).join('')}
@@ -244,13 +244,13 @@ pages.push(page('/', 'SanctaWay — Asia slow living, digital nomad & semi-retir
 <div class="wrap"><div class="split">
 <div class="ph"><img src="${img('chiang-mai', 1200)}" alt="${esc(IMG['chiang-mai'].alt)}" loading="lazy"></div>
 <div class="bd"><span class="tag">From the community</span><h2 style="color:#fff">Know a place we should?</h2>
-<p>SanctaWay grows by field notes from people who actually live in these cities. Share a neighbourhood, a recovery gym, a coworking desk or a sacred corner — an editor reads and checks every submission before it appears.</p>
+<p>SanctaWay grows by field notes from people who actually live in these cities. Share a neighbourhood, a recovery gym, a coworking desk or a sacred corner — we read everything before it appears.</p>
 <div><a class="btn" href="/contribute/">Contribute a place</a></div></div>
 </div></div><div class="wrap">${discuss('slow living in Asia')}</div>`, img('bali', 1200)))
 
 pages.push(page('/slow-living/', 'Slow-living cities in Asia — SanctaWay',
  'Da Nang, Chiang Mai, Penang, Bali, Bangkok and Taipei compared for digital nomads and semi-retirement: costs, neighbourhoods, coworking and downsides.',
- hero('da-nang', 'The shortlist', 'Six cities,<br><em>one slower life.</em>',
+ hero('da-nang', 'Places to land', 'Where Asia<br><em>slows down.</em>',
   'Costs are planning ranges for a comfortable single person — rent, food, coworking, gym and local transport.') + `
 <div class="wrap"><section><div class="grid">${cities.map(cityCard).join('')}</div>
 <p class="note">Ranges are not quotes. Your mileage will vary by neighbourhood, season and how often the sauna calls.</p>
@@ -263,7 +263,7 @@ const deepSection = c => !c.deep ? '' : `
 ${c.deep.hoods.map(([n,d])=>`<h3 style="margin:22px 0 4px">${esc(n)}</h3><p>${esc(d)}</p>`).join('')}
 <h2>What a month actually costs</h2>
 <table class="costs">${c.deep.costs.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</table>
-<figure class="deepphoto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(c.deep.photo.file)}?width=1200" alt="${esc(c.deep.photo.alt)}" loading="lazy"><figcaption>${esc(c.deep.caption)} Photo: ${esc(c.deep.photo.credit)}.</figcaption></figure>
+<figure class="deepphoto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(c.deep.photo.file)}?width=1200" alt="${esc(c.deep.photo.alt)}" loading="lazy"><figcaption>${esc(c.deep.photo.caption)} Photo: ${esc(c.deep.photo.credit)}.</figcaption></figure>
 <h2>Working from here, in detail</h2><p>${esc(c.deep.work)}</p>
 <h2>Staying longer, in detail</h2><p>${esc(c.deep.visa)}</p>
 <h2>The sacred anchor, in detail</h2><p>${esc(c.deep.sacred)}</p>
@@ -289,13 +289,13 @@ ${deepSection(c)}<h2>Working from here</h2><p>${esc(c.nomad)}</p>
 <h2>Visas &amp; staying longer</h2><p>${esc(c.visaNote)}</p>
 <h2>The honest downside</h2><p>${esc(c.watchOut)}</p>
 <div class="sacred"><span class="ic">🛕</span><div><span class="tag">Sacred anchor</span>
-<h3>${esc(c.sacredName)}</h3><p>Every SanctaWay city keeps one place that isn't about rent or wifi. Go early, go slowly.</p></div></div>
+<h3>${esc(c.sacredName)}</h3><p>The part of town that isn't about rent or wifi. Go early, go slowly.</p></div></div>
 <p class="note">Planning ranges only. Verify visa, tax and prices with official and local sources before committing.</p>
 <p><a href="/calculator/" style="color:var(--accent);font-weight:600;text-decoration:none">What would this life cost you? →</a></p>
 </article>
 ${discuss(c.name)}
 <section><div class="head"><div><p class="kicker">Keep exploring</p><h2>More slow-living cities</h2></div>
-<a class="more" href="/slow-living/">All guides →</a></div>
+<a class="more" href="/slow-living/">Browse the cities →</a></div>
 <div class="grid">${others.map(cityCard).join('')}</div></section>
 </div>`, img(c.slug, 1200)))
 }
@@ -326,7 +326,7 @@ $('city').addEventListener('change',sync);sync();
 pages.push(page('/contribute/', 'Contribute a place — SanctaWay',
  'Share a slow-living city, neighbourhood, coworking space, gym, sauna or sacred place. Editor-reviewed before publishing.',
  hero('penang', 'Community field notes', 'Know a place<br><em>we should?</em>',
-  'Tell us about a base, a neighbourhood, a recovery gym or a sacred corner. Every submission is read and checked by an editor before anything is published — nothing goes live automatically.') + `
+  'Tell us about a base, a neighbourhood, a recovery gym or a sacred corner. We read everything ourselves before it appears — nothing goes live automatically.') + `
 <div class="wrap"><section class="article">
 <label>Place / city</label><input id="place" placeholder="e.g. Da Nang, Vietnam">
 <label>Your field note</label><textarea id="note" rows="6" placeholder="Costs, neighbourhood, what makes it work, what to watch out for…"></textarea>
@@ -347,8 +347,8 @@ pages.push(page('/about/', 'About SanctaWay',
   'An independent guide to living well in Asia for less — written for digital nomads, semi-retirement planners, and anyone pricing a different life.') + `
 <div class="wrap"><article class="article">
 <p>SanctaWay began as an atlas of the world's sacred places. In December 2026 we rebuilt it around a simpler question: where in Asia can you live well, work remotely, stay healthy, and spend less than you do now?</p>
-<p>We publish a small number of city guides and keep them honest: planning-range costs with dates, named neighbourhoods, visa caveats, and the downside of every place we recommend. Each city keeps one sacred anchor — a temple, mosque or shrine worth visiting slowly — because a good base is about more than rent and wifi.</p>
-<p>Reader field notes are editor-reviewed before publishing. Corrections are welcome via the <a href="/contribute/">contribute page</a>.</p>
+<p>We write about places we'd genuinely consider living in, and we try to be straight about them: what a month really costs, which streets feel right, where the visa gets awkward, and what might wear you down. We always leave room for the sacred side of a place, too — a temple, mosque or shrine worth visiting slowly — because a good base is about more than rent and wifi.</p>
+<p>Reader field notes are read and checked before publishing. Corrections are welcome via the <a href="/contribute/">contribute page</a>.</p>
 </article></div>`, img('taipei', 1200)))
 
 pages.push(page('/privacy/', 'Privacy — SanctaWay', 'How SanctaWay handles data.',
