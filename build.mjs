@@ -37,17 +37,17 @@ const outbound = c => {
 }
 // Community backend (Supabase): fill after David creates the free project.
 // Anon key is public by design; row-level security in supabase/schema.sql guards data.
-const COMMUNITY = { supabaseUrl:'https://xbwyvkeyujibcnqonuhi.supabase.co', supabaseAnonKey:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe' }
+const COMMUNITY = { supabaseUrl:'https://xbwyvkeyujibcnqonuhi.supabase.co', supabaseAnonKey:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe', turnstileSiteKey:'' } // fill Turnstile site key after David creates widget; secret goes in Supabase Auth > Bot and Abuse Protection
 const communityScript = topic => `<script>
 const SW={url:'${'${COMMUNITY.supabaseUrl}'}',key:'${'${COMMUNITY.supabaseAnonKey}'}',topic:${'${JSON.stringify(topic)}'}};
 const el=document.getElementById('sw-comments'),form=document.getElementById('sw-form');
 async function swLoad(){if(!SW.url){el.innerHTML='<p>Community accounts are opening soon. <a href="/join/">Join the waitlist</a> and we will email you when discussion goes live.</p>';form.style.display='none';return}
  const r=await fetch(SW.url+'/rest/v1/comments?topic=eq.'+encodeURIComponent(SW.topic)+'&status=eq.approved&order=created_at.asc',{headers:{apikey:SW.key,Authorization:'Bearer '+SW.key}});
- const rows=await r.json();el.innerHTML=rows.length?rows.map(x=>'<p><b>'+x.display_name.replace(/</g,'&lt;')+'</b><br>'+x.body.replace(/</g,'&lt;')+'</p>').join(''):'<p>No comments yet — start the conversation.</p>'}
+ const rows=await r.json();if(!r.ok||!Array.isArray(rows)){el.innerHTML='<p>Discussion is being switched on — comments will appear here shortly.</p>';return}el.innerHTML=rows.length?rows.map(x=>'<p><b>'+x.display_name.replace(/</g,'&lt;')+'</b><br>'+x.body.replace(/</g,'&lt;')+'</p>').join(''):'<p>No comments yet — start the conversation.</p>'}
 form.onsubmit=async e=>{e.preventDefault();const t=localStorage.getItem('sw_token');if(!t){location.href='/join/?next='+encodeURIComponent(location.pathname);return}
  const body=document.getElementById('sw-body').value.trim();if(!body)return;
  const r=await fetch(SW.url+'/rest/v1/comments',{method:'POST',headers:{apikey:SW.key,Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({topic:SW.topic,body})});
- document.getElementById('sw-msg').textContent=r.ok?'Thanks — your comment is awaiting moderation.':'Could not post. Please sign in again.';if(r.ok)form.reset()};
+ document.getElementById('sw-msg').textContent=r.ok?'Thanks — your comment is awaiting moderation.':(r.status===401?'Your session expired — please sign in again.':'Could not post yet — discussion is being switched on.');if(r.ok)form.reset()};
 swLoad();
 </script>`
 const CSS = `
@@ -375,6 +375,29 @@ document.getElementById('send').textContent='Thanks — noted for review';alert(
 </script>`, img('penang', 1200)))
 
 
+
+const guide=(path,title,desc,imgSlug,kicker,headline,lede,body)=>pages.push(page(path,title,desc,hero(imgSlug,kicker,headline,lede)+`<div class="wrap"><article class="article">${body}</article></div>`+`<div class="wrap">${discuss(title)}</div>`,img(imgSlug,1200)))
+guide('/guides/visas-and-staying-longer/','Visas & staying longer in Asia — SanctaWay','How digital nomads and semi-retirees stay longer in Thailand, Vietnam, Malaysia, Indonesia and Taiwan — honestly, without the visa-run myths.','bangkok','Staying longer','The visa is<br><em>the real rent.</em>','A cheap apartment means little if you have to leave every month. Here is how longer stays actually work, city by city.',`
+<p>Every slow-living plan runs into the same wall: permission to stay. Tourist entry is easy almost everywhere in Asia; living somewhere for a year is a different question, and the honest answer differs sharply by country.</p>
+<h2>Thailand: the long-stay menu is real</h2><p>Thailand's Destination Thailand Visa (DTV) gives remote workers five years with 180 days per entry, and retirement visas start at 50. Chiang Mai and Bangkok are built around this. Rules and financial requirements change, so verify with a Thai embassy before committing — but the pathway itself is established, which is more than most of the region offers.</p>
+<h2>Vietnam: wonderful, but short leashes</h2><p>Da Nang is cheap and lovely, yet Vietnam has no digital-nomad visa and no retirement visa. Most long-stayers cycle e-visas or visa runs, which works until it doesn't. Treat Da Nang as a superb three-to-six-month base, not yet a settle-forever answer.</p>
+<h2>Malaysia: the grown-up options</h2><p>Malaysia's DE Rantau pass targets remote workers, and MM2H suits semi-retirees with savings. Penang and Kuala Lumpur benefit: English everywhere, strong hospitals, and a legal way to stay that doesn't involve border runs.</p>
+<h2>Indonesia &amp; Taiwan</h2><p>Bali runs on visa-on-arrival extensions, social visas and newer remote-worker options — workable, but paperwork is part of life there. Taiwan is stricter: the Gold Card suits skilled professionals, while others plan around visa-exempt stays. Taipei rewards those who qualify.</p>
+<p class="note">Visa rules change often and this page is a starting point, not advice. Always confirm current requirements with the relevant embassy or immigration authority.</p>
+<p><a href="/slow-living/" style="color:var(--accent);font-weight:600;text-decoration:none">Compare the cities →</a></p>`)
+guide('/guides/healthcare-and-recovery/','Healthcare, gyms & recovery in Asia — SanctaWay','Hospitals, insurance, gyms, saunas and ice baths across Asia slow-living cities — what semi-retirees and nomads actually need.','taipei','Staying well','Health is<br><em>the itinerary.</em>','Semi-retirement only works if your body keeps up. The cities we rate combine serious hospitals with a daily recovery routine.',`
+<p>Ask anyone who has semi-retired in Asia what changed their shortlist and healthcare comes up before rent. A great hospital ten minutes away beats a cheap condo an hour from one.</p>
+<h2>The hospital test</h2><p>Bangkok and Kuala Lumpur have internationally accredited private hospitals used to foreign patients and insurers. Penang is a medical-tourism hub in its own right. Taipei's system is excellent and affordable for residents. Da Nang and Bali are improving, but serious cases still often mean a flight to Bangkok or Singapore — price that into insurance.</p>
+<h2>Insurance, honestly</h2><p>Expat health insurance is the unglamorous line item that makes the maths work. Budget for it in the calculator, keep emergency cover for medical evacuation, and never let a visa's insurance requirement be your only guide to what you need.</p>
+<h2>The daily routine</h2><p>The other half is unglamorous and joyful: a gym you actually go to, a sauna, a cold plunge, a morning swim. Bali's recovery clubs set the template; Bangkok, Da Nang and Chiang Mai now have their own versions. Living somewhere you can train, sweat, soak and sleep well is the whole point.</p>
+<p><a href="/calculator/" style="color:var(--accent);font-weight:600;text-decoration:none">Run your numbers →</a></p>`)
+guide('/guides/first-month/','Your first month in a slow-living city — SanctaWay','A practical first-month playbook: where to stay, how to test neighbourhoods, coworking, SIMs, banking and not signing a year lease too soon.','chiang-mai','Landing well','Land soft.<br><em>Sign nothing yet.</em>','The first month decides whether a city becomes a base or a story. A field-tested way to spend it.',`
+<h2>Week one: be a tourist on purpose</h2><p>Book a serviced apartment or aparthotel in the easiest neighbourhood, not the cheapest. Walk at different hours. Eat where locals queue. Your only job is noticing where you naturally drift back to.</p>
+<h2>Week two: test the routine</h2><p>Try two coworking spaces, one gym, one sauna. Work your real hours. A city that looks perfect on holiday can fail at 9am on a rainy Tuesday — better to learn that in week two than month four.</p>
+<h2>Week three: the paperwork pass</h2><p>Sort the SIM, the bank or fintech account, the insurance, and the visa extension date in your calendar. Visit one hospital or clinic so you know where it is before you need it.</p>
+<h2>Week four: decide like a local</h2><p>Only now look at monthly rentals, in the two neighbourhoods you kept returning to. Negotiate monthly first; a year lease is a reward for a city that has earned it.</p>
+<p><a href="/contribute/" style="color:var(--accent);font-weight:600;text-decoration:none">Share your own landing notes →</a></p>`)
+
 pages.push(page('/join/', 'Join SanctaWay — register & sign in',
  'Create a free SanctaWay account to discuss slow-living cities and share field notes.',
  `<div class="wrap"><div class="pagehero"><p class="kicker">Community</p><h1 style="font-size:clamp(38px,6vw,60px)">Join the<br><em>conversation.</em></h1>
@@ -385,16 +408,28 @@ pages.push(page('/join/', 'Join SanctaWay — register & sign in',
  <label>Password</label><input id="j-pass" type="password" autocomplete="current-password">
  <p><button class="btn" id="j-register" type="button">Create account</button>
  <button class="btn dark" id="j-login" type="button">Sign in</button></p>
- <p id="j-msg" class="note"></p></section></div>
+ <input id="j-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+ <div id="j-captcha"></div>
+ <p id="j-msg" class="note"></p>
+ <p class="note">New accounts confirm by email first. If the email doesn't arrive, check spam, then sign in to resend.</p></section></div>
  <script>
- const SW={url:'${COMMUNITY.supabaseUrl}',key:'${COMMUNITY.supabaseAnonKey}'};
- const msg=document.getElementById('j-msg');
- async function auth(path,extra){if(!SW.url){msg.textContent='Accounts are opening soon — leave this page bookmarked; registration goes live once our community backend is switched on.';return}
-  const email=document.getElementById('j-email').value.trim(),password=document.getElementById('j-pass').value;
-  const r=await fetch(SW.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SW.key,'Content-Type':'application/json'},body:JSON.stringify({email,password,...extra})});
-  const d=await r.json();
-  if(d.access_token){localStorage.setItem('sw_token',d.access_token);msg.textContent='Welcome to SanctaWay.';location.href=new URLSearchParams(location.search).get('next')||'/slow-living/'}
-  else msg.textContent=d.msg||d.message||'Check your email to confirm your account, then sign in.'}
+ const SW={url:'${COMMUNITY.supabaseUrl}',key:'${COMMUNITY.supabaseAnonKey}',siteKey:'${COMMUNITY.turnstileSiteKey}'};
+ const msg=document.getElementById('j-msg'),started=Date.now();let captchaToken='';
+ if(SW.siteKey){const sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js';sc.async=true;document.head.appendChild(sc);
+  window.onloadTurnstileCallback=()=>turnstile.render('#j-captcha',{sitekey:SW.siteKey,callback:t=>captchaToken=t,'expired-callback':()=>captchaToken=''});}
+ async function auth(path,extra){const email=document.getElementById('j-email').value.trim(),password=document.getElementById('j-pass').value;
+  if(document.getElementById('j-honey').value||Date.now()-started<2500){msg.textContent='Please take a moment and try again.';return}
+  if(!email||password.length<8){msg.textContent='Use a valid email and a password of at least 8 characters.';return}
+  if(SW.siteKey&&!captchaToken){msg.textContent='Please complete the human check first.';return}
+  msg.textContent='Working…';
+  try{const body={email,password,...extra};if(captchaToken)body.gotrue_meta_security={captcha_token:captchaToken};
+   const r=await fetch(SW.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SW.key,'Content-Type':'application/json'},body:JSON.stringify(body)});
+   const d=await r.json().catch(()=>({}));
+   if(window.turnstile)turnstile.reset();
+   if(d.access_token){localStorage.setItem('sw_token',d.access_token);msg.textContent='Welcome to SanctaWay.';location.href=new URLSearchParams(location.search).get('next')||'/slow-living/'}
+   else if(r.ok)msg.textContent='Account created — check your email to confirm, then sign in.';
+   else msg.textContent=d.msg||d.message||d.error_description||'That did not work — check your email and password.';
+  }catch(e){msg.textContent='Network hiccup — please try again.'}}
  document.getElementById('j-register').onclick=()=>auth('signup',{data:{display_name:document.getElementById('j-name').value.trim()}});
  document.getElementById('j-login').onclick=()=>auth('token?grant_type=password',{});
  </script>`))

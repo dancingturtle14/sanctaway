@@ -1,4 +1,4 @@
--- SanctaWay community: run once in Supabase SQL editor (David's project)
+-- SanctaWay community: run once in Supabase SQL editor (safe to re-run)
 create table if not exists public.comments (
   id uuid primary key default gen_random_uuid(),
   topic text not null,
@@ -9,9 +9,13 @@ create table if not exists public.comments (
   created_at timestamptz not null default now()
 );
 alter table public.comments enable row level security;
+drop policy if exists "read approved" on public.comments;
+drop policy if exists "post own pending" on public.comments;
 create policy "read approved" on public.comments for select using (status='approved');
 create policy "post own pending" on public.comments for insert to authenticated
   with check (auth.uid()=user_id and status='pending');
--- Moderation: in Supabase Table Editor set status='approved' to publish.
--- Also: Authentication > Providers > Email on; set Site URL https://sanctaway.com
--- Custom SMTP (e.g. Resend free) recommended: built-in sender is rate-limited/team-only.
+-- Moderation: Table Editor > comments > set status='approved'.
+-- Auth settings: Email provider ON, Site URL https://sanctaway.com,
+-- Redirect URLs https://sanctaway.com/**, custom SMTP recommended.
+-- Anti-bot: Authentication > Bot and Abuse Protection > Enable CAPTCHA,
+-- provider Turnstile, paste Turnstile SECRET there; site key goes in build.mjs.
