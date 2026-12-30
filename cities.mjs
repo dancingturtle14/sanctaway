@@ -4,7 +4,33 @@ export const cities = [
     neighbourhoods:['My Khe beachfront','An Thuong expat quarter','Son Tra peninsula edge'],
     nomad:'Growing cafe and coworking scene around An Thuong; beach clubs and recovery gyms (sauna, cold plunge) are the draw. Internet is generally fast in newer buildings — test before signing a lease.',
     visaNote:'Vietnam e-visa rules and stay lengths change; check the official immigration portal before planning a long stay. Working for foreign clients is a grey area in many nomad hubs — get advice for your situation.',
-    sacredId:'my-son', sacredName:'My Son Sanctuary', watchOut:'Rainy season (roughly Sep–Dec) brings heavy rain and occasional flooding; summer is hot and humid.' },
+    sacredId:'my-son', sacredName:'My Son Sanctuary', watchOut:'Rainy season (roughly Sep–Dec) brings heavy rain and occasional flooding; summer is hot and humid.',
+    deep:{
+      intro:'Da Nang works because the pieces sit close together: My Khe beach for the morning swim, the An Thuong grid for cafes and coworking, and the Han River bridges for the evening walk. It is a real Vietnamese city first and a nomad base second, which keeps prices and pretension lower than Bali or Bangkok.',
+      hoods:[
+        ['An Thuong / My An','The landing strip. Walkable streets behind My Khe beach with the densest cluster of cafes, coworking, gyms and international food. Easiest place to get by in English; pay a premium for the convenience.'],
+        ['My Khe beachfront','Sea-view towers along Vo Nguyen Giap. Great for a one-month trial and sunrise swims, more tourist-priced and less neighbourhood feel than a few streets inland.'],
+        ['Son Tra / Man Thai','Quieter, more local, closer to the Son Tra peninsula trails and seafood streets. Better if you ride a scooter and want the beach without the expat bubble.'],
+        ['Hai Chau (river side)','The city centre across the Han River: markets, offices, hospitals and cheaper long leases. Less beach, more everyday Vietnam.']],
+      costs:[
+        ['One-bedroom near the beach','US$450–630 / month on longer leases; from about US$350 away from the beach'],
+        ['Coworking','Day passes about US$8–11; monthly desks about US$135–146 at the better-known spaces'],
+        ['Living costs ex-rent','About US$450 / month for one person (Numbeo average, Oct 2026)'],
+        ['All-in solo budget','About US$1,100–1,300 / month with a beach one-bedroom and a coworking desk']],
+      work:'Coworking Danang, ACE and Flux are the names most arrivals start with; day passes run about US$8–11 and monthly desks about US$135–146 (prices checked against each space in December 2026). Home fibre in newer buildings is generally fast — run a speed test in the actual flat, at your working hours, before signing beyond a month.',
+      visa:'Vietnam has no dedicated digital-nomad visa. Most long-stay visitors use the official e-visa: up to 90 days, single entry US$25 or multiple entry US$50, applied for before departure on the Immigration Department portal (evisa.gov.vn). Treat repeat back-to-back stays as a risk to plan around, not a right, and verify current rules before booking.',
+      sacred:'My Son Sanctuary, the Champa kingdom\'s Hindu temple valley and a UNESCO World Heritage Site since 1999, is roughly 1–1.5 hours from central Da Nang depending on route. Go at opening for soft light and empty paths; ticket prices and closing times reported by guides conflict, so confirm at the gate or official ticket page before you travel.',
+      photo:{ file:'Da_Nang_Dragon_Bridge_(II).jpg', credit:'Supanut Arunoprayote / Wikimedia Commons', alt:'Dragon Bridge over the Han River at night, Da Nang', caption:'The Dragon Bridge over the Han River — the evening walk that anchors the river side of the city.' },
+      faqs:[
+        ['How much does it cost to live in Da Nang for a month?','About US$1,100–1,300 for a single person including a one-bedroom near the beach and a coworking membership, based on December 2026 prices. Leaner budgets near US$900 are possible inland without a monthly desk.'],
+        ['Which neighbourhood should a digital nomad choose in Da Nang?','An Thuong / My An, behind My Khe beach: the walkable cluster of cafes, coworking spaces and gyms, and the easiest place to land in English. Move inland or to Son Tra once you know the city and want lower rent.'],
+        ['Can digital nomads stay long-term in Vietnam?','Vietnam has no digital-nomad visa. The official e-visa allows up to 90 days (US$25 single entry, US$50 multiple entry via evisa.gov.vn); longer or repeated stays need current official advice.'],
+        ['When is the worst time to base in Da Nang?','The rainy season, roughly September to December, brings heavy rain and occasional flooding. February to April is the sweet spot many residents aim for.']],
+      sources:[
+        ['Vietnam Immigration Department — official e-visa portal','https://evisa.gov.vn'],
+        ['UNESCO — My Son Sanctuary World Heritage listing','https://whc.unesco.org/en/list/949/'],
+        ['Coworking prices checked against each space, December 2026 (Coworking Danang, ACE, Flux)','https://visitdanang.org/digital-nomad-da-nang/']]
+    } },
   { slug:'chiang-mai', name:'Chiang Mai', country:'Thailand', hook:'The original nomad capital: mountain air, temple bells, and a coworking desk for the price of two coffees back home.',
     monthlyUsd:[900,1500], rentUsd:[300,600], bestFor:'Deep nomad community and low day-to-day costs',
     neighbourhoods:['Nimman','Old City moat','Santitham'],
