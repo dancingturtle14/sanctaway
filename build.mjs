@@ -46,8 +46,8 @@ async function swLoad(){if(!SW.url){el.innerHTML='<p>Community accounts are open
  const rows=await r.json();if(!r.ok||!Array.isArray(rows)){el.innerHTML='<p>Discussion is being switched on — comments will appear here shortly.</p>';return}el.innerHTML=rows.length?rows.map(x=>'<p><b>'+x.display_name.replace(/</g,'&lt;')+'</b><br>'+x.body.replace(/</g,'&lt;')+'</p>').join(''):'<p>No comments yet — start the conversation.</p>'}
 form.onsubmit=async e=>{e.preventDefault();const t=localStorage.getItem('sw_token');if(!t){location.href='/join/?next='+encodeURIComponent(location.pathname);return}
  const body=document.getElementById('sw-body').value.trim();if(!body)return;
- const r=await fetch(SW.url+'/rest/v1/comments',{method:'POST',headers:{apikey:SW.key,Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({topic:SW.topic,body})});
- document.getElementById('sw-msg').textContent=r.ok?'Thanks — your comment is awaiting moderation.':(r.status===401?'Your session expired — please sign in again.':'Could not post yet — discussion is being switched on.');if(r.ok)form.reset()};
+ const r=await fetch(SW.url+'/rest/v1/comments',{method:'POST',headers:{apikey:SW.key,Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({topic:SW.topic,body,display_name:localStorage.getItem('sw_name')||'Reader'})});
+ document.getElementById('sw-msg').textContent=r.ok?'Thanks — your comment is awaiting moderation. See it on your profile page.':(r.status===401?'Your session expired — please sign in again.':'Could not post yet — discussion is being switched on.');if(r.ok)form.reset()};
 swLoad();
 </script>`
 const CSS = `
@@ -186,6 +186,7 @@ h1{font-size:clamp(36px,10vw,48px)}h2{font-size:30px}.lede{font-size:17px}
 .facts{grid-template-columns:1fr 1fr;gap:12px;margin-top:-30px}.fact{padding:16px}.fact .v{font-size:16px}
 .feature .bd,.split .bd{padding:30px 24px}.discuss{padding:26px 22px}.sacred{flex-direction:column;align-items:flex-start}
 .band{padding-top:48px;padding-bottom:56px;margin-top:52px}.split{margin-top:52px}
+.bmbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:600 13.5px var(--sans);cursor:pointer}.bmbtn.on{background:var(--ink);color:#fff}.plist{display:grid;gap:14px;margin:20px 0}.pcard{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}.pcard a{font-weight:600;color:var(--accent);text-decoration:none}.status{font:700 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
 footer{padding-top:48px;padding-bottom:36px;margin-top:60px}footer .cols{grid-template-columns:1fr;gap:28px}
 .pagehero{padding-top:48px}.article p{font-size:16.5px}}
 `
@@ -205,7 +206,7 @@ ${ogImg ? `<meta property="og:image" content="${ogImg}">` : ''}
 <style>${CSS}</style></head><body>
 <div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · The Asia slow-living guide for nomads &amp; semi-retirees</span><span>Honest costs · Real neighbourhoods</span></div></div>
 <header><div class="wrap nav"><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
-<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a href="/join/">Join</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a href="/join/" id="nav-join">Join</a><a href="/profile/">My page</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
 <main>${body}</main>
 <footer><div class="wrap"><div class="cols">
 <div><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
@@ -216,6 +217,21 @@ ${ogImg ? `<meta property="og:image" content="${ogImg}">` : ''}
 <div class="credits">Costs are planning ranges, not quotes. Visa and tax rules change — always verify with official sources.<br>
 Photography via Wikimedia Commons: ${Object.values(IMG).map(i=>esc(i.credit)).join(' · ')}.<br>© 2026 SanctaWay.</div>
 </div></footer>
+<script>
+(function(){var t=localStorage.getItem('sw_token');var j=document.getElementById('nav-join');if(t&&j){j.textContent='My page';j.href='/profile/'}
+window.swBookmarks=function(){try{return JSON.parse(localStorage.getItem('sw_bookmarks')||'[]')}catch(e){return[]}};
+window.swToggleBookmark=function(path,title,btn){var b=window.swBookmarks(),i=b.findIndex(x=>x.path===path);
+ if(i>=0)b.splice(i,1);else b.unshift({path:path,title:title});
+ localStorage.setItem('sw_bookmarks',JSON.stringify(b));
+ if(btn){btn.classList.toggle('on',i<0);btn.textContent=i<0?'★ Bookmarked':'☆ Bookmark this page'}
+ var tok=localStorage.getItem('sw_token');
+ if(tok){var SW={url:'https://xbwyvkeyujibcnqonuhi.supabase.co',key:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe'};
+  if(i<0)fetch(SW.url+'/rest/v1/bookmarks',{method:'POST',headers:{apikey:SW.key,Authorization:'Bearer '+tok,'Content-Type':'application/json',Prefer:'resolution=merge-duplicates'},body:JSON.stringify({path:path,title:title})}).catch(function(){});
+  else fetch(SW.url+'/rest/v1/bookmarks?path=eq.'+encodeURIComponent(path),{method:'DELETE',headers:{apikey:SW.key,Authorization:'Bearer '+tok}}).catch(function(){});}};
+document.querySelectorAll('[data-bookmark]').forEach(function(btn){var path=btn.getAttribute('data-bookmark')||location.pathname;
+ if(window.swBookmarks().some(x=>x.path===path)){btn.classList.add('on');btn.textContent='★ Bookmarked'}
+ btn.onclick=function(){window.swToggleBookmark(path,document.title.replace(' | SanctaWay',''),btn)};});})();
+</script>
 </body></html>` }
 }
 
@@ -234,7 +250,7 @@ const hero = (slug, kicker, titleHtml, lede, buttons='') => `<div class="hero">
 const discuss = topic => `<div class="discuss"><p class="kicker">Discussion</p>
 <h2>Talk about ${esc(topic)}</h2>
 <p>Lived here, passing through, or pricing the move? Create a free SanctaWay account and join in. Comments are moderated before they appear.</p>
-<div id="sw-comments"><p>Loading comments…</p></div>
+<p><button class="bmbtn" type="button" data-bookmark="">☆ Bookmark this page</button></p><div id="sw-comments"><p>Loading comments…</p></div>
 <form id="sw-form"><label>Your comment</label><textarea id="sw-body" rows="4" placeholder="Share your experience, question or correction…"></textarea>
 <p><button class="btn dark" type="submit">Post comment</button> <a class="btn" href="/join/" style="background:transparent;color:var(--ink);border-color:var(--ink)">Register / sign in</a></p><p id="sw-msg"></p></form>
 </div>${communityScript(topic)}`
@@ -426,8 +442,8 @@ pages.push(page('/join/', 'Join SanctaWay — register & sign in',
    const r=await fetch(SW.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SW.key,'Content-Type':'application/json'},body:JSON.stringify(body)});
    const d=await r.json().catch(()=>({}));
    captchaToken='';if(window.turnstile)turnstile.reset();
-   if(d.access_token){localStorage.setItem('sw_token',d.access_token);msg.textContent='Welcome to SanctaWay.';location.href=new URLSearchParams(location.search).get('next')||'/slow-living/'}
-   else if(r.ok)msg.textContent='Account created — check your email to confirm, then sign in.';
+   if(d.access_token){localStorage.setItem('sw_token',d.access_token);msg.textContent='Welcome to SanctaWay.';localStorage.setItem('sw_name',(d.user&&d.user.user_metadata&&d.user.user_metadata.display_name)||document.getElementById('j-name').value.trim()||'Reader');location.href=new URLSearchParams(location.search).get('next')||'/profile/?welcome=1'}
+   else if(r.ok){localStorage.setItem('sw_name',document.getElementById('j-name').value.trim()||'Reader');location.href='/join/success/'}
    else msg.textContent=d.msg||d.message||d.error_description||'That did not work — check your email and password.';
   }catch(e){msg.textContent='Network hiccup — please try again.'}}
  document.getElementById('j-register').onclick=()=>auth('signup',{data:{display_name:document.getElementById('j-name').value.trim()}});
@@ -453,6 +469,69 @@ pages.push(page('/privacy/', 'Privacy — SanctaWay', 'How SanctaWay handles dat
 pages.push(page('/contact/', 'Contact — SanctaWay', 'Contact SanctaWay.',
  `<div class="wrap"><div class="pagehero"><p class="kicker">Contact</p><h1 style="font-size:clamp(38px,6vw,60px)">Say hello.</h1></div>
 <article class="article"><p>Corrections, contributions and partnerships all start on the <a href="/contribute/">contribute page</a>, which opens our public, editor-moderated review queue. That keeps every suggestion visible and accountable — including ours.</p></article></div>`))
+
+pages.push(page('/join/success/', 'Welcome to SanctaWay — confirm your email',
+ 'Your SanctaWay account is created. Confirm your email, then sign in to discuss and bookmark city guides.',
+ `<div class="wrap"><div class="pagehero"><p class="kicker">Account created</p>
+ <h1 style="font-size:clamp(38px,6vw,60px)">Welcome to<br><em>SanctaWay.</em></h1>
+ <p class="lede">One last step: open the confirmation email we just sent and tap the link. Then sign in — your personal page will hold your bookmarks and comments.</p>
+ <p><a class="btn" href="/join/">Sign in</a><a class="btn dark" href="/slow-living/">Browse the cities</a></p>
+ <p class="note">No email after a few minutes? Check spam or promotions. The confirmation link brings you back to SanctaWay.</p>
+ </div></div>`))
+
+pages.push(page('/profile/', 'My SanctaWay page — bookmarks & comments',
+ 'Your SanctaWay personal page: bookmarks, your discussion comments and account settings.',
+ `<div class="wrap"><div class="pagehero"><p class="kicker">My page</p>
+ <h1 style="font-size:clamp(38px,6vw,60px)" id="p-hello">Hello.</h1>
+ <p class="lede" id="p-meta">Loading your account…</p></div>
+ <section class="article" style="padding-top:10px;max-width:860px">
+ <h2>Bookmarks</h2><div class="plist" id="p-bookmarks"><p>Loading…</p></div>
+ <h2>My comments</h2><div class="plist" id="p-comments"><p>Loading…</p></div>
+ <h2>Account</h2>
+ <label>Display name</label><input id="p-name">
+ <p><button class="btn" id="p-save" type="button">Save name</button>
+ <button class="btn dark" id="p-out" type="button">Sign out</button></p>
+ <p id="p-msg" class="note"></p>
+ </section></div>
+ <script>
+ const SW={url:'${COMMUNITY.supabaseUrl}',key:'${COMMUNITY.supabaseAnonKey}'};
+ const tok=localStorage.getItem('sw_token');
+ if(!tok)location.href='/join/?next='+encodeURIComponent('/profile/');
+ const H={apikey:SW.key,Authorization:'Bearer '+tok};
+ const esc2=s=>String(s||'').replace(/</g,'&lt;');
+ if(new URLSearchParams(location.search).get('welcome'))document.getElementById('p-msg').textContent='Welcome — this is your personal page. Bookmark any city or guide and it will wait for you here.';
+ async function load(){
+  const ur=await fetch(SW.url+'/auth/v1/user',{headers:H});
+  if(!ur.ok){localStorage.removeItem('sw_token');location.href='/join/?next='+encodeURIComponent('/profile/');return}
+  const u=await ur.json();const name=(u.user_metadata&&u.user_metadata.display_name)||localStorage.getItem('sw_name')||'Reader';
+  localStorage.setItem('sw_name',name);
+  document.getElementById('p-hello').textContent='Hello, '+name+'.';
+  document.getElementById('p-meta').textContent=u.email+' · member since '+new Date(u.created_at).toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+  document.getElementById('p-name').value=name;
+  // bookmarks: local first, merge Supabase if table exists
+  let bm=[];try{bm=JSON.parse(localStorage.getItem('sw_bookmarks')||'[]')}catch(e){}
+  try{const br=await fetch(SW.url+'/rest/v1/bookmarks?select=path,title,created_at&order=created_at.desc',{headers:H});
+   if(br.ok){const rows=await br.json();const seen=new Set(bm.map(x=>x.path));
+    rows.forEach(x=>{if(!seen.has(x.path))bm.push(x)});localStorage.setItem('sw_bookmarks',JSON.stringify(bm));}}catch(e){}
+  const bel=document.getElementById('p-bookmarks');
+  bel.innerHTML=bm.length?bm.map(x=>'<div class="pcard"><a href="'+esc2(x.path)+'">'+esc2(x.title||x.path)+'</a> <button class="bmbtn" data-remove="'+esc2(x.path)+'">Remove</button></div>').join('')
+   :'<p>No bookmarks yet — open any city guide and tap “Bookmark this page”.</p>';
+  bel.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{window.swToggleBookmark(b.getAttribute('data-remove'),'',null);load()});
+  const cr=await fetch(SW.url+'/rest/v1/comments?select=topic,body,status,created_at&user_id=eq.'+u.id+'&order=created_at.desc',{headers:H});
+  const cel=document.getElementById('p-comments');
+  if(cr.ok){const rows=await cr.json();
+   cel.innerHTML=rows.length?rows.map(x=>'<div class="pcard"><span class="status">'+esc2(x.status)+'</span> · '+esc2(x.topic)+'<br>'+esc2(x.body)+'</div>').join('')
+    :'<p>No comments yet — join a discussion under any city guide.</p>';}
+  else cel.innerHTML='<p>Your comments will appear here once discussion is fully switched on.</p>';
+ }
+ document.getElementById('p-save').onclick=async()=>{const name=document.getElementById('p-name').value.trim();if(!name)return;
+  const r=await fetch(SW.url+'/auth/v1/user',{method:'PUT',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({data:{display_name:name}})});
+  document.getElementById('p-msg').textContent=r.ok?'Name saved.':'Could not save — sign in again and retry.';
+  if(r.ok){localStorage.setItem('sw_name',name);load()}};
+ document.getElementById('p-out').onclick=()=>{localStorage.removeItem('sw_token');location.href='/join/'};
+ load();
+ </script>`))
+
 
 rmSync('dist', { recursive: true, force: true })
 for (const p of pages) {

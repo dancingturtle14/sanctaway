@@ -21,3 +21,19 @@ grant insert on public.comments to authenticated;
 -- Redirect URLs https://sanctaway.com/**, custom SMTP recommended.
 -- Anti-bot: Authentication > Bot and Abuse Protection > Enable CAPTCHA,
 -- provider Turnstile, paste Turnstile SECRET there; site key goes in build.mjs.
+
+-- Forum upgrade (2026-12-30): bookmarks + read own comments (incl. pending)
+drop policy if exists "read own" on public.comments;
+create policy "read own" on public.comments for select to authenticated using (auth.uid()=user_id);
+create table if not exists public.bookmarks (
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  path text not null,
+  title text not null default '',
+  created_at timestamptz not null default now(),
+  primary key (user_id, path)
+);
+alter table public.bookmarks enable row level security;
+drop policy if exists "own bookmarks" on public.bookmarks;
+create policy "own bookmarks" on public.bookmarks for all to authenticated
+  using (auth.uid()=user_id) with check (auth.uid()=user_id);
+grant select, insert, delete on public.bookmarks to authenticated;
