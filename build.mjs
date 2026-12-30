@@ -1,6 +1,7 @@
-// SanctaWay clean rebuild (2026-12-30): zero-dependency static generator.
-// Asia slow living / digital nomad / semi-retirement. Old temple atlas retired;
-// legacy URLs redirect via 404.html.
+// SanctaWay (2026-12-30 redesign): zero-dependency static generator.
+// Asia slow living / digital nomad / semi-retirement guide.
+// Design reference: Atlas Obscura + editorial travel guides — white ground,
+// photo-led cards, serif display type, hook-first headlines. No yellow paper.
 import { mkdirSync, writeFileSync, rmSync } from 'node:fs'
 import { cities } from './cities.mjs'
 
@@ -8,163 +9,306 @@ const SITE = 'https://sanctaway.com'
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
 const money = n => 'US$' + n.toLocaleString('en-US')
 
+// Photos: Wikimedia Commons (free licences), served via Special:FilePath thumbnails.
+const IMG = {
+  'da-nang':    { file:'My_Khe_Beach_Danang_Coastline.jpg', credit:'Jpatokal / Wikimedia Commons', alt:'My Khe Beach coastline, Da Nang' },
+  'chiang-mai': { file:'Wat_Phra_That_Doi_Suthep_Chaing_Mai.jpg', credit:'Kosin Sukhum / Wikimedia Commons', alt:'Wat Phra That Doi Suthep above Chiang Mai' },
+  'penang':     { file:'Farquhar_Street_in_George_Town,_Penang.jpg', credit:'HundenvonPenang / Wikimedia Commons', alt:'Farquhar Street, George Town, Penang' },
+  'bali':       { file:'Cliff_at_Uluwatu_temple,_Bali.jpg', credit:'Emma Thery / Wikimedia Commons', alt:'Cliff at Uluwatu Temple, Bali' },
+  'bangkok':    { file:'Wat_Arun_Bangkok._(48047658306).jpg', credit:'Bernard Spragg / Wikimedia Commons (CC0)', alt:'Wat Arun on the Chao Phraya, Bangkok' },
+  'taipei':     { file:'View_of_Taipei,_centered_on_101,_from_Xiangshan.jpg', credit:'Mliu92 / Wikimedia Commons', alt:'Taipei skyline and Taipei 101 from Xiangshan' },
+}
+const img = (slug, w=1200) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(IMG[slug].file)}?width=${w}`
+
 const CSS = `
-:root{--paper:#f7f2e7;--ink:#1c1913;--soft:#4a4438;--muted:#7a7263;--line:#ddd2bd;--red:#9c3b2e;--card:#fffdf6}
+:root{--bg:#ffffff;--ink:#14202e;--ink2:#0d1826;--soft:#44536a;--muted:#7c8a9c;--line:#e3e9f0;
+--accent:#c23b22;--teal:#0e6b6e;--wash:#f3f6f9;--radius:16px;
+--serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Georgia,'Times New Roman',serif}
-a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
-.logo{font-size:26px;font-weight:700;letter-spacing:.02em;text-decoration:none}.logo span{color:var(--red)}
-nav{display:flex;gap:20px;flex-wrap:wrap;font:600 13px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-nav a{text-decoration:none}nav a:hover{color:var(--red)}
-.hero{padding:72px 0 48px;border-bottom:3px double var(--ink)}
-.kicker{font:700 12px system-ui;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:0 0 18px;font-weight:500}
-h1 em{color:var(--red)}h2{font-size:clamp(28px,4vw,40px);font-weight:500;margin:0 0 8px}
-h3{font-size:24px;font-weight:500;margin:0 0 6px}
-.lede{font-size:20px;color:var(--soft);max-width:680px}
-.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:12px 22px;text-decoration:none;font:600 14px system-ui;letter-spacing:.06em;margin:10px 10px 0 0}
-.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-section{padding:48px 0}.head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:24px;flex-wrap:wrap}
-.head a{font:600 13px system-ui;letter-spacing:.06em;text-transform:uppercase;color:var(--red);text-decoration:none}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.card{background:var(--card);padding:26px;text-decoration:none;display:block}
-.card:hover{background:#fff8ea}.card .no{font:700 12px system-ui;color:var(--muted);letter-spacing:.2em}
-.card .cty{font:700 12px system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:10px 0 4px}
-.card p{color:var(--soft);margin:6px 0}.price{font:700 14px system-ui;margin-top:14px}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:28px 0}
-.fact{background:var(--card);padding:18px}.fact b{display:block;font:700 11px system-ui;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-.prose{max-width:720px}.prose p{color:var(--soft)}
-.note{border-left:3px solid var(--red);padding:4px 0 4px 16px;color:var(--soft);margin:24px 0}
-footer{border-top:3px double var(--ink);padding:36px 0 48px;margin-top:24px;color:var(--muted);font-size:15px}
-footer nav{margin:14px 0}
-label{display:block;font:600 13px system-ui;letter-spacing:.05em;margin:18px 0 6px}
-input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);background:#fff;font:16px system-ui}
-.out{background:var(--ink);color:var(--paper);padding:24px;margin-top:24px}.out b{font-size:30px;display:block}
-@media(max-width:640px){.hero{padding:44px 0 32px}section{padding:34px 0}nav{gap:14px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.topbar{background:var(--ink2);color:#cfe0ee;font:600 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:8px 22px;flex-wrap:wrap}
+.topbar b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;flex-wrap:wrap}
+.logo{font:700 30px/1 var(--serif);letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:26px;align-items:center;flex-wrap:wrap;font:600 13px var(--sans);letter-spacing:.09em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--accent)}
+nav a.cta{background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px}
+nav a.cta:hover{background:var(--accent)}
+.kicker{font:700 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+h1{font:600 clamp(44px,7vw,82px)/1.02 var(--serif);letter-spacing:-.015em;margin:0 0 18px}
+h1 em{font-style:italic;color:var(--accent)}
+h2{font:600 clamp(30px,4vw,44px)/1.12 var(--serif);letter-spacing:-.01em;margin:0}
+h3{font:600 25px/1.2 var(--serif);margin:0}
+.lede{font-size:19.5px;line-height:1.6;color:var(--soft);max-width:660px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;
+font:600 14.5px var(--sans);letter-spacing:.03em;margin:14px 12px 0 0;border:1px solid var(--accent);cursor:pointer}
+.btn:hover{background:#a5301b}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.btn.dark{background:var(--ink);border-color:var(--ink)}
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,34,.28),rgba(10,20,34,.18) 42%,rgba(10,20,34,.82))}
+.hero .inner{position:relative;padding:118px 0 84px}
+.hero .kicker{color:#ffb59f}
+.hero h1{max-width:820px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero h1 em{color:#ffb59f}
+.hero .lede{color:#e8f0f7}
+.hero .credit{position:absolute;right:18px;bottom:14px;font-size:11.5px;color:rgba(255,255,255,.75);z-index:2}
+.stats{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 18px 44px rgba(20,32,46,.10);
+display:grid;grid-template-columns:repeat(4,1fr);margin:-44px auto 0;position:relative;z-index:3;overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid var(--line)}.stat:first-child{border-left:0}
+.stat b{display:block;font:600 27px var(--serif);color:var(--ink)}
+.stat span{font:600 11.5px var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+section{padding:64px 0 8px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:30px;flex-wrap:wrap}
+.head p{color:var(--soft);max-width:520px;margin:8px 0 0}
+.head a.more{font:600 13px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--accent);text-decoration:none;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;
+display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(20,32,46,.14)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--wash)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.06)}
+.card .bd{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{font:700 11.5px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.card p{color:var(--soft);margin:0;font-size:15.5px;line-height:1.58;flex:1}
+.meta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px;margin-top:8px}
+.price{font:700 15px var(--sans)}.price small{display:block;font:600 10.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.arrow{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--accent);font-size:17px}
+.feature{display:grid;grid-template-columns:1.25fr 1fr;border-radius:20px;overflow:hidden;background:var(--ink2);color:#fff;text-decoration:none}
+.feature .ph{min-height:420px}.feature .ph img{width:100%;height:100%;object-fit:cover}
+.feature .bd{padding:44px 42px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.feature .tag{color:#ffb59f}.feature h2{color:#fff}.feature p{color:#c9d8e6;margin:0}
+.feature .price{color:#fff}.feature .price small{color:#93a9bd}
+.feature .meta{border-top-color:rgba(255,255,255,.18)}
+.band{background:var(--wash);margin-top:72px;padding:64px 0 72px}
+.hoods{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.hood{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.hood .tag{color:var(--teal)}.hood p{color:var(--soft);font-size:15.5px;margin:8px 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;border-radius:20px;overflow:hidden;margin:72px 0 8px}
+.split .ph{min-height:360px}.split .ph img{width:100%;height:100%;object-fit:cover}
+.split .bd{background:var(--teal);color:#fff;padding:48px 44px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.split .tag{color:#a8e0dd}.split p{color:#d7efed;margin:0}
+.split .btn{background:#fff;color:var(--teal);border-color:#fff}
+.pagehero{padding:72px 0 10px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:-40px auto 0;position:relative;z-index:3}
+.fact{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:0 14px 34px rgba(20,32,46,.09)}
+.fact b{display:block;font:700 11px var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.fact .v{font:600 19px/1.35 var(--serif)}
+.article{max-width:760px;padding:44px 0 8px}
+.article h2{font-size:31px;margin:38px 0 10px}
+.article h2:first-child{margin-top:0}
+.article p{color:var(--soft);font-size:17.5px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.chip{background:var(--wash);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font:600 14px var(--sans);color:var(--ink)}
+.note{border-left:3px solid var(--accent);background:#fdf3f0;border-radius:0 12px 12px 0;padding:16px 20px;color:var(--soft);margin:28px 0;font-size:15.5px}
+.sacred{display:flex;gap:22px;align-items:center;background:var(--wash);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin:34px 0}
+.sacred .ic{font-size:34px}.sacred p{margin:4px 0 0}
+label{display:block;font:600 13px var(--sans);letter-spacing:.05em;margin:20px 0 7px}
+input,select,textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:#fff;font:16px var(--sans);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+.out{background:var(--ink2);color:#dbe7f2;border-radius:var(--radius);padding:28px;margin-top:28px;font-size:16.5px}
+.out b{font:600 36px var(--serif);color:#fff;display:block;margin:4px 0}
+footer{background:var(--ink2);color:#a9bccd;margin-top:84px;padding:60px 0 40px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+footer .logo{color:#fff}footer h4{font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#fff;margin:6px 0 14px}
+footer nav{flex-direction:column;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:15px}
+footer nav a{color:#a9bccd}footer nav a:hover{color:#fff}
+.credits{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:20px;font-size:12.5px;color:#7e93a8;line-height:1.7}
+@media(max-width:960px){.grid,.hoods{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:repeat(2,1fr)}
+.stats{grid-template-columns:repeat(2,1fr)}.stat{border-top:1px solid var(--line)}
+.feature,.split{grid-template-columns:1fr}.feature .ph,.split .ph{min-height:280px}
+footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.grid,.hoods{grid-template-columns:1fr}.hero .inner{padding:76px 0 72px}
+section{padding:46px 0 4px}nav{gap:16px}.logo{font-size:26px}.facts{grid-template-columns:1fr 1fr}
+.feature .bd,.split .bd{padding:32px 26px}footer .cols{grid-template-columns:1fr}}
 `
 
-function page(path, title, desc, body, extra='') {
+function page(path, title, desc, body, ogImg) {
   return { path, html: `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${SITE}${path}"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>S</text></svg>">
+<link rel="canonical" href="${SITE}${path}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%2314202e'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Georgia'>S</text></svg>">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website">
+${ogImg ? `<meta property="og:image" content="${ogImg}">` : ''}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZFD8PKMWN"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-CZFD8PKMWN')</script>
-<style>${CSS}</style>${extra}</head><body>
+<style>${CSS}</style></head><body>
+<div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · Asia slow-living guide</span><span>Costs checked 30 Dec 2026</span></div></div>
 <header><div class="wrap nav"><a class="logo" href="/">Sancta<span>Way</span></a>
-<nav><a href="/slow-living/">Slow Living</a><a href="/calculator/">Calculator</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></div></header>
-<main class="wrap">${body}</main>
-<footer><div class="wrap"><a class="logo" href="/">Sancta<span>Way</span></a>
-<p>Asia slow living, digital-nomad bases and semi-retirement planning — honest costs, real neighbourhoods, and the sacred places that keep a city honest.</p>
-<nav><a href="/slow-living/">Slow Living</a><a href="/calculator/">Calculator</a><a href="/contribute/">Contribute</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
-<p>Costs are planning ranges checked 30 December 2026, not quotes. Visa and tax rules change — always verify with official sources. © 2026 SanctaWay.</p></div></footer>
+<nav><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
+<main>${body}</main>
+<footer><div class="wrap"><div class="cols">
+<div><a class="logo" href="/">Sancta<span>Way</span></a>
+<p>An independent guide to living slower in Asia — honest city costs, real neighbourhoods, and the sacred places that keep a city honest.</p></div>
+<div><h4>Guides</h4><nav>${cities.map(c=>`<a href="/slow-living/${c.slug}/">${esc(c.name)}</a>`).join('')}</nav></div>
+<div><h4>SanctaWay</h4><nav><a href="/slow-living/">All cities</a><a href="/calculator/">Cost calculator</a><a href="/contribute/">Contribute a place</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav></div>
+</div>
+<div class="credits">Costs are planning ranges checked 30 December 2026, not quotes. Visa and tax rules change — always verify with official sources.<br>
+Photography via Wikimedia Commons: ${Object.values(IMG).map(i=>esc(i.credit)).join(' · ')}.<br>© 2026 SanctaWay.</div>
+</div></footer>
 </body></html>` }
 }
 
-const cityCard = (c,i) => `<a class="card" href="/slow-living/${c.slug}/">
-<div class="no">No. ${String(i+1).padStart(2,'0')}</div><p class="cty">${esc(c.country)}</p>
-<h3>${esc(c.name)}</h3><p>${esc(c.hook)}</p>
-<p class="price">${money(c.monthlyUsd[0])}–${money(c.monthlyUsd[1])} / month</p></a>`
+const cityCard = c => `<a class="card" href="/slow-living/${c.slug}/">
+<div class="ph"><img src="${img(c.slug, 900)}" alt="${esc(IMG[c.slug].alt)}" loading="lazy"></div>
+<div class="bd"><span class="tag">${esc(c.country)}</span><h3>${esc(c.name)}</h3><p>${esc(c.hook)}</p>
+<div class="meta"><span class="price"><small>Monthly budget</small>${money(c.monthlyUsd[0])}–${money(c.monthlyUsd[1])}</span><span class="arrow">→</span></div>
+</div></a>`
+
+const hero = (slug, kicker, titleHtml, lede, buttons='') => `<div class="hero">
+<img class="bg" src="${img(slug, 1800)}" alt="${esc(IMG[slug].alt)}"><div class="shade"></div>
+<div class="wrap inner"><p class="kicker">${esc(kicker)}</p><h1>${titleHtml}</h1>
+<p class="lede">${lede}</p>${buttons}</div>
+<span class="credit">Photo: ${esc(IMG[slug].credit)}</span></div>`
 
 const pages = []
+const [featured, ...rest] = cities
 
-pages.push(page('/', 'SanctaWay — Asia slow living, digital nomad & semi-retirement',
+pages.push(page('/', 'SanctaWay — Asia slow living, digital nomad & semi-retirement guide',
  'City guides for digital nomads and semi-retirement planners in Asia: monthly costs, neighbourhoods, coworking, gyms, saunas and sacred places.',
- `<div class="hero"><p class="kicker">Asia slow living · Digital nomad · Semi-retirement</p>
-<h1>Live slower,<br><em>somewhere in Asia.</em></h1>
-<p class="lede">Six honest city guides for people who work from a laptop, train in the morning, and want a life that costs less and means more — monthly budgets, neighbourhoods, coworking, gyms &amp; saunas, and one sacred place per city to keep it grounded.</p>
-<a class="btn" href="/slow-living/">Browse the cities</a><a class="btn alt" href="/calculator/">Run the numbers</a></div>
-<section><div class="head"><h2>Slow-living cities</h2><a href="/slow-living/">All guides →</a></div>
-<div class="grid">${cities.map(cityCard).join('')}</div></section>
-<section><div class="head"><h2>How SanctaWay works</h2></div><div class="grid">
-<div class="card"><div class="no">01</div><h3>Pick a base</h3><p>Compare monthly costs and neighbourhoods across six proven nomad and semi-retirement bases.</p></div>
-<div class="card"><div class="no">02</div><h3>Run the numbers</h3><p>Our calculator turns a monthly budget into the savings target behind it — no spreadsheets needed.</p></div>
-<div class="card"><div class="no">03</div><h3>Contribute</h3><p>Lived somewhere we haven't? Submit a place or a correction. Every submission is editor-reviewed before it appears.</p></div>
-</div></section>`))
+ hero('bali', 'Asia slow living · Digital nomad · Semi-retirement',
+  'Live slower,<br><em>somewhere in Asia.</em>',
+  'Honest guides to the cities where a laptop, a morning swim and a slower life fit in the same day — monthly budgets, neighbourhoods, coworking, gyms &amp; saunas, and one sacred place per city to keep it grounded.',
+  '<a class="btn" href="/slow-living/">Browse the cities</a><a class="btn ghost" href="/calculator/">What would it cost?</a>') + `
+<div class="wrap"><div class="stats">
+<div class="stat"><b>6</b><span>City guides</span></div>
+<div class="stat"><b>${money(900)}+</b><span>Monthly budgets from</span></div>
+<div class="stat"><b>18</b><span>Neighbourhoods mapped</span></div>
+<div class="stat"><b>Editor</b><span>Reviewed, dated, honest</span></div>
+</div>
+<section><div class="head"><div><p class="kicker">Editors' pick</p><h2>Start with Da Nang</h2></div>
+<a class="more" href="/slow-living/">All city guides →</a></div>
+<a class="feature" href="/slow-living/${featured.slug}/">
+<div class="ph"><img src="${img(featured.slug, 1400)}" alt="${esc(IMG[featured.slug].alt)}"></div>
+<div class="bd"><span class="tag">${esc(featured.country)} · Featured guide</span><h2>${esc(featured.name)}</h2>
+<p>${esc(featured.hook)} ${esc(featured.bestFor)} — with neighbourhoods from ${esc(featured.neighbourhoods[0])} to ${esc(featured.neighbourhoods[2])}, and ${esc(featured.sacredName)} an hour away when the city gets loud.</p>
+<div class="meta"><span class="price"><small>Monthly budget</small>${money(featured.monthlyUsd[0])}–${money(featured.monthlyUsd[1])}</span><span class="arrow">→</span></div>
+</div></a></section>
+<section><div class="head"><div><p class="kicker">The shortlist</p><h2>Slow-living cities</h2>
+<p>Chosen for the same bundle: affordable rent, fast internet, a gym-and-sauna routine, good food, and somewhere sacred within reach.</p></div></div>
+<div class="grid">${rest.map(cityCard).join('')}</div></section>
+</div>
+<div class="band"><div class="wrap">
+<div class="head"><div><p class="kicker">Neighbourhoods</p><h2>Where life actually happens</h2>
+<p>Every guide names the streets we'd live on — not just the city we'd land in.</p></div></div>
+<div class="hoods">${cities.slice(0,3).map(c=>`<div class="hood"><span class="tag">${esc(c.name)}</span>
+<h3 style="margin-top:8px">${esc(c.neighbourhoods[0])}</h3><p>${esc(c.bestFor)}. Also consider ${esc(c.neighbourhoods[1])} and ${esc(c.neighbourhoods[2])}.</p>
+<p><a href="/slow-living/${c.slug}/" style="color:var(--accent);font-weight:600;text-decoration:none">Read the ${esc(c.name)} guide →</a></p></div>`).join('')}
+</div></div></div>
+<div class="wrap"><div class="split">
+<div class="ph"><img src="${img('chiang-mai', 1200)}" alt="${esc(IMG['chiang-mai'].alt)}" loading="lazy"></div>
+<div class="bd"><span class="tag">From the community</span><h2 style="color:#fff">Know a place we should?</h2>
+<p>SanctaWay grows by field notes from people who actually live in these cities. Share a neighbourhood, a recovery gym, a coworking desk or a sacred corner — an editor reads and checks every submission before it appears.</p>
+<div><a class="btn" href="/contribute/">Contribute a place</a></div></div>
+</div></div>`, img('bali', 1200)))
 
 pages.push(page('/slow-living/', 'Slow-living cities in Asia — SanctaWay',
  'Da Nang, Chiang Mai, Penang, Bali, Bangkok and Taipei compared for digital nomads and semi-retirement: costs, neighbourhoods, coworking and downsides.',
- `<div class="hero"><p class="kicker">The shortlist</p><h1>Six cities,<br><em>one slower life.</em></h1>
-<p class="lede">Chosen for the same bundle: affordable rent, fast internet, a gym-and-sauna routine, good food, and a sacred place worth slowing down for. Costs are planning ranges for a comfortable single person, checked 30 December 2026.</p></div>
-<section><div class="grid">${cities.map(cityCard).join('')}</div>
-<p class="note">Ranges cover rent, food, coworking, gym and local transport. They are not quotes — your mileage will vary by neighbourhood and season.</p></section>`))
+ hero('da-nang', 'The shortlist', 'Six cities,<br><em>one slower life.</em>',
+  'Costs are planning ranges for a comfortable single person — rent, food, coworking, gym and local transport — checked 30 December 2026.') + `
+<div class="wrap"><section><div class="grid">${cities.map(cityCard).join('')}</div>
+<p class="note">Ranges are not quotes. Your mileage will vary by neighbourhood, season and how often the sauna calls.</p>
+</section></div>`, img('da-nang', 1200)))
 
 for (const c of cities) {
+  const others = cities.filter(x => x.slug !== c.slug).slice(0, 3)
   pages.push(page(`/slow-living/${c.slug}/`, `${c.name} slow-living guide — costs, neighbourhoods, nomad life | SanctaWay`,
    `${c.hook} Monthly budget ${money(c.monthlyUsd[0])}–${money(c.monthlyUsd[1])}, best neighbourhoods, coworking, visa notes and honest downsides.`,
-   `<div class="hero"><p class="kicker">${esc(c.country)} · Slow-living guide</p>
-<h1>${esc(c.name)}</h1><p class="lede">${esc(c.hook)}</p></div>
-<div class="facts">
-<div class="fact"><b>Monthly budget</b>${money(c.monthlyUsd[0])}–${money(c.monthlyUsd[1])}</div>
-<div class="fact"><b>Rent (1-bed)</b>${money(c.rentUsd[0])}–${money(c.rentUsd[1])} / month</div>
-<div class="fact"><b>Best for</b>${esc(c.bestFor)}</div>
-<div class="fact"><b>Sacred anchor</b>${esc(c.sacredName)}</div></div>
-<section class="prose"><h2>Where to live</h2><p>${c.neighbourhoods.map(esc).join(' · ')}</p>
+   hero(c.slug, `${c.country} · Slow-living guide`, esc(c.name), esc(c.hook)) + `
+<div class="wrap"><div class="facts">
+<div class="fact"><b>Monthly budget</b><span class="v">${money(c.monthlyUsd[0])}–${money(c.monthlyUsd[1])}</span></div>
+<div class="fact"><b>Rent (1-bed)</b><span class="v">${money(c.rentUsd[0])}–${money(c.rentUsd[1])} / month</span></div>
+<div class="fact"><b>Best for</b><span class="v">${esc(c.bestFor)}</span></div>
+<div class="fact"><b>Sacred anchor</b><span class="v">${esc(c.sacredName)}</span></div></div>
+<article class="article">
+<h2>Where to live</h2>
+<div class="chips">${c.neighbourhoods.map(n=>`<span class="chip">${esc(n)}</span>`).join('')}</div>
+<p>Start with ${esc(c.neighbourhoods[0])} for the easiest landing, then walk ${esc(c.neighbourhoods[1])} and ${esc(c.neighbourhoods[2])} before signing anything longer than a month.</p>
 <h2>Working from here</h2><p>${esc(c.nomad)}</p>
 <h2>Visas &amp; staying longer</h2><p>${esc(c.visaNote)}</p>
 <h2>The honest downside</h2><p>${esc(c.watchOut)}</p>
+<div class="sacred"><span class="ic">🛕</span><div><span class="tag">Sacred anchor</span>
+<h3>${esc(c.sacredName)}</h3><p>Every SanctaWay city keeps one place that isn't about rent or wifi. Go early, go slowly.</p></div></div>
 <p class="note">Planning ranges checked 30 December 2026. Verify visa, tax and prices with official and local sources before committing.</p>
-<p><a href="/calculator/">What would this cost you? Run the calculator →</a><br>
-<a href="/slow-living/">← All slow-living cities</a></p></section>`))
+<p><a href="/calculator/" style="color:var(--accent);font-weight:600;text-decoration:none">What would this life cost you? →</a></p>
+</article>
+<section><div class="head"><div><p class="kicker">Keep exploring</p><h2>More slow-living cities</h2></div>
+<a class="more" href="/slow-living/">All guides →</a></div>
+<div class="grid">${others.map(cityCard).join('')}</div></section>
+</div>`, img(c.slug, 1200)))
 }
 
 pages.push(page('/calculator/', 'Cost & semi-retirement calculator — SanctaWay',
  'Turn a monthly slow-living budget in Asia into the savings target behind it, using the 4% rule.',
- `<div class="hero"><p class="kicker">Do the maths</p><h1>What does slower<br><em>actually cost?</em></h1>
-<p class="lede">Pick a city budget, add your own spending, and see the savings target that funds it at a 4% withdrawal rate.</p></div>
-<section class="prose">
-<label>City</label><select id="city">${cities.map(c=>`<option value="${(c.monthlyUsd[0]+c.monthlyUsd[1])/2}">${esc(c.name)} — ~${money(Math.round((c.monthlyUsd[0]+c.monthlyUsd[1])/2))}/mo</option>`).join('')}</select>
+ `<div class="wrap"><div class="pagehero"><p class="kicker">Plan the move</p>
+<h1 style="font-size:clamp(38px,6vw,64px)">What does slower<br><em>actually cost?</em></h1>
+<p class="lede">Pick a city budget, adjust your own spending, and see the savings target that funds it at a 4% withdrawal rate.</p></div>
+<section class="article" style="padding-top:10px">
+<label>City</label><select id="city">${cities.map(c=>`<option value="${(c.monthlyUsd[0]+c.monthlyUsd[1])/2}">${esc(c.name)} — ~${money(Math.round((c.monthlyUsd[0]+c.monthlyUsd[1])/2))}/month</option>`).join('')}</select>
 <label>Your monthly spending (US$)</label><input id="spend" type="number" min="0" step="50">
 <label>Years until you want this life</label><input id="years" type="number" min="0" max="40" value="10">
 <label>Assumed annual return (%)</label><input id="ret" type="number" min="0" max="15" step="0.5" value="6">
 <div class="out" id="out"></div>
-<p class="note">Illustration only, not financial advice. The 4% rule is a planning heuristic; returns are not guaranteed.</p></section>
+<p class="note">Illustration only, not financial advice. The 4% rule is a planning heuristic; returns are not guaranteed.</p>
+</section></div>
 <script>
 const $=id=>document.getElementById(id),fmt=n=>'US$'+Math.round(n).toLocaleString('en-US');
 function sync(){$('spend').value=$('city').value;calc()}
 function calc(){const m=+$('spend').value||0,y=+$('years').value||0,r=(+$('ret').value||0)/100;
 const target=m*12/0.04,monthly=r>0?target*r/12/(Math.pow(1+r/12,y*12)-1):(y?target/(y*12):target);
-$('out').innerHTML='Savings target (4% rule)<b>'+fmt(target)+'</b>'+(y?'Save about <b style="display:inline;font-size:20px">'+fmt(monthly)+'/month</b> for '+y+' years at '+($('ret').value)+'% to get there.':'');}
+$('out').innerHTML='Savings target (4% rule)<b>'+fmt(target)+'</b>'+(y?'Save about <b style="display:inline;font-size:21px">'+fmt(monthly)+'/month</b> for '+y+' years at '+($('ret').value)+'% to get there.':'');}
 ['spend','years','ret'].forEach(id=>$(id).addEventListener('input',calc));
 $('city').addEventListener('change',sync);sync();
 </script>`))
 
 pages.push(page('/contribute/', 'Contribute a place — SanctaWay',
- 'Submit a slow-living city, neighbourhood, coworking space, gym, sauna or sacred place. Editor-reviewed before publishing.',
- `<div class="hero"><p class="kicker">Community</p><h1>Know a place<br><em>we should?</em></h1>
-<p class="lede">SanctaWay grows by field notes, not scrapers. Tell us about a base, a neighbourhood, a recovery gym or a sacred corner — every submission is read and checked by an editor before anything is published. Nothing goes live automatically.</p></div>
-<section class="prose">
+ 'Share a slow-living city, neighbourhood, coworking space, gym, sauna or sacred place. Editor-reviewed before publishing.',
+ hero('penang', 'Community field notes', 'Know a place<br><em>we should?</em>',
+  'Tell us about a base, a neighbourhood, a recovery gym or a sacred corner. Every submission is read and checked by an editor before anything is published — nothing goes live automatically.') + `
+<div class="wrap"><section class="article">
 <label>Place / city</label><input id="place" placeholder="e.g. Da Nang, Vietnam">
 <label>Your field note</label><textarea id="note" rows="6" placeholder="Costs, neighbourhood, what makes it work, what to watch out for…"></textarea>
 <label>Your name or handle (optional)</label><input id="who">
 <p><button class="btn" id="send" type="button">Submit for review</button></p>
-<p class="note">Submitting opens a public review queue on GitHub where editors moderate entries. Please don't include private contact details in your note.</p></section>
+<p class="note">Submitting opens a public review queue on GitHub where editors moderate entries. Please don't include private contact details in your note.</p>
+</section></div>
 <script>
 document.getElementById('send').onclick=()=>{const p=document.getElementById('place').value.trim(),n=document.getElementById('note').value.trim(),w=document.getElementById('who').value.trim();
 if(!p||!n){alert('Please add a place and a field note.');return}
 const title=encodeURIComponent('[Contribute] '+p),body=encodeURIComponent('Place: '+p+'\\n\\n'+n+(w?'\\n\\n— '+w:''));
 location.href='https://github.com/dancingturtle14/sanctaway/issues/new?title='+title+'&body='+body};
-</script>`))
+</script>`, img('penang', 1200)))
 
 pages.push(page('/about/', 'About SanctaWay',
  'SanctaWay is an independent guide to slow living, digital-nomad bases and semi-retirement in Asia.',
- `<div class="hero"><p class="kicker">About</p><h1>Slower, on purpose.</h1></div>
-<section class="prose"><p>SanctaWay started as an atlas of the world's sacred places. In December 2026 we rebuilt it around a simpler question: where in Asia can you live well, work remotely, stay healthy, and spend less than you do now?</p>
+ hero('taipei', 'About', 'Slower, <em>on purpose.</em>',
+  'An independent guide to living well in Asia for less — written for digital nomads, semi-retirement planners, and anyone pricing a different life.') + `
+<div class="wrap"><article class="article">
+<p>SanctaWay began as an atlas of the world's sacred places. In December 2026 we rebuilt it around a simpler question: where in Asia can you live well, work remotely, stay healthy, and spend less than you do now?</p>
 <p>We publish a small number of city guides and keep them honest: planning-range costs with dates, named neighbourhoods, visa caveats, and the downside of every place we recommend. Each city keeps one sacred anchor — a temple, mosque or shrine worth visiting slowly — because a good base is about more than rent and wifi.</p>
-<p>Community submissions are editor-reviewed before publishing. Corrections are welcome via the <a href="/contribute/">contribute page</a>.</p></section>`))
+<p>Reader field notes are editor-reviewed before publishing. Corrections are welcome via the <a href="/contribute/">contribute page</a>.</p>
+</article></div>`, img('taipei', 1200)))
 
 pages.push(page('/privacy/', 'Privacy — SanctaWay', 'How SanctaWay handles data.',
- `<div class="hero"><p class="kicker">Privacy</p><h1>Privacy, plainly.</h1></div>
-<section class="prose"><p>SanctaWay is a static website. We use Google Analytics to understand aggregate traffic, and advertising partners (such as Google AdSense) may use cookies to serve and measure ads. You can block cookies in your browser; the site works without them.</p>
+ `<div class="wrap"><div class="pagehero"><p class="kicker">Privacy</p><h1 style="font-size:clamp(38px,6vw,60px)">Privacy, plainly.</h1></div>
+<article class="article"><p>SanctaWay is a static website. We use Google Analytics to understand aggregate traffic, and advertising partners (such as Google AdSense) may use cookies to serve and measure ads. You can block cookies in your browser; the site works without them.</p>
 <p>Community submissions are sent to a public GitHub review queue — anything you write there is public, so don't include private details. We don't sell personal data, and we don't run accounts or mailing lists.</p>
-<p>Questions: see the <a href="/contact/">contact page</a>.</p></section>`))
+<p>Questions: see the <a href="/contact/">contact page</a>.</p></article></div>`))
 
 pages.push(page('/contact/', 'Contact — SanctaWay', 'Contact SanctaWay.',
- `<div class="hero"><p class="kicker">Contact</p><h1>Say hello.</h1></div>
-<section class="prose"><p>Corrections, contributions and partnerships all start on the <a href="/contribute/">contribute page</a>, which opens our public, editor-moderated review queue. That keeps every suggestion visible and accountable — including ours.</p></section>`))
+ `<div class="wrap"><div class="pagehero"><p class="kicker">Contact</p><h1 style="font-size:clamp(38px,6vw,60px)">Say hello.</h1></div>
+<article class="article"><p>Corrections, contributions and partnerships all start on the <a href="/contribute/">contribute page</a>, which opens our public, editor-moderated review queue. That keeps every suggestion visible and accountable — including ours.</p></article></div>`))
 
 rmSync('dist', { recursive: true, force: true })
 for (const p of pages) {
@@ -172,12 +316,8 @@ for (const p of pages) {
   mkdirSync(dir, { recursive: true })
   writeFileSync(dir + 'index.html', p.html)
 }
-// Legacy redirects: old atlas URLs land on the new shortlist (GitHub Pages 404 handler).
 writeFileSync('dist/404.html', `<!doctype html><meta charset="utf-8"><title>Redirecting — SanctaWay</title>
-<script>var p=location.pathname;
-var to='/slow-living/';
-if(/^\\/(temple|explore|region|religion)\\//.test(p)||p==='/explore/')to='/slow-living/';
-location.replace(to);</script>
+<script>location.replace('/slow-living/');</script>
 <p>This page moved. <a href="/slow-living/">Continue to SanctaWay slow-living cities →</a></p>`)
 writeFileSync('dist/CNAME', 'sanctaway.com\n')
 writeFileSync('dist/ads.txt', 'google.com, pub-5238177146851721, DIRECT, f08c47fec0942fa0\n')
