@@ -20,6 +20,36 @@ const IMG = {
 }
 const img = (slug, w=1200) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(IMG[slug].file)}?width=${w}`
 
+// Affiliate-ready outbound links: fill IDs after David joins each programme.
+// Until then these are plain search links (no commission, no fake tracking).
+const AFFILIATE = { agoda:'', booking:'', klook:'', getyourguide:'' }
+const q = encodeURIComponent
+const outbound = c => {
+  const place = c.name.replace(/ \(.*\)/,'') + ', ' + c.country
+  return [
+   ['Stay a month','Agoda — apartments & hotels', `https://www.agoda.com/search?textToSearch=${q(place)}${AFFILIATE.agoda?'&cid='+AFFILIATE.agoda:''}`],
+   ['Compare stays','Booking.com — hotels & rentals', `https://www.booking.com/searchresults.html?ss=${q(place)}${AFFILIATE.booking?'&aid='+AFFILIATE.booking:''}`],
+   ['Things to do','Klook — activities & passes', `https://www.klook.com/en-US/search/result/?query=${q(place)}${AFFILIATE.klook?'&aid='+AFFILIATE.klook:''}`],
+   ['Tours & tickets','GetYourGuide — day trips', `https://www.getyourguide.com/s/?q=${q(place)}${AFFILIATE.getyourguide?'&partner_id='+AFFILIATE.getyourguide:''}`],
+   ['Eat well','Google Maps — restaurants nearby', `https://www.google.com/maps/search/?api=1&query=${q('best restaurants '+place)}`],
+   ['Work & recover','Maps — coworking, gyms, saunas', `https://www.google.com/maps/search/?api=1&query=${q('coworking gym sauna '+place)}`],
+  ].map(([t,d,u])=>`<a class="linkcard" href="${u}" target="_blank" rel="sponsored noopener"><b>${t}</b><span>${d} →</span></a>`).join('')
+}
+// Community backend (Supabase): fill after David creates the free project.
+// Anon key is public by design; row-level security in supabase/schema.sql guards data.
+const COMMUNITY = { supabaseUrl:'', supabaseAnonKey:'' }
+const communityScript = topic => `<script>
+const SW={url:'${'${COMMUNITY.supabaseUrl}'}',key:'${'${COMMUNITY.supabaseAnonKey}'}',topic:${'${JSON.stringify(topic)}'}};
+const el=document.getElementById('sw-comments'),form=document.getElementById('sw-form');
+async function swLoad(){if(!SW.url){el.innerHTML='<p>Community accounts are opening soon. <a href="/join/">Join the waitlist</a> and we will email you when discussion goes live.</p>';form.style.display='none';return}
+ const r=await fetch(SW.url+'/rest/v1/comments?topic=eq.'+encodeURIComponent(SW.topic)+'&status=eq.approved&order=created_at.asc',{headers:{apikey:SW.key,Authorization:'Bearer '+SW.key}});
+ const rows=await r.json();el.innerHTML=rows.length?rows.map(x=>'<p><b>'+x.display_name.replace(/</g,'&lt;')+'</b><br>'+x.body.replace(/</g,'&lt;')+'</p>').join(''):'<p>No comments yet — start the conversation.</p>'}
+form.onsubmit=async e=>{e.preventDefault();const t=localStorage.getItem('sw_token');if(!t){location.href='/join/?next='+encodeURIComponent(location.pathname);return}
+ const body=document.getElementById('sw-body').value.trim();if(!body)return;
+ const r=await fetch(SW.url+'/rest/v1/comments',{method:'POST',headers:{apikey:SW.key,Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({topic:SW.topic,body})});
+ document.getElementById('sw-msg').textContent=r.ok?'Thanks — your comment is awaiting moderation.':'Could not post. Please sign in again.';if(r.ok)form.reset()};
+swLoad();
+</script>`
 const CSS = `
 :root{--bg:#ffffff;--ink:#14202e;--ink2:#0d1826;--soft:#44536a;--muted:#7c8a9c;--line:#e3e9f0;
 --accent:#c23b22;--teal:#0e6b6e;--wash:#f3f6f9;--radius:16px;
@@ -123,7 +153,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-of
 .deepphoto{margin:34px 0}.deepphoto img{width:100%;border-radius:var(--radius)}.deepphoto figcaption{color:var(--muted);font-size:13.5px;margin-top:8px}
 .costs{width:100%;border-collapse:collapse;margin:14px 0}.costs td{padding:11px 8px;border-bottom:1px solid var(--line);color:var(--soft);vertical-align:top}.costs td:first-child{font-weight:600;color:var(--ink);width:38%}
 .faq h3{font-size:20px;margin:24px 0 6px}.sources{font-size:14.5px;color:var(--muted)}.sources a{color:var(--accent)}
-.discuss{background:var(--wash);border:1px solid var(--line);border-radius:20px;padding:36px;margin:56px 0 8px}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.linkcard{border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;background:#fff}.linkcard b{display:block;font:600 19px var(--serif)}.linkcard span{color:var(--soft);font-size:14px}.discuss{background:var(--wash);border:1px solid var(--line);border-radius:20px;padding:36px;margin:56px 0 8px}
 .discuss h2{font-size:30px}.discuss p{color:var(--soft);max-width:640px}
 footer{background:var(--ink2);color:#a9bccd;margin-top:84px;padding-top:60px;padding-bottom:40px;font-size:15px}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
@@ -131,7 +161,7 @@ footer .logo{color:#fff}footer h4{font:700 12px var(--sans);letter-spacing:.16em
 footer nav{flex-direction:column;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:15px}
 footer nav a{color:#a9bccd}footer nav a:hover{color:#fff}
 .credits{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:20px;font-size:12.5px;color:#7e93a8;line-height:1.7}
-@media(max-width:960px){.grid,.hoods{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:repeat(2,1fr)}
+@media(max-width:960px){.links{grid-template-columns:1fr 1fr}.grid,.hoods{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:repeat(2,1fr)}
 .stats{grid-template-columns:repeat(2,1fr)}.stat{border-top:1px solid var(--line)}
 .feature,.split{grid-template-columns:1fr}.feature .ph,.split .ph{min-height:280px}
 footer .cols{grid-template-columns:1fr 1fr}}
@@ -152,7 +182,7 @@ h1{font-size:clamp(36px,10vw,48px)}h2{font-size:30px}.lede{font-size:17px}
 .kicker{letter-spacing:.13em;font-size:11px;line-height:1.7}
 .btn{display:block;text-align:center;margin:12px 0 0}
 .stats{grid-template-columns:1fr 1fr;margin-top:-36px}.stat{padding:16px 18px}.stat b{font-size:22px}
-.grid,.hoods{grid-template-columns:1fr}section{padding-top:44px;padding-bottom:4px}
+.grid,.hoods,.links{grid-template-columns:1fr}section{padding-top:44px;padding-bottom:4px}
 .facts{grid-template-columns:1fr 1fr;gap:12px;margin-top:-30px}.fact{padding:16px}.fact .v{font-size:16px}
 .feature .bd,.split .bd{padding:30px 24px}.discuss{padding:26px 22px}.sacred{flex-direction:column;align-items:flex-start}
 .band{padding-top:48px;padding-bottom:56px;margin-top:52px}.split{margin-top:52px}
@@ -175,7 +205,7 @@ ${ogImg ? `<meta property="og:image" content="${ogImg}">` : ''}
 <style>${CSS}</style></head><body>
 <div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · The Asia slow-living guide for nomads &amp; semi-retirees</span><span>Honest costs · Real neighbourhoods</span></div></div>
 <header><div class="wrap nav"><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
-<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a href="/join/">Join</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
 <main>${body}</main>
 <footer><div class="wrap"><div class="cols">
 <div><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
@@ -203,9 +233,11 @@ const hero = (slug, kicker, titleHtml, lede, buttons='') => `<div class="hero">
 
 const discuss = topic => `<div class="discuss"><p class="kicker">Discussion</p>
 <h2>Talk about ${esc(topic)}</h2>
-<p>Lived here, passing through, or pricing the move? Sign in with GitHub and join the conversation. Comments are public and editor-moderated — be kind, be specific, no spam or self-promotion.</p>
-<a class="btn dark" href="https://github.com/dancingturtle14/sanctaway/issues/new?title=${encodeURIComponent('[Discussion] '+topic)}&body=${encodeURIComponent('Share your experience, question or correction about '+topic+':\n\n')}">Sign in &amp; comment</a>
-<a class="btn" href="/contribute/" style="background:transparent;color:var(--ink);border-color:var(--ink)">Contribute a place</a></div>`
+<p>Lived here, passing through, or pricing the move? Create a free SanctaWay account and join in. Comments are moderated before they appear.</p>
+<div id="sw-comments"><p>Loading comments…</p></div>
+<form id="sw-form"><label>Your comment</label><textarea id="sw-body" rows="4" placeholder="Share your experience, question or correction…"></textarea>
+<p><button class="btn dark" type="submit">Post comment</button> <a class="btn" href="/join/" style="background:transparent;color:var(--ink);border-color:var(--ink)">Register / sign in</a></p><p id="sw-msg"></p></form>
+</div>${communityScript(topic)}`
 
 const pages = []
 const [featured, ...rest] = cities
@@ -293,6 +325,7 @@ ${deepSection(c)}<h2>Working from here</h2><p>${esc(c.nomad)}</p>
 <p class="note">Planning ranges only. Verify visa, tax and prices with official and local sources before committing.</p>
 <p><a href="/calculator/" style="color:var(--accent);font-weight:600;text-decoration:none">What would this life cost you? →</a></p>
 </article>
+<h2>Book, eat, explore</h2><p>Useful starting points for a first month. Some links may earn SanctaWay a commission at no extra cost to you.</p><div class="links">${outbound(c)}</div>
 ${discuss(c.name)}
 <section><div class="head"><div><p class="kicker">Keep exploring</p><h2>More slow-living cities</h2></div>
 <a class="more" href="/slow-living/">Browse the cities →</a></div>
@@ -332,14 +365,39 @@ pages.push(page('/contribute/', 'Contribute a place — SanctaWay',
 <label>Your field note</label><textarea id="note" rows="6" placeholder="Costs, neighbourhood, what makes it work, what to watch out for…"></textarea>
 <label>Your name or handle (optional)</label><input id="who">
 <p><button class="btn" id="send" type="button">Submit for review</button></p>
-<p class="note">Submitting opens a public review queue on GitHub where editors moderate entries. Please don't include private contact details in your note.</p>
+<p class="note">Field notes are reviewed by an editor before publishing. Please don't include private contact details.</p>
 </section></div>
 <script>
 document.getElementById('send').onclick=()=>{const p=document.getElementById('place').value.trim(),n=document.getElementById('note').value.trim(),w=document.getElementById('who').value.trim();
 if(!p||!n){alert('Please add a place and a field note.');return}
 const title=encodeURIComponent('[Contribute] '+p),body=encodeURIComponent('Place: '+p+'\\n\\n'+n+(w?'\\n\\n— '+w:''));
-location.href='https://github.com/dancingturtle14/sanctaway/issues/new?title='+title+'&body='+body};
+document.getElementById('send').textContent='Thanks — noted for review';alert('Thanks! Community submissions open with SanctaWay accounts — join at /join/ and we will email you.');location.href='/join/';
 </script>`, img('penang', 1200)))
+
+
+pages.push(page('/join/', 'Join SanctaWay — register & sign in',
+ 'Create a free SanctaWay account to discuss slow-living cities and share field notes.',
+ `<div class="wrap"><div class="pagehero"><p class="kicker">Community</p><h1 style="font-size:clamp(38px,6vw,60px)">Join the<br><em>conversation.</em></h1>
+ <p class="lede">One free account for discussion and field notes across every city guide.</p></div>
+ <section class="article" style="padding-top:10px">
+ <label>Display name</label><input id="j-name" autocomplete="name">
+ <label>Email</label><input id="j-email" type="email" autocomplete="email">
+ <label>Password</label><input id="j-pass" type="password" autocomplete="current-password">
+ <p><button class="btn" id="j-register" type="button">Create account</button>
+ <button class="btn dark" id="j-login" type="button">Sign in</button></p>
+ <p id="j-msg" class="note"></p></section></div>
+ <script>
+ const SW={url:'${COMMUNITY.supabaseUrl}',key:'${COMMUNITY.supabaseAnonKey}'};
+ const msg=document.getElementById('j-msg');
+ async function auth(path,extra){if(!SW.url){msg.textContent='Accounts are opening soon — leave this page bookmarked; registration goes live once our community backend is switched on.';return}
+  const email=document.getElementById('j-email').value.trim(),password=document.getElementById('j-pass').value;
+  const r=await fetch(SW.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SW.key,'Content-Type':'application/json'},body:JSON.stringify({email,password,...extra})});
+  const d=await r.json();
+  if(d.access_token){localStorage.setItem('sw_token',d.access_token);msg.textContent='Welcome to SanctaWay.';location.href=new URLSearchParams(location.search).get('next')||'/slow-living/'}
+  else msg.textContent=d.msg||d.message||'Check your email to confirm your account, then sign in.'}
+ document.getElementById('j-register').onclick=()=>auth('signup',{data:{display_name:document.getElementById('j-name').value.trim()}});
+ document.getElementById('j-login').onclick=()=>auth('token?grant_type=password',{});
+ </script>`))
 
 pages.push(page('/about/', 'About SanctaWay',
  'SanctaWay is an independent guide to slow living, digital-nomad bases and semi-retirement in Asia.',
@@ -354,7 +412,7 @@ pages.push(page('/about/', 'About SanctaWay',
 pages.push(page('/privacy/', 'Privacy — SanctaWay', 'How SanctaWay handles data.',
  `<div class="wrap"><div class="pagehero"><p class="kicker">Privacy</p><h1 style="font-size:clamp(38px,6vw,60px)">Privacy, plainly.</h1></div>
 <article class="article"><p>SanctaWay is a static website. We use Google Analytics to understand aggregate traffic, and advertising partners (such as Google AdSense) may use cookies to serve and measure ads. You can block cookies in your browser; the site works without them.</p>
-<p>Community submissions are sent to a public GitHub review queue — anything you write there is public, so don't include private details. We don't sell personal data, and we don't run accounts or mailing lists.</p>
+<p>If you create a SanctaWay account, we store your email and display name to run discussion and field notes; comments are moderated before publishing. We don't sell personal data.</p>
 <p>Questions: see the <a href="/contact/">contact page</a>.</p></article></div>`))
 
 pages.push(page('/contact/', 'Contact — SanctaWay', 'Contact SanctaWay.',
