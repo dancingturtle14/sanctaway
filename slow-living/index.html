@@ -145,12 +145,13 @@ h1{font-size:clamp(36px,10vw,48px)}h2{font-size:30px}.lede{font-size:17px}
 .facts{grid-template-columns:1fr 1fr;gap:12px;margin-top:-30px}.fact{padding:16px}.fact .v{font-size:16px}
 .feature .bd,.split .bd{padding:30px 24px}.discuss{padding:26px 22px}.sacred{flex-direction:column;align-items:flex-start}
 .band{padding-top:48px;padding-bottom:56px;margin-top:52px}.split{margin-top:52px}
+.bmbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:600 13.5px var(--sans);cursor:pointer}.bmbtn.on{background:var(--ink);color:#fff}.plist{display:grid;gap:14px;margin:20px 0}.pcard{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}.pcard a{font-weight:600;color:var(--accent);text-decoration:none}.status{font:700 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
 footer{padding-top:48px;padding-bottom:36px;margin-top:60px}footer .cols{grid-template-columns:1fr;gap:28px}
 .pagehero{padding-top:48px}.article p{font-size:16.5px}}
 </style></head><body>
 <div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · The Asia slow-living guide for nomads &amp; semi-retirees</span><span>Honest costs · Real neighbourhoods</span></div></div>
 <header><div class="wrap nav"><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
-<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a href="/join/">Join</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a href="/join/" id="nav-join">Join</a><a href="/profile/">My page</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
 <main><div class="hero">
 <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/My_Khe_Beach_Danang_Coastline.jpg?width=1800" alt="My Khe Beach coastline, Da Nang"><div class="shade"></div>
 <div class="wrap inner"><p class="kicker">Places to land</p><h1>Where Asia<br><em>slows down.</em></h1>
@@ -192,4 +193,19 @@ footer{padding-top:48px;padding-bottom:36px;margin-top:60px}footer .cols{grid-te
 <div class="credits">Costs are planning ranges, not quotes. Visa and tax rules change — always verify with official sources.<br>
 Photography via Wikimedia Commons: Jpatokal / Wikimedia Commons · Kosin Sukhum / Wikimedia Commons · HundenvonPenang / Wikimedia Commons · Emma Thery / Wikimedia Commons · Bernard Spragg / Wikimedia Commons (CC0) · Mliu92 / Wikimedia Commons.<br>© 2026 SanctaWay.</div>
 </div></footer>
+<script>
+(function(){var t=localStorage.getItem('sw_token');var j=document.getElementById('nav-join');if(t&&j){j.textContent='My page';j.href='/profile/'}
+window.swBookmarks=function(){try{return JSON.parse(localStorage.getItem('sw_bookmarks')||'[]')}catch(e){return[]}};
+window.swToggleBookmark=function(path,title,btn){var b=window.swBookmarks(),i=b.findIndex(x=>x.path===path);
+ if(i>=0)b.splice(i,1);else b.unshift({path:path,title:title});
+ localStorage.setItem('sw_bookmarks',JSON.stringify(b));
+ if(btn){btn.classList.toggle('on',i<0);btn.textContent=i<0?'★ Bookmarked':'☆ Bookmark this page'}
+ var tok=localStorage.getItem('sw_token');
+ if(tok){var SW={url:'https://xbwyvkeyujibcnqonuhi.supabase.co',key:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe'};
+  if(i<0)fetch(SW.url+'/rest/v1/bookmarks',{method:'POST',headers:{apikey:SW.key,Authorization:'Bearer '+tok,'Content-Type':'application/json',Prefer:'resolution=merge-duplicates'},body:JSON.stringify({path:path,title:title})}).catch(function(){});
+  else fetch(SW.url+'/rest/v1/bookmarks?path=eq.'+encodeURIComponent(path),{method:'DELETE',headers:{apikey:SW.key,Authorization:'Bearer '+tok}}).catch(function(){});}};
+document.querySelectorAll('[data-bookmark]').forEach(function(btn){var path=btn.getAttribute('data-bookmark')||location.pathname;
+ if(window.swBookmarks().some(x=>x.path===path)){btn.classList.add('on');btn.textContent='★ Bookmarked'}
+ btn.onclick=function(){window.swToggleBookmark(path,document.title.replace(' | SanctaWay',''),btn)};});})();
+</script>
 </body></html>
