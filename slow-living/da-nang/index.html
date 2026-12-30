@@ -197,11 +197,11 @@ const SW={url:'${COMMUNITY.supabaseUrl}',key:'${COMMUNITY.supabaseAnonKey}',topi
 const el=document.getElementById('sw-comments'),form=document.getElementById('sw-form');
 async function swLoad(){if(!SW.url){el.innerHTML='<p>Community accounts are opening soon. <a href="/join/">Join the waitlist</a> and we will email you when discussion goes live.</p>';form.style.display='none';return}
  const r=await fetch(SW.url+'/rest/v1/comments?topic=eq.'+encodeURIComponent(SW.topic)+'&status=eq.approved&order=created_at.asc',{headers:{apikey:SW.key,Authorization:'Bearer '+SW.key}});
- const rows=await r.json();el.innerHTML=rows.length?rows.map(x=>'<p><b>'+x.display_name.replace(/</g,'&lt;')+'</b><br>'+x.body.replace(/</g,'&lt;')+'</p>').join(''):'<p>No comments yet — start the conversation.</p>'}
+ const rows=await r.json();if(!r.ok||!Array.isArray(rows)){el.innerHTML='<p>Discussion is being switched on — comments will appear here shortly.</p>';return}el.innerHTML=rows.length?rows.map(x=>'<p><b>'+x.display_name.replace(/</g,'&lt;')+'</b><br>'+x.body.replace(/</g,'&lt;')+'</p>').join(''):'<p>No comments yet — start the conversation.</p>'}
 form.onsubmit=async e=>{e.preventDefault();const t=localStorage.getItem('sw_token');if(!t){location.href='/join/?next='+encodeURIComponent(location.pathname);return}
  const body=document.getElementById('sw-body').value.trim();if(!body)return;
  const r=await fetch(SW.url+'/rest/v1/comments',{method:'POST',headers:{apikey:SW.key,Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({topic:SW.topic,body})});
- document.getElementById('sw-msg').textContent=r.ok?'Thanks — your comment is awaiting moderation.':'Could not post. Please sign in again.';if(r.ok)form.reset()};
+ document.getElementById('sw-msg').textContent=r.ok?'Thanks — your comment is awaiting moderation.':(r.status===401?'Your session expired — please sign in again.':'Could not post yet — discussion is being switched on.');if(r.ok)form.reset()};
 swLoad();
 </script>
 <section><div class="head"><div><p class="kicker">Keep exploring</p><h2>More slow-living cities</h2></div>

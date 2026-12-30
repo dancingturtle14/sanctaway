@@ -159,16 +159,28 @@ footer{padding-top:48px;padding-bottom:36px;margin-top:60px}footer .cols{grid-te
  <label>Password</label><input id="j-pass" type="password" autocomplete="current-password">
  <p><button class="btn" id="j-register" type="button">Create account</button>
  <button class="btn dark" id="j-login" type="button">Sign in</button></p>
- <p id="j-msg" class="note"></p></section></div>
+ <input id="j-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+ <div id="j-captcha"></div>
+ <p id="j-msg" class="note"></p>
+ <p class="note">New accounts confirm by email first. If the email doesn't arrive, check spam, then sign in to resend.</p></section></div>
  <script>
- const SW={url:'https://xbwyvkeyujibcnqonuhi.supabase.co',key:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe'};
- const msg=document.getElementById('j-msg');
- async function auth(path,extra){if(!SW.url){msg.textContent='Accounts are opening soon — leave this page bookmarked; registration goes live once our community backend is switched on.';return}
-  const email=document.getElementById('j-email').value.trim(),password=document.getElementById('j-pass').value;
-  const r=await fetch(SW.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SW.key,'Content-Type':'application/json'},body:JSON.stringify({email,password,...extra})});
-  const d=await r.json();
-  if(d.access_token){localStorage.setItem('sw_token',d.access_token);msg.textContent='Welcome to SanctaWay.';location.href=new URLSearchParams(location.search).get('next')||'/slow-living/'}
-  else msg.textContent=d.msg||d.message||'Check your email to confirm your account, then sign in.'}
+ const SW={url:'https://xbwyvkeyujibcnqonuhi.supabase.co',key:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe',siteKey:''};
+ const msg=document.getElementById('j-msg'),started=Date.now();let captchaToken='';
+ if(SW.siteKey){const sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js';sc.async=true;document.head.appendChild(sc);
+  window.onloadTurnstileCallback=()=>turnstile.render('#j-captcha',{sitekey:SW.siteKey,callback:t=>captchaToken=t,'expired-callback':()=>captchaToken=''});}
+ async function auth(path,extra){const email=document.getElementById('j-email').value.trim(),password=document.getElementById('j-pass').value;
+  if(document.getElementById('j-honey').value||Date.now()-started<2500){msg.textContent='Please take a moment and try again.';return}
+  if(!email||password.length<8){msg.textContent='Use a valid email and a password of at least 8 characters.';return}
+  if(SW.siteKey&&!captchaToken){msg.textContent='Please complete the human check first.';return}
+  msg.textContent='Working…';
+  try{const body={email,password,...extra};if(captchaToken)body.gotrue_meta_security={captcha_token:captchaToken};
+   const r=await fetch(SW.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SW.key,'Content-Type':'application/json'},body:JSON.stringify(body)});
+   const d=await r.json().catch(()=>({}));
+   if(window.turnstile)turnstile.reset();
+   if(d.access_token){localStorage.setItem('sw_token',d.access_token);msg.textContent='Welcome to SanctaWay.';location.href=new URLSearchParams(location.search).get('next')||'/slow-living/'}
+   else if(r.ok)msg.textContent='Account created — check your email to confirm, then sign in.';
+   else msg.textContent=d.msg||d.message||d.error_description||'That did not work — check your email and password.';
+  }catch(e){msg.textContent='Network hiccup — please try again.'}}
  document.getElementById('j-register').onclick=()=>auth('signup',{data:{display_name:document.getElementById('j-name').value.trim()}});
  document.getElementById('j-login').onclick=()=>auth('token?grant_type=password',{});
  </script></main>
