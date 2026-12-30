@@ -37,7 +37,7 @@ const outbound = c => {
 }
 // Community backend (Supabase): fill after David creates the free project.
 // Anon key is public by design; row-level security in supabase/schema.sql guards data.
-const COMMUNITY = { supabaseUrl:'', supabaseAnonKey:'' }
+const COMMUNITY = { supabaseUrl:'https://xbwyvkeyujibcnqonuhi.supabase.co', supabaseAnonKey:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe' }
 const communityScript = topic => `<script>
 const SW={url:'${'${COMMUNITY.supabaseUrl}'}',key:'${'${COMMUNITY.supabaseAnonKey}'}',topic:${'${JSON.stringify(topic)}'}};
 const el=document.getElementById('sw-comments'),form=document.getElementById('sw-form');
