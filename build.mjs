@@ -33,7 +33,9 @@ img{display:block;max-width:100%}a{color:inherit}
 .topbar b{color:#fff}
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;flex-wrap:wrap}
-.logo{font:700 30px/1 var(--serif);letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.logo{display:inline-flex;align-items:center;gap:11px;font:700 30px/1 var(--serif);letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.logo svg{flex:none}
+.logo .tagline{display:block;font:600 10px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:4px}
 .logo span{color:var(--accent)}
 nav{display:flex;gap:26px;align-items:center;flex-wrap:wrap;font:600 13px var(--sans);letter-spacing:.09em;text-transform:uppercase}
 nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--accent)}
@@ -136,7 +138,7 @@ function page(path, title, desc, body, ogImg) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}${path}">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%2314202e'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Georgia'>S</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><circle cx='24' cy='24' r='22' fill='%2314202e'/><circle cx='32' cy='15' r='4.5' fill='%23e8a33d'/><path d='M10 36 C18 26 24 30 30 20 L38 10' stroke='white' stroke-width='3.4' fill='none' stroke-linecap='round'/><path d='M10 39 C20 33 30 34 39 27' stroke='%232a9d8f' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website">
 ${ogImg ? `<meta property="og:image" content="${ogImg}">` : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -144,12 +146,12 @@ ${ogImg ? `<meta property="og:image" content="${ogImg}">` : ''}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZFD8PKMWN"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-CZFD8PKMWN')</script>
 <style>${CSS}</style></head><body>
-<div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · Asia slow-living guide</span><span>Costs checked 30 Dec 2026</span></div></div>
-<header><div class="wrap nav"><a class="logo" href="/">Sancta<span>Way</span></a>
+<div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · The Asia slow-living guide for nomads &amp; semi-retirees</span><span>Costs checked 30 Dec 2026</span></div></div>
+<header><div class="wrap nav"><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
 <nav><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
 <main>${body}</main>
 <footer><div class="wrap"><div class="cols">
-<div><a class="logo" href="/">Sancta<span>Way</span></a>
+<div><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
 <p>An independent guide to living slower in Asia — honest city costs, real neighbourhoods, and the sacred places that keep a city honest.</p></div>
 <div><h4>Guides</h4><nav>${cities.map(c=>`<a href="/slow-living/${c.slug}/">${esc(c.name)}</a>`).join('')}</nav></div>
 <div><h4>SanctaWay</h4><nav><a href="/slow-living/">All cities</a><a href="/calculator/">Cost calculator</a><a href="/contribute/">Contribute a place</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav></div>
