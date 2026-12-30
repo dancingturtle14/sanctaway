@@ -1,6 +1,12 @@
 # SanctaWay
 
-> SanctaWay is a quiet atlas of visit guides to the world's sacred places — temples, churches, mosques, shrines and pilgrimage sites. Each guide covers opening hours, tickets, dress code, etiquette and how to get there, so visitors can arrive prepared and leave respectful. SanctaWay does not sell tickets; always confirm hours and admission with the official source before visiting.
+> SanctaWay is an Asia slow-living publication for digital nomads and semi-retirement planners: city guides with monthly costs, neighbourhoods, coworking, gyms and saunas, a free cost calculator, editor-reviewed community submissions, and visit guides to sacred places. Costs are planning ranges; confirm visas, prices and hours with official sources.
+
+## Slow living
+
+- [Asia slow-living city guides](https://sanctaway.com/slow-living/): Da Nang, Chiang Mai, Penang, Bali, Bangkok, Taipei — costs, neighbourhoods, nomad life
+- [Cost & semi-retirement calculator](https://sanctaway.com/calculator/): monthly budget and savings target tool
+- [Contribute a place](https://sanctaway.com/contribute/): editor-reviewed community submissions
 
 ## Explore
 

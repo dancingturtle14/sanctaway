@@ -88,5 +88,9 @@ export type Route =
   | { name: 'temple-tour'; id: string; locale?: Locale }
   | { name: 'region'; slug: string }
   | { name: 'religion'; slug: string }
+  | { name: 'slow-living' }
+  | { name: 'city'; slug: string }
+  | { name: 'calculator' }
+  | { name: 'contribute' }
   | { name: 'about' }
   | { name: 'notfound' }

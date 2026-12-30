@@ -64,6 +64,11 @@ export function parsePath(pathname: string, search: string): Route {
       religion: params.get('religion') || undefined,
     }
   }
+  if (path === '/slow-living') return locale ? { name: 'notfound' } : { name: 'slow-living' }
+  const city = path.match(/^\/slow-living\/([^/]+)$/)
+  if (city) return locale ? { name: 'notfound' } : { name: 'city', slug: decodeURIComponent(city[1]) }
+  if (path === '/calculator') return locale ? { name: 'notfound' } : { name: 'calculator' }
+  if (path === '/contribute') return locale ? { name: 'notfound' } : { name: 'contribute' }
   if (path === '/about') {
     return locale ? { name: 'notfound' } : { name: 'about' }
   }
@@ -153,6 +158,10 @@ export function routeToUrl(route: Route): string {
     case 'religion':
       path = `/religion/${route.slug}`
       break
+    case 'slow-living': path = '/slow-living'; break
+    case 'city': path = `/slow-living/${route.slug}`; break
+    case 'calculator': path = '/calculator'; break
+    case 'contribute': path = '/contribute'; break
     case 'about':
       path = '/about'
       break

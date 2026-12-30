@@ -8,18 +8,17 @@ export function Footer() {
         <div className="md:col-span-5">
           <p className="font-display text-3xl text-paper">SanctaWay</p>
           <p className="mt-4 max-w-sm text-pretty text-sm leading-relaxed text-paper/65">
-            A quiet atlas of temples, churches, mosques, shrines, and pilgrimage sites — hours,
-            etiquette, routes, and what to know before you go.
+            Asia slow-living guides for digital nomads and semi-retirement planners — costs,
+            neighbourhoods, coworking and sacred places.
           </p>
         </div>
         <div className="md:col-span-3">
           <p className="text-[0.65rem] font-semibold uppercase text-cinnabar-wash/90">Browse</p>
           <ul className="mt-4 space-y-2.5 text-sm text-paper/75">
-            <li>
-              <Link to={{ name: 'explore' }} className="hover:text-paper">
-                All places
-              </Link>
-            </li>
+            <li><Link to={{ name: 'slow-living' }} className="hover:text-paper">Slow-living cities</Link></li>
+            <li><Link to={{ name: 'calculator' }} className="hover:text-paper">Cost calculator</Link></li>
+            <li><Link to={{ name: 'contribute' }} className="hover:text-paper">Contribute a place</Link></li>
+            <li><Link to={{ name: 'explore' }} className="hover:text-paper">Sacred places</Link></li>
             {regions.slice(0, 4).map((r) => (
               <li key={r.slug}>
                 <Link to={{ name: 'region', slug: r.slug }} className="hover:text-paper">

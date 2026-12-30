@@ -7,9 +7,11 @@ export function AboutPage() {
       <h1 className="mt-8 font-display text-4xl text-balance sm:text-5xl">About SanctaWay</h1>
       <div className="mt-8 space-y-5 text-pretty text-ink-soft">
         <p>
-          SanctaWay is an informational visit-guide atlas for temples, churches, mosques, shrines,
-          and sacred places worldwide. We gather practical details — hours, dress, etiquette,
-          routes, and seasonal tips — so travellers can visit with clarity and respect.
+          SanctaWay is an Asia slow-living publication: city guides for digital nomads and
+          semi-retirement planners — monthly costs, neighbourhoods, coworking, gyms, saunas —
+          alongside our original atlas of temples, churches, mosques, shrines and sacred places.
+          It is edited from Hong Kong by someone planning semi-retirement in Southeast Asia at
+          45, testing the cities and routines the guides describe.
         </p>
         <p>
           Hours and access rules change. When something may be uncertain, we say{' '}
@@ -17,8 +19,11 @@ export function AboutPage() {
           consecration claims or speak for any faith community.
         </p>
         <p>
-          This site is built for high-quality reading and browsing. Accounts and feedback tools may
-          arrive later; v1 is open to everyone without login.
+          Readers can contribute places and corrections through our community submissions page.
+          Nothing is published automatically: every submission is editor-reviewed, facts and
+          sources are checked, and contributors are credited when they wish. Cost figures are
+          planning ranges with a last-checked date, not quotes; visa, tax and health content is
+          general information, not professional advice.
         </p>
       </div>
 

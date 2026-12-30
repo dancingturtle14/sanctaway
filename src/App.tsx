@@ -5,6 +5,9 @@ import { jsonLdForRoute } from './lib/jsonLd'
 import { useRouter } from './lib/router'
 import { regionLabel, religionLabel } from './lib/temples'
 import { AboutPage } from './pages/About'
+import { CalculatorPage } from './pages/Calculator'
+import { ContributePage } from './pages/Contribute'
+import { CityPage, SlowLivingPage } from './pages/SlowLiving'
 import { ExplorePage } from './pages/Explore'
 import { HomePage } from './pages/Home'
 import { NotFoundPage } from './pages/NotFound'
@@ -66,6 +69,10 @@ export default function App() {
         />
       )
       break
+    case 'slow-living': page = <SlowLivingPage />; break
+    case 'city': page = <CityPage slug={route.slug} />; break
+    case 'calculator': page = <CalculatorPage />; break
+    case 'contribute': page = <ContributePage />; break
     case 'about':
       page = <AboutPage />
       break

@@ -16,11 +16,12 @@ import { uluwatuSeoFromRoute } from './uluwatu-seo'
 import { istiqlalMosqueSeoFromRoute } from './istiqlal-mosque-seo'
 import { watArunSeoFromRoute } from './wat-arun-seo'
 import { flagship } from '../data/flagship'
+import { getCity } from '../data/cities'
 
 const BRAND = 'SanctaWay'
-const HOME_TITLE = 'SanctaWay — Visit guides to the world’s sacred places'
+const HOME_TITLE = 'SanctaWay — Asia slow living, digital nomad & sacred places'
 const HOME_DESC =
-  'SanctaWay — visit guides for temples, churches, mosques, shrines, and sacred places worldwide. Hours, etiquette, how to get there.'
+  'SanctaWay — Asia slow-living and digital-nomad city guides: monthly costs, neighbourhoods, coworking, gyms and saunas, plus sacred-place visit guides.'
 
 function clip(text: string, max = 160): string {
   const t = text.replace(/\s+/g, ' ').trim()
@@ -189,9 +190,24 @@ function metaForRouteInner(route: Route): { title: string; description: string }
           'Search and filter temples, churches, mosques, shrines, and pilgrimage sites. Every entry opens a full visit guide.',
         ),
       }
+    case 'slow-living':
+      return { title: `Asia Slow Living & Digital Nomad City Guides | ${BRAND}`,
+        description: clip('Monthly costs, neighbourhoods, coworking, gyms and saunas in Da Nang, Chiang Mai, Penang, Bali, Bangkok and Taipei — for digital nomads and semi-retirement planners.') }
+    case 'city': {
+      const c = getCity(route.slug)
+      return c ? { title: `${c.name} Slow Living Guide: Cost, Neighbourhoods & Nomad Life | ${BRAND}`,
+        description: clip(`${c.hook} Monthly budget US$${c.monthlyUsd[0]}–${c.monthlyUsd[1]}, where to live, working remotely, visas and the honest downside.`) }
+        : { title: HOME_TITLE, description: HOME_DESC }
+    }
+    case 'calculator':
+      return { title: `Asia Cost of Living & Semi-Retirement Calculator | ${BRAND}`,
+        description: clip('Free calculator: shape a monthly slow-living budget in six Asian cities and see the savings target behind semi-retirement.') }
+    case 'contribute':
+      return { title: `Contribute a Place — Community Submissions | ${BRAND}`,
+        description: clip('Share a slow-living city tip, coworking space, sauna or sacred place. Every SanctaWay community submission is editor-reviewed before publication.') }
     case 'about':
       return {
-        title: `About SanctaWay: Sacred Places Visit Guides | ${BRAND}`,
+        title: `About SanctaWay: Asia Slow Living & Sacred Places | ${BRAND}`,
         description: clip(
           'SanctaWay is an informational visit-guide atlas for sacred places worldwide — practical hours, dress, etiquette, and routes. Verify before visit.',
         ),

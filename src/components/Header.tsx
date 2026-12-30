@@ -1,181 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
+import type { Route } from '../types'
 import { shellChrome } from '../lib/senso-ji-i18n'
 import { Link, useRouter } from '../lib/router'
-import { regions, religions } from '../lib/temples'
-import type { Route } from '../types'
-
-function routeKey(route: Route) {
-  switch (route.name) {
-    case 'region':
-    case 'religion':
-      return `${route.name}:${route.slug}`
-    case 'temple':
-      return `temple:${route.id}:${route.chapter ?? ''}`
-    case 'explore':
-      return `explore:${route.q ?? ''}:${route.region ?? ''}:${route.religion ?? ''}`
-    default:
-      return route.name
-  }
-}
-
-function hubCurrent(route: Route, to: Route) {
-  if (to.name === 'region') return route.name === 'region' && route.slug === to.slug
-  if (to.name === 'religion') return route.name === 'religion' && route.slug === to.slug
-  return false
-}
-
-function HubMenu({
-  label,
-  active,
-  items,
-  layout,
-  align = 'start',
-  onNavigate,
-}: {
-  label: string
-  active: boolean
-  items: { label: string; to: Route }[]
-  layout: 'bar' | 'drawer'
-  align?: 'start' | 'end'
-  onNavigate?: () => void
-}) {
-  const { route } = useRouter()
-  const detailsRef = useRef<HTMLDetailsElement>(null)
-
-  useEffect(() => {
-    const details = detailsRef.current
-    if (!details) return
-
-    function onPointerDown(event: PointerEvent) {
-      if (!details?.open) return
-      if (event.target instanceof Node && details.contains(event.target)) return
-      details.open = false
-    }
-
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.key === 'Escape' && details) details.open = false
-    }
-
-    document.addEventListener('pointerdown', onPointerDown)
-    document.addEventListener('keydown', onKeyDown)
-    return () => {
-      document.removeEventListener('pointerdown', onPointerDown)
-      document.removeEventListener('keydown', onKeyDown)
-    }
-  }, [])
-
-  const panel =
-    layout === 'bar' ? (
-      <div className={`absolute top-full z-30 min-w-52 pt-1 ${align === 'end' ? 'right-0' : 'left-0'}`}>
-        <ul className="max-h-[70vh] overflow-y-auto border border-line bg-paper py-1">
-          {items.map((item) => (
-            <li key={item.to.name + ('slug' in item.to ? item.to.slug : item.label)}>
-              <HubLink item={item} route={route} onNavigate={onNavigate} />
-            </li>
-          ))}
-        </ul>
-      </div>
-    ) : (
-      <ul className="border-l border-line py-1 pl-3">
-        {items.map((item) => (
-          <li key={item.to.name + ('slug' in item.to ? item.to.slug : item.label)}>
-            <HubLink item={item} route={route} onNavigate={onNavigate} drawer />
-          </li>
-        ))}
-      </ul>
-    )
-
-  return (
-    <details
-      ref={detailsRef}
-      className={layout === 'bar' ? 'relative' : undefined}
-      onMouseEnter={
-        layout === 'bar'
-          ? () => {
-              if (detailsRef.current) detailsRef.current.open = true
-            }
-          : undefined
-      }
-      onMouseLeave={
-        layout === 'bar'
-          ? () => {
-              if (detailsRef.current) detailsRef.current.open = false
-            }
-          : undefined
-      }
-    >
-      <summary
-        className={`cursor-pointer list-none marker:content-none [&::-webkit-details-marker]:hidden ${
-          layout === 'bar'
-            ? `relative pb-0.5 text-sm font-medium ${active ? 'text-ink' : 'text-ink-muted hover:text-ink'}`
-            : `px-1 py-2.5 text-sm font-medium ${active ? 'text-ink' : 'text-ink-soft'}`
-        }`}
-        onClick={(event) => {
-          if (layout !== 'bar' || event.detail === 0) return
-          if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) event.preventDefault()
-        }}
-      >
-        <span className="inline-flex items-center gap-1">
-          <span>{label}</span>
-          <svg
-            viewBox="0 0 12 12"
-            className="size-2.5 opacity-70"
-            aria-hidden="true"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-          >
-            <path d="M2 4.5 6 8l4-3.5" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-        </span>
-        {active && layout === 'bar' ? (
-          <span className="absolute inset-x-0 -bottom-0.5 h-px bg-cinnabar" aria-hidden="true" />
-        ) : null}
-      </summary>
-      {panel}
-    </details>
-  )
-}
-
-function HubLink({
-  item,
-  route,
-  onNavigate,
-  drawer = false,
-}: {
-  item: { label: string; to: Route }
-  route: Route
-  onNavigate?: () => void
-  drawer?: boolean
-}) {
-  const current = hubCurrent(route, item.to)
-  return (
-    <Link
-      to={item.to}
-      aria-current={current ? 'page' : undefined}
-      onClick={onNavigate}
-      className={
-        drawer
-          ? `block py-1.5 text-sm no-underline ${current ? 'text-ink' : 'text-ink-soft hover:text-cinnabar'}`
-          : `block px-3 py-2 text-sm no-underline ${
-              current ? 'bg-ink text-paper' : 'text-ink-soft hover:bg-cinnabar-wash/40 hover:text-ink'
-            }`
-      }
-    >
-      {item.label}
-    </Link>
-  )
-}
-
-const regionItems = regions.map((item) => ({
-  label: item.label,
-  to: { name: 'region' as const, slug: item.slug },
-}))
-
-const religionItems = religions.map((item) => ({
-  label: item.label,
-  to: { name: 'religion' as const, slug: item.slug },
-}))
 
 function PrimaryItems({
   layout,
@@ -185,7 +11,6 @@ function PrimaryItems({
   onNavigate?: () => void
 }) {
   const { route } = useRouter()
-  const key = routeKey(route)
   const locale = route.name === 'temple' || route.name === 'temple-tour' ? route.locale : undefined
   const templeId = route.name === 'temple' || route.name === 'temple-tour' ? route.id : undefined
   const chrome = shellChrome(locale, templeId)
@@ -196,39 +21,11 @@ function PrimaryItems({
 
   return (
     <>
-      <NavLink
-        to={{ name: 'explore' }}
-        label={chrome?.nav_explore ?? "Explore"}
-        active={route.name === 'explore'}
-        className={linkClass}
-        onNavigate={onNavigate}
-        bar={layout === 'bar'}
-      />
-      <HubMenu
-        key={`regions-${key}`}
-        label="Regions"
-        active={route.name === 'region'}
-        items={regionItems}
-        layout={layout}
-        onNavigate={onNavigate}
-      />
-      <HubMenu
-        key={`traditions-${key}`}
-        label="Traditions"
-        active={route.name === 'religion'}
-        items={religionItems}
-        layout={layout}
-        align="end"
-        onNavigate={onNavigate}
-      />
-      <NavLink
-        to={{ name: 'about' }}
-        label={chrome?.nav_about ?? "About"}
-        active={route.name === 'about'}
-        className={linkClass}
-        onNavigate={onNavigate}
-        bar={layout === 'bar'}
-      />
+      <NavLink to={{ name: 'slow-living' }} label="Slow Living" active={route.name === 'slow-living' || route.name === 'city'} className={linkClass} onNavigate={onNavigate} bar={layout === 'bar'} />
+      <NavLink to={{ name: 'calculator' }} label="Calculator" active={route.name === 'calculator'} className={linkClass} onNavigate={onNavigate} bar={layout === 'bar'} />
+      <NavLink to={{ name: 'explore' }} label={chrome?.nav_explore ?? "Sacred Places"} active={route.name === 'explore'} className={linkClass} onNavigate={onNavigate} bar={layout === 'bar'} />
+      <NavLink to={{ name: 'contribute' }} label="Contribute" active={route.name === 'contribute'} className={linkClass} onNavigate={onNavigate} bar={layout === 'bar'} />
+      <NavLink to={{ name: 'about' }} label={chrome?.nav_about ?? "About"} active={route.name === 'about'} className={linkClass} onNavigate={onNavigate} bar={layout === 'bar'} />
     </>
   )
 }
@@ -277,7 +74,7 @@ export function Header() {
             SanctaWay
           </span>
           <span className="hidden text-[0.65rem] font-medium uppercase text-ink-muted sm:inline">
-            Atlas
+            Slow Living
           </span>
         </Link>
 
