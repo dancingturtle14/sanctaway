@@ -112,7 +112,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-of
 .deepphoto{margin:34px 0}.deepphoto img{width:100%;border-radius:var(--radius)}.deepphoto figcaption{color:var(--muted);font-size:13.5px;margin-top:8px}
 .costs{width:100%;border-collapse:collapse;margin:14px 0}.costs td{padding:11px 8px;border-bottom:1px solid var(--line);color:var(--soft);vertical-align:top}.costs td:first-child{font-weight:600;color:var(--ink);width:38%}
 .faq h3{font-size:20px;margin:24px 0 6px}.sources{font-size:14.5px;color:var(--muted)}.sources a{color:var(--accent)}
-.discuss{background:var(--wash);border:1px solid var(--line);border-radius:20px;padding:36px;margin:56px 0 8px}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.linkcard{border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;background:#fff}.linkcard b{display:block;font:600 19px var(--serif)}.linkcard span{color:var(--soft);font-size:14px}.discuss{background:var(--wash);border:1px solid var(--line);border-radius:20px;padding:36px;margin:56px 0 8px}
 .discuss h2{font-size:30px}.discuss p{color:var(--soft);max-width:640px}
 footer{background:var(--ink2);color:#a9bccd;margin-top:84px;padding-top:60px;padding-bottom:40px;font-size:15px}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
@@ -120,7 +120,7 @@ footer .logo{color:#fff}footer h4{font:700 12px var(--sans);letter-spacing:.16em
 footer nav{flex-direction:column;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:15px}
 footer nav a{color:#a9bccd}footer nav a:hover{color:#fff}
 .credits{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:20px;font-size:12.5px;color:#7e93a8;line-height:1.7}
-@media(max-width:960px){.grid,.hoods{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:repeat(2,1fr)}
+@media(max-width:960px){.links{grid-template-columns:1fr 1fr}.grid,.hoods{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:repeat(2,1fr)}
 .stats{grid-template-columns:repeat(2,1fr)}.stat{border-top:1px solid var(--line)}
 .feature,.split{grid-template-columns:1fr}.feature .ph,.split .ph{min-height:280px}
 footer .cols{grid-template-columns:1fr 1fr}}
@@ -141,7 +141,7 @@ h1{font-size:clamp(36px,10vw,48px)}h2{font-size:30px}.lede{font-size:17px}
 .kicker{letter-spacing:.13em;font-size:11px;line-height:1.7}
 .btn{display:block;text-align:center;margin:12px 0 0}
 .stats{grid-template-columns:1fr 1fr;margin-top:-36px}.stat{padding:16px 18px}.stat b{font-size:22px}
-.grid,.hoods{grid-template-columns:1fr}section{padding-top:44px;padding-bottom:4px}
+.grid,.hoods,.links{grid-template-columns:1fr}section{padding-top:44px;padding-bottom:4px}
 .facts{grid-template-columns:1fr 1fr;gap:12px;margin-top:-30px}.fact{padding:16px}.fact .v{font-size:16px}
 .feature .bd,.split .bd{padding:30px 24px}.discuss{padding:26px 22px}.sacred{flex-direction:column;align-items:flex-start}
 .band{padding-top:48px;padding-bottom:56px;margin-top:52px}.split{margin-top:52px}
@@ -150,10 +150,10 @@ footer{padding-top:48px;padding-bottom:36px;margin-top:60px}footer .cols{grid-te
 </style></head><body>
 <div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · The Asia slow-living guide for nomads &amp; semi-retirees</span><span>Honest costs · Real neighbourhoods</span></div></div>
 <header><div class="wrap nav"><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
-<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a href="/join/">Join</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
 <main><div class="wrap"><div class="pagehero"><p class="kicker">Privacy</p><h1 style="font-size:clamp(38px,6vw,60px)">Privacy, plainly.</h1></div>
 <article class="article"><p>SanctaWay is a static website. We use Google Analytics to understand aggregate traffic, and advertising partners (such as Google AdSense) may use cookies to serve and measure ads. You can block cookies in your browser; the site works without them.</p>
-<p>Community submissions are sent to a public GitHub review queue — anything you write there is public, so don't include private details. We don't sell personal data, and we don't run accounts or mailing lists.</p>
+<p>If you create a SanctaWay account, we store your email and display name to run discussion and field notes; comments are moderated before publishing. We don't sell personal data.</p>
 <p>Questions: see the <a href="/contact/">contact page</a>.</p></article></div></main>
 <footer><div class="wrap"><div class="cols">
 <div><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>

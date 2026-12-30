@@ -112,7 +112,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-of
 .deepphoto{margin:34px 0}.deepphoto img{width:100%;border-radius:var(--radius)}.deepphoto figcaption{color:var(--muted);font-size:13.5px;margin-top:8px}
 .costs{width:100%;border-collapse:collapse;margin:14px 0}.costs td{padding:11px 8px;border-bottom:1px solid var(--line);color:var(--soft);vertical-align:top}.costs td:first-child{font-weight:600;color:var(--ink);width:38%}
 .faq h3{font-size:20px;margin:24px 0 6px}.sources{font-size:14.5px;color:var(--muted)}.sources a{color:var(--accent)}
-.discuss{background:var(--wash);border:1px solid var(--line);border-radius:20px;padding:36px;margin:56px 0 8px}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.linkcard{border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;background:#fff}.linkcard b{display:block;font:600 19px var(--serif)}.linkcard span{color:var(--soft);font-size:14px}.discuss{background:var(--wash);border:1px solid var(--line);border-radius:20px;padding:36px;margin:56px 0 8px}
 .discuss h2{font-size:30px}.discuss p{color:var(--soft);max-width:640px}
 footer{background:var(--ink2);color:#a9bccd;margin-top:84px;padding-top:60px;padding-bottom:40px;font-size:15px}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
@@ -120,7 +120,7 @@ footer .logo{color:#fff}footer h4{font:700 12px var(--sans);letter-spacing:.16em
 footer nav{flex-direction:column;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:15px}
 footer nav a{color:#a9bccd}footer nav a:hover{color:#fff}
 .credits{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:20px;font-size:12.5px;color:#7e93a8;line-height:1.7}
-@media(max-width:960px){.grid,.hoods{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:repeat(2,1fr)}
+@media(max-width:960px){.links{grid-template-columns:1fr 1fr}.grid,.hoods{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:repeat(2,1fr)}
 .stats{grid-template-columns:repeat(2,1fr)}.stat{border-top:1px solid var(--line)}
 .feature,.split{grid-template-columns:1fr}.feature .ph,.split .ph{min-height:280px}
 footer .cols{grid-template-columns:1fr 1fr}}
@@ -141,7 +141,7 @@ h1{font-size:clamp(36px,10vw,48px)}h2{font-size:30px}.lede{font-size:17px}
 .kicker{letter-spacing:.13em;font-size:11px;line-height:1.7}
 .btn{display:block;text-align:center;margin:12px 0 0}
 .stats{grid-template-columns:1fr 1fr;margin-top:-36px}.stat{padding:16px 18px}.stat b{font-size:22px}
-.grid,.hoods{grid-template-columns:1fr}section{padding-top:44px;padding-bottom:4px}
+.grid,.hoods,.links{grid-template-columns:1fr}section{padding-top:44px;padding-bottom:4px}
 .facts{grid-template-columns:1fr 1fr;gap:12px;margin-top:-30px}.fact{padding:16px}.fact .v{font-size:16px}
 .feature .bd,.split .bd{padding:30px 24px}.discuss{padding:26px 22px}.sacred{flex-direction:column;align-items:flex-start}
 .band{padding-top:48px;padding-bottom:56px;margin-top:52px}.split{margin-top:52px}
@@ -150,7 +150,7 @@ footer{padding-top:48px;padding-bottom:36px;margin-top:60px}footer .cols{grid-te
 </style></head><body>
 <div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · The Asia slow-living guide for nomads &amp; semi-retirees</span><span>Honest costs · Real neighbourhoods</span></div></div>
 <header><div class="wrap nav"><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
-<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button><nav id="mainnav"><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a href="/join/">Join</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
 <main><div class="hero">
 <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Arun_Bangkok._(48047658306).jpg?width=1800" alt="Wat Arun on the Chao Phraya, Bangkok"><div class="shade"></div>
 <div class="wrap inner"><p class="kicker">Thailand · Slow-living guide</p><h1>Bangkok</h1>
@@ -173,11 +173,25 @@ footer{padding-top:48px;padding-bottom:36px;margin-top:60px}footer .cols{grid-te
 <p class="note">Planning ranges only. Verify visa, tax and prices with official and local sources before committing.</p>
 <p><a href="/calculator/" style="color:var(--accent);font-weight:600;text-decoration:none">What would this life cost you? →</a></p>
 </article>
+<h2>Book, eat, explore</h2><p>Useful starting points for a first month. Some links may earn SanctaWay a commission at no extra cost to you.</p><div class="links"><a class="linkcard" href="https://www.agoda.com/search?textToSearch=Bangkok%2C%20Thailand" target="_blank" rel="sponsored noopener"><b>Stay a month</b><span>Agoda — apartments & hotels →</span></a><a class="linkcard" href="https://www.booking.com/searchresults.html?ss=Bangkok%2C%20Thailand" target="_blank" rel="sponsored noopener"><b>Compare stays</b><span>Booking.com — hotels & rentals →</span></a><a class="linkcard" href="https://www.klook.com/en-US/search/result/?query=Bangkok%2C%20Thailand" target="_blank" rel="sponsored noopener"><b>Things to do</b><span>Klook — activities & passes →</span></a><a class="linkcard" href="https://www.getyourguide.com/s/?q=Bangkok%2C%20Thailand" target="_blank" rel="sponsored noopener"><b>Tours & tickets</b><span>GetYourGuide — day trips →</span></a><a class="linkcard" href="https://www.google.com/maps/search/?api=1&query=best%20restaurants%20Bangkok%2C%20Thailand" target="_blank" rel="sponsored noopener"><b>Eat well</b><span>Google Maps — restaurants nearby →</span></a><a class="linkcard" href="https://www.google.com/maps/search/?api=1&query=coworking%20gym%20sauna%20Bangkok%2C%20Thailand" target="_blank" rel="sponsored noopener"><b>Work & recover</b><span>Maps — coworking, gyms, saunas →</span></a></div>
 <div class="discuss"><p class="kicker">Discussion</p>
 <h2>Talk about Bangkok</h2>
-<p>Lived here, passing through, or pricing the move? Sign in with GitHub and join the conversation. Comments are public and editor-moderated — be kind, be specific, no spam or self-promotion.</p>
-<a class="btn dark" href="https://github.com/dancingturtle14/sanctaway/issues/new?title=%5BDiscussion%5D%20Bangkok&body=Share%20your%20experience%2C%20question%20or%20correction%20about%20Bangkok%3A%0A%0A">Sign in &amp; comment</a>
-<a class="btn" href="/contribute/" style="background:transparent;color:var(--ink);border-color:var(--ink)">Contribute a place</a></div>
+<p>Lived here, passing through, or pricing the move? Create a free SanctaWay account and join in. Comments are moderated before they appear.</p>
+<div id="sw-comments"><p>Loading comments…</p></div>
+<form id="sw-form"><label>Your comment</label><textarea id="sw-body" rows="4" placeholder="Share your experience, question or correction…"></textarea>
+<p><button class="btn dark" type="submit">Post comment</button> <a class="btn" href="/join/" style="background:transparent;color:var(--ink);border-color:var(--ink)">Register / sign in</a></p><p id="sw-msg"></p></form>
+</div><script>
+const SW={url:'${COMMUNITY.supabaseUrl}',key:'${COMMUNITY.supabaseAnonKey}',topic:${JSON.stringify(topic)}};
+const el=document.getElementById('sw-comments'),form=document.getElementById('sw-form');
+async function swLoad(){if(!SW.url){el.innerHTML='<p>Community accounts are opening soon. <a href="/join/">Join the waitlist</a> and we will email you when discussion goes live.</p>';form.style.display='none';return}
+ const r=await fetch(SW.url+'/rest/v1/comments?topic=eq.'+encodeURIComponent(SW.topic)+'&status=eq.approved&order=created_at.asc',{headers:{apikey:SW.key,Authorization:'Bearer '+SW.key}});
+ const rows=await r.json();el.innerHTML=rows.length?rows.map(x=>'<p><b>'+x.display_name.replace(/</g,'&lt;')+'</b><br>'+x.body.replace(/</g,'&lt;')+'</p>').join(''):'<p>No comments yet — start the conversation.</p>'}
+form.onsubmit=async e=>{e.preventDefault();const t=localStorage.getItem('sw_token');if(!t){location.href='/join/?next='+encodeURIComponent(location.pathname);return}
+ const body=document.getElementById('sw-body').value.trim();if(!body)return;
+ const r=await fetch(SW.url+'/rest/v1/comments',{method:'POST',headers:{apikey:SW.key,Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({topic:SW.topic,body})});
+ document.getElementById('sw-msg').textContent=r.ok?'Thanks — your comment is awaiting moderation.':'Could not post. Please sign in again.';if(r.ok)form.reset()};
+swLoad();
+</script>
 <section><div class="head"><div><p class="kicker">Keep exploring</p><h2>More slow-living cities</h2></div>
 <a class="more" href="/slow-living/">Browse the cities →</a></div>
 <div class="grid"><a class="card" href="/slow-living/da-nang/">
