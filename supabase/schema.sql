@@ -14,6 +14,8 @@ drop policy if exists "post own pending" on public.comments;
 create policy "read approved" on public.comments for select using (status='approved');
 create policy "post own pending" on public.comments for insert to authenticated
   with check (auth.uid()=user_id and status='pending');
+grant select on public.comments to anon, authenticated;
+grant insert on public.comments to authenticated;
 -- Moderation: Table Editor > comments > set status='approved'.
 -- Auth settings: Email provider ON, Site URL https://sanctaway.com,
 -- Redirect URLs https://sanctaway.com/**, custom SMTP recommended.

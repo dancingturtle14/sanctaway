@@ -37,7 +37,7 @@ const outbound = c => {
 }
 // Community backend (Supabase): fill after David creates the free project.
 // Anon key is public by design; row-level security in supabase/schema.sql guards data.
-const COMMUNITY = { supabaseUrl:'https://xbwyvkeyujibcnqonuhi.supabase.co', supabaseAnonKey:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe', turnstileSiteKey:'' } // fill Turnstile site key after David creates widget; secret goes in Supabase Auth > Bot and Abuse Protection
+const COMMUNITY = { supabaseUrl:'https://xbwyvkeyujibcnqonuhi.supabase.co', supabaseAnonKey:'sb_publishable_aekgS1GterNLjAEdsRupkw_n-8JYDEe', turnstileSiteKey:'0x4AAAAAAHJk9ak7vKydHDht' } // fill Turnstile site key after David creates widget; secret goes in Supabase Auth > Bot and Abuse Protection
 const communityScript = topic => `<script>
 const SW={url:'${'${COMMUNITY.supabaseUrl}'}',key:'${'${COMMUNITY.supabaseAnonKey}'}',topic:${'${JSON.stringify(topic)}'}};
 const el=document.getElementById('sw-comments'),form=document.getElementById('sw-form');
@@ -415,7 +415,7 @@ pages.push(page('/join/', 'Join SanctaWay — register & sign in',
  <script>
  const SW={url:'${COMMUNITY.supabaseUrl}',key:'${COMMUNITY.supabaseAnonKey}',siteKey:'${COMMUNITY.turnstileSiteKey}'};
  const msg=document.getElementById('j-msg'),started=Date.now();let captchaToken='';
- if(SW.siteKey){const sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js';sc.async=true;document.head.appendChild(sc);
+ if(SW.siteKey){const sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onloadTurnstileCallback';sc.async=true;document.head.appendChild(sc);
   window.onloadTurnstileCallback=()=>turnstile.render('#j-captcha',{sitekey:SW.siteKey,callback:t=>captchaToken=t,'expired-callback':()=>captchaToken=''});}
  async function auth(path,extra){const email=document.getElementById('j-email').value.trim(),password=document.getElementById('j-pass').value;
   if(document.getElementById('j-honey').value||Date.now()-started<2500){msg.textContent='Please take a moment and try again.';return}
@@ -425,7 +425,7 @@ pages.push(page('/join/', 'Join SanctaWay — register & sign in',
   try{const body={email,password,...extra};if(captchaToken)body.gotrue_meta_security={captcha_token:captchaToken};
    const r=await fetch(SW.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SW.key,'Content-Type':'application/json'},body:JSON.stringify(body)});
    const d=await r.json().catch(()=>({}));
-   if(window.turnstile)turnstile.reset();
+   captchaToken='';if(window.turnstile)turnstile.reset();
    if(d.access_token){localStorage.setItem('sw_token',d.access_token);msg.textContent='Welcome to SanctaWay.';location.href=new URLSearchParams(location.search).get('next')||'/slow-living/'}
    else if(r.ok)msg.textContent='Account created — check your email to confirm, then sign in.';
    else msg.textContent=d.msg||d.message||d.error_description||'That did not work — check your email and password.';
