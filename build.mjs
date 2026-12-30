@@ -118,6 +118,8 @@ input,select,textarea{width:100%;padding:13px 15px;border:1px solid var(--line);
 input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
 .out{background:var(--ink2);color:#dbe7f2;border-radius:var(--radius);padding:28px;margin-top:28px;font-size:16.5px}
 .out b{font:600 36px var(--serif);color:#fff;display:block;margin:4px 0}
+.discuss{background:var(--wash);border:1px solid var(--line);border-radius:20px;padding:36px;margin:56px 0 8px}
+.discuss h2{font-size:30px}.discuss p{color:var(--soft);max-width:640px}
 footer{background:var(--ink2);color:#a9bccd;margin-top:84px;padding:60px 0 40px;font-size:15px}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
 footer .logo{color:#fff}footer h4{font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#fff;margin:6px 0 14px}
@@ -146,7 +148,7 @@ ${ogImg ? `<meta property="og:image" content="${ogImg}">` : ''}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZFD8PKMWN"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-CZFD8PKMWN')</script>
 <style>${CSS}</style></head><body>
-<div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · The Asia slow-living guide for nomads &amp; semi-retirees</span><span>Costs checked 30 Dec 2026</span></div></div>
+<div class="topbar"><div class="wrap"><span><b>SanctaWay</b> · The Asia slow-living guide for nomads &amp; semi-retirees</span><span>Honest costs · Real neighbourhoods</span></div></div>
 <header><div class="wrap nav"><a class="logo" href="/"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#14202e"/><circle cx="32" cy="15" r="4.5" fill="#e8a33d"/><path d="M10 36 C18 26, 24 30, 30 20 L38 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M10 39 C20 33, 30 34, 39 27" stroke="#2a9d8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span style="color:inherit">Sancta<span>Way</span><span class="tagline">Live slower in Asia</span></span></a>
 <nav><a href="/slow-living/">Cities</a><a href="/calculator/">Cost calculator</a><a href="/about/">About</a><a class="cta" href="/contribute/">Contribute</a></nav></div></header>
 <main>${body}</main>
@@ -156,7 +158,7 @@ ${ogImg ? `<meta property="og:image" content="${ogImg}">` : ''}
 <div><h4>Guides</h4><nav>${cities.map(c=>`<a href="/slow-living/${c.slug}/">${esc(c.name)}</a>`).join('')}</nav></div>
 <div><h4>SanctaWay</h4><nav><a href="/slow-living/">All cities</a><a href="/calculator/">Cost calculator</a><a href="/contribute/">Contribute a place</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav></div>
 </div>
-<div class="credits">Costs are planning ranges checked 30 December 2026, not quotes. Visa and tax rules change — always verify with official sources.<br>
+<div class="credits">Costs are planning ranges, not quotes. Visa and tax rules change — always verify with official sources.<br>
 Photography via Wikimedia Commons: ${Object.values(IMG).map(i=>esc(i.credit)).join(' · ')}.<br>© 2026 SanctaWay.</div>
 </div></footer>
 </body></html>` }
@@ -174,6 +176,12 @@ const hero = (slug, kicker, titleHtml, lede, buttons='') => `<div class="hero">
 <p class="lede">${lede}</p>${buttons}</div>
 <span class="credit">Photo: ${esc(IMG[slug].credit)}</span></div>`
 
+const discuss = topic => `<div class="discuss"><p class="kicker">Discussion</p>
+<h2>Talk about ${esc(topic)}</h2>
+<p>Lived here, passing through, or pricing the move? Sign in with GitHub and join the conversation. Comments are public and editor-moderated — be kind, be specific, no spam or self-promotion.</p>
+<a class="btn dark" href="https://github.com/dancingturtle14/sanctaway/issues/new?title=${encodeURIComponent('[Discussion] '+topic)}&body=${encodeURIComponent('Share your experience, question or correction about '+topic+':\n\n')}">Sign in &amp; comment</a>
+<a class="btn" href="/contribute/" style="background:transparent;color:var(--ink);border-color:var(--ink)">Contribute a place</a></div>`
+
 const pages = []
 const [featured, ...rest] = cities
 
@@ -187,7 +195,7 @@ pages.push(page('/', 'SanctaWay — Asia slow living, digital nomad & semi-retir
 <div class="stat"><b>6</b><span>City guides</span></div>
 <div class="stat"><b>${money(900)}+</b><span>Monthly budgets from</span></div>
 <div class="stat"><b>18</b><span>Neighbourhoods mapped</span></div>
-<div class="stat"><b>Editor</b><span>Reviewed, dated, honest</span></div>
+<div class="stat"><b>Editor</b><span>Reviewed &amp; honest</span></div>
 </div>
 <section><div class="head"><div><p class="kicker">Editors' pick</p><h2>Start with Da Nang</h2></div>
 <a class="more" href="/slow-living/">All city guides →</a></div>
@@ -213,12 +221,12 @@ pages.push(page('/', 'SanctaWay — Asia slow living, digital nomad & semi-retir
 <div class="bd"><span class="tag">From the community</span><h2 style="color:#fff">Know a place we should?</h2>
 <p>SanctaWay grows by field notes from people who actually live in these cities. Share a neighbourhood, a recovery gym, a coworking desk or a sacred corner — an editor reads and checks every submission before it appears.</p>
 <div><a class="btn" href="/contribute/">Contribute a place</a></div></div>
-</div></div>`, img('bali', 1200)))
+</div></div><div class="wrap">${discuss('slow living in Asia')}</div>`, img('bali', 1200)))
 
 pages.push(page('/slow-living/', 'Slow-living cities in Asia — SanctaWay',
  'Da Nang, Chiang Mai, Penang, Bali, Bangkok and Taipei compared for digital nomads and semi-retirement: costs, neighbourhoods, coworking and downsides.',
  hero('da-nang', 'The shortlist', 'Six cities,<br><em>one slower life.</em>',
-  'Costs are planning ranges for a comfortable single person — rent, food, coworking, gym and local transport — checked 30 December 2026.') + `
+  'Costs are planning ranges for a comfortable single person — rent, food, coworking, gym and local transport.') + `
 <div class="wrap"><section><div class="grid">${cities.map(cityCard).join('')}</div>
 <p class="note">Ranges are not quotes. Your mileage will vary by neighbourhood, season and how often the sauna calls.</p>
 </section></div>`, img('da-nang', 1200)))
@@ -242,9 +250,10 @@ for (const c of cities) {
 <h2>The honest downside</h2><p>${esc(c.watchOut)}</p>
 <div class="sacred"><span class="ic">🛕</span><div><span class="tag">Sacred anchor</span>
 <h3>${esc(c.sacredName)}</h3><p>Every SanctaWay city keeps one place that isn't about rent or wifi. Go early, go slowly.</p></div></div>
-<p class="note">Planning ranges checked 30 December 2026. Verify visa, tax and prices with official and local sources before committing.</p>
+<p class="note">Planning ranges only. Verify visa, tax and prices with official and local sources before committing.</p>
 <p><a href="/calculator/" style="color:var(--accent);font-weight:600;text-decoration:none">What would this life cost you? →</a></p>
 </article>
+${discuss(c.name)}
 <section><div class="head"><div><p class="kicker">Keep exploring</p><h2>More slow-living cities</h2></div>
 <a class="more" href="/slow-living/">All guides →</a></div>
 <div class="grid">${others.map(cityCard).join('')}</div></section>
