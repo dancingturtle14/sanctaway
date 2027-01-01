@@ -414,6 +414,33 @@ guide('/guides/first-month/','Your first month in a slow-living city — SanctaW
 <h2>Week four: decide like a local</h2><p>Only now look at monthly rentals, in the two neighbourhoods you kept returning to. Negotiate monthly first; a year lease is a reward for a city that has earned it.</p>
 <p><a href="/contribute/" style="color:var(--accent);font-weight:600;text-decoration:none">Share your own landing notes →</a></p>`)
 
+
+guide('/guides/cheapest-slow-living-cities-asia/','Cheapest places to live in Asia — 6 slow-living cities compared | SanctaWay','Da Nang, Chiang Mai, Penang, Bali, Bangkok and Taipei compared on monthly cost, rent, visas and who each city suits — planning ranges from our city guides.','da-nang','City comparison','Cheap is easy.<br><em>Liveable is the test.</em>','Six Asian bases where a remote worker or semi-retiree can live well for less — compared on the numbers that actually decide it: monthly cost, rent, permission to stay, and daily life.',`
+<p><strong>Short answer:</strong> Da Nang and Chiang Mai are the cheapest of our six bases, at roughly <strong>US$900–1,400</strong> and <strong>US$900–1,500 a month</strong> all-in for one person. Penang sits just above them at <strong>US$1,000–1,600</strong>, Bali and Bangkok at <strong>US$1,100–1,900</strong> and <strong>US$1,100–2,000</strong>, and Taipei is the premium pick at <strong>US$1,400–2,200</strong> — still well below most Western capitals, with safety and healthcare to match. These are planning ranges from each city guide, not quotes: rent, season and visa route move them more than anything else.</p>
+<h2>The six, side by side</h2>
+<table>
+<tr><th>City</th><th>Monthly budget</th><th>Rent</th><th>Best for</th></tr>
+<tr><td><a href="/slow-living/da-nang/">Da Nang, Vietnam</a></td><td>US$900–1,400</td><td>US$350–650</td><td>Beach, gym and sauna routines on a modest budget</td></tr>
+<tr><td><a href="/slow-living/chiang-mai/">Chiang Mai, Thailand</a></td><td>US$900–1,500</td><td>US$300–600</td><td>Deep nomad community, low day-to-day costs</td></tr>
+<tr><td><a href="/slow-living/penang/">Penang (George Town), Malaysia</a></td><td>US$1,000–1,600</td><td>US$400–750</td><td>Food, walkability, easy English-speaking landing</td></tr>
+<tr><td><a href="/slow-living/bali/">Bali (Canggu / Ubud), Indonesia</a></td><td>US$1,100–1,900</td><td>US$450–900</td><td>Wellness infrastructure: gyms, saunas, cold plunges</td></tr>
+<tr><td><a href="/slow-living/bangkok/">Bangkok, Thailand</a></td><td>US$1,100–2,000</td><td>US$450–900</td><td>Healthcare, connectivity, city energy</td></tr>
+<tr><td><a href="/slow-living/taipei/">Taipei, Taiwan</a></td><td>US$1,400–2,200</td><td>US$600–1,100</td><td>Safety, healthcare, food, nature escapes</td></tr>
+</table>
+<h2>Cheapest is not the same as easiest to stay</h2>
+<p>Da Nang wins on price and beach, but Vietnam still has no digital-nomad or retirement visa, so most long-stayers cycle e-visas — treat it as a superb three-to-six-month base. Thailand is the opposite: Chiang Mai and Bangkok cost a little more, yet the Destination Thailand Visa and retirement routes give you a legal way to stay for years. Malaysia's DE Rantau pass and MM2H do the same job for Penang, in English. Bali is workable with extensions and paperwork as part of life; Taipei rewards those who qualify for its Digital Nomad Visitor Visa or Employment Gold Card. Read <a href="/guides/visas-and-staying-longer/">visas &amp; staying longer</a> before you fall for a rent figure.</p>
+<h2>Which one for semi-retirement?</h2>
+<p>Price the whole life, not the apartment. Bangkok, Penang and Taipei put serious hospitals within easy reach; Da Nang and Bali are improving, but a major case can still mean a flight — see <a href="/guides/healthcare-and-recovery/">healthcare &amp; recovery</a>. Then run your own target through the <a href="/calculator/">cost calculator</a>: at a 4% draw, every US$500 a month you shave off living costs is about US$150,000 less you need saved.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is the cheapest city in Asia for digital nomads?</h3>
+<p>Of the bases we cover, Da Nang and Chiang Mai tie at the bottom: roughly US$900–1,400 and US$900–1,500 a month all-in, with rent from about US$300–650. Chiang Mai has the deeper nomad community and easier long-stay visas; Da Nang has the beach.</p>
+<h3>How much do you need to semi-retire in Asia?</h3>
+<p>At US$1,200 a month — a comfortable Penang or Chiang Mai budget — a 4% draw implies about US$360,000 saved. At Taipei's US$1,800, closer to US$540,000. Healthcare cover and visa costs sit on top; the calculator lets you test your own figures.</p>
+<h3>Is Taipei worth paying more for?</h3>
+<p>For safety, healthcare, food and mountain trails twenty minutes from your desk, many people think so. You pay for central rent: a proper one-bedroom runs well above Southeast Asian prices, and summer brings humidity and typhoons.</p>
+<p class="note">Planning ranges only, drawn from our city guides. Verify visa, tax and prices with official and local sources before committing.</p>
+<p><a href="/slow-living/" style="color:var(--accent);font-weight:600;text-decoration:none">Browse all six city guides →</a></p>`)
+
 pages.push(page('/join/', 'Join SanctaWay — register & sign in',
  'Create a free SanctaWay account to discuss slow-living cities and share field notes.',
  `<div class="wrap"><div class="pagehero"><p class="kicker">Community</p><h1 style="font-size:clamp(38px,6vw,60px)">Join the<br><em>conversation.</em></h1>
@@ -546,7 +573,7 @@ writeFileSync('dist/CNAME', 'sanctaway.com\n')
 writeFileSync('dist/ads.txt', 'google.com, pub-5238177146851721, DIRECT, f08c47fec0942fa0\n')
 writeFileSync('dist/robots.txt', 'User-agent: *\nAllow: /\n\nSitemap: https://sanctaway.com/sitemap.xml\n')
 writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  pages.map(p => `  <url><loc>${SITE}${p.path}</loc><lastmod>2026-12-30</lastmod></url>`).join('\n') + '\n</urlset>\n')
+  pages.map(p => `  <url><loc>${SITE}${p.path}</loc><lastmod>2027-01-01</lastmod></url>`).join('\n') + '\n</urlset>\n')
 writeFileSync('dist/llms.txt', `# SanctaWay\nAsia slow living, digital-nomad bases and semi-retirement city guides.\n\n` +
   pages.map(p => `- ${SITE}${p.path}`).join('\n') + '\n\n## City budgets (planning ranges, US$/month)\n' + cities.map(c=>`- ${c.name}, ${c.country}: ${money(c.monthlyUsd[0])}-${money(c.monthlyUsd[1])}/month, rent ${money(c.rentUsd[0])}-${money(c.rentUsd[1])}; best for ${c.bestFor}. ${SITE}/slow-living/${c.slug}/`).join('\n') + '\n')
 console.log('Built', pages.length, 'pages')
